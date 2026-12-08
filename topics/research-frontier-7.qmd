@@ -8,91 +8,91 @@ title: "新论文 · 第 7 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-6.html">上一页</a><span aria-current="page">第 7 / 65 页 · 共 641 条</span><a rel="next" href="research-frontier-8.html">下一页</a><a href="research-frontier-65.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-6.html">上一页</a><span aria-current="page">第 7 / 69 页 · 共 684 条</span><a rel="next" href="research-frontier-8.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
 
 <div class="catalog-grid">
 <article class="catalog-card">
-<h3>不等比例随机分组：怎样避免额外协变量的不平衡偏移？</h3>
-<p class="catalog-citation">Fang, H.; Ma, W. (2026). Beyond biased coin minimization: Eliminating shift in covariate-adaptive randomization for unequal allocation. Biometrika.</p><p class="catalog-meta">发表日期：2026-11-10</p>
-<p class="catalog-meta">期次日期：2026-11-16</p>
-<p>协变量自适应随机化常用有偏硬币，让下一次分配倾向于改善组间平衡。文章指出，将这类最小化方法直接扩展到不等比例分配时，额外协变量的不平衡可能不再以零为中心。作者直接设计分配函数，对用于分配的协变量取得较强的边际平衡，并渐近消除额外协变量的偏移。它提醒试验设计者区分分配比例与不同协变量的平衡性质；渐近消除偏移不等于每次有限样本都完全平衡，也不能替代后续估计与推断条件。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E8%AF%95%E9%AA%8C&amp;show-results=1" title="全站搜索：随机试验">随机试验</a> · <a class="tag-link" href="?q=%E5%8D%8F%E5%8F%98%E9%87%8F%E5%B9%B3%E8%A1%A1&amp;show-results=1" title="全站搜索：协变量平衡">协变量平衡</a> · <a class="tag-link" href="?q=%E4%B8%8D%E7%AD%89%E6%AF%94%E4%BE%8B%E5%88%86%E9%85%8D&amp;show-results=1" title="全站搜索：不等比例分配">不等比例分配</a></p>
-<p class="catalog-actions"><a href="../issues/20261116/#paper-10-1093-biomet-asag073">查看本期</a><a href="https://doi.org/10.1093/biomet/asag073" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>风险投资机构如何帮助创业者流向下一家企业？</h3>
+<p class="catalog-citation">Hu, Z. (2026). Redeploying the Jockeys: The Intermediary Role of Venture Capital in Entrepreneurial Labor Markets. Management Science.</p><p class="catalog-meta">发表日期：2026-11-12</p>
+<p class="catalog-meta">期次日期：2026-11-20</p>
+<p>风险投资机构除了提供资本，还会怎样帮助创业者找到下一份工作？文章考察创业者在同一风险投资机构投资组合企业之间的流动，并用调查材料讨论投资者如何运用对创始人能力的私人信息匹配人才。作者报告，组合内的人才流动与基金回报等指标相关，前合伙人与后续流动之间也保留联系，并讨论不对称学习的解释。研究提供了把金融中介视为人才中介的角度；调查与观察联系不能证明所有风险投资关系都会提升创业者或企业绩效。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A3%8E%E9%99%A9%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：风险投资">风险投资</a> · <a class="tag-link" href="?q=%E4%BA%BA%E6%89%8D%E6%B5%81%E5%8A%A8&amp;show-results=1" title="全站搜索：人才流动">人才流动</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E4%B8%AD%E4%BB%8B&amp;show-results=1" title="全站搜索：信息中介">信息中介</a></p>
+<p class="catalog-actions"><a href="../issues/20261120/#paper-10-1287-mnsc-2023-01626">查看本期</a><a href="https://doi.org/10.1287/mnsc.2023.01626" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>非常规货币政策之后，银行为何更难留住存款？</h3>
-<p class="catalog-citation">Strahan, P.; Yang, T. (2026). Unconventional monetary policy and deposit retention. NBER Working Paper No. 35985 (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-05</p>
-<p class="catalog-meta">期次日期：2026-11-15</p>
-<p>零利率下限与量化宽松如何改变银行的存款客户结构？文章分别讨论利率压缩减少寻找高收益流动性工具的收益，以及央行向非银行部门购买债券吸引大额、利率敏感存款的渠道。作者发现，政策正常化后，存款资金流与存款利率对市场利率的敏感性，随此前对这两类政策的暴露增加，并据此认为留住存款变得更昂贵、风险也更高。它把银行负债端的客户构成与政策退出联系起来；不同银行的敞口和客户结构仍会影响适用判断。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B4%A7%E5%B8%81%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：货币政策">货币政策</a> · <a class="tag-link" href="?q=%E9%93%B6%E8%A1%8C%E5%AD%98%E6%AC%BE&amp;show-results=1" title="全站搜索：银行存款">银行存款</a> · <a class="tag-link" href="?q=%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87&amp;show-results=1" title="全站搜索：存款利率">存款利率</a></p>
-<p class="catalog-actions"><a href="../issues/20261115/#paper-nber-w35985">查看本期</a><a href="https://www.nber.org/papers/w35985" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>随机实验中的回归调整，如何减少样本重复使用偏差？</h3>
+<p class="catalog-citation">Su, F. et al. (2026). A decorrelation method for general regression adjustment in randomized experiments. Journal of the Royal Statistical Society Series B: Statistical Methodology.</p><p class="catalog-meta">发表日期：2026-11-17</p>
+<p class="catalog-meta">期次日期：2026-11-20</p>
+<p>随机实验中用回归调整提高估计精度时，同一批样本参与拟合和效应估计，会带来怎样的偏差？文章在基于实验设计的平均处理效应框架下，提出适用于一般回归函数类的去相关方法，讨论样本重复使用、估计误差与区间推断之间的关系，并以高维和非参数问题说明其用途。方法的推断结论有对应的随机化与函数类条件，不能据此认定任意机器学习拟合都能自动给出有效置信区间。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：随机实验">随机实验</a> · <a class="tag-link" href="?q=%E5%9B%9E%E5%BD%92%E8%B0%83%E6%95%B4&amp;show-results=1" title="全站搜索：回归调整">回归调整</a> · <a class="tag-link" href="?q=%E5%B9%B3%E5%9D%87%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：平均处理效应">平均处理效应</a></p>
+<p class="catalog-actions"><a href="../issues/20261120/#paper-10-1093-jrsssb-qkag145">查看本期</a><a href="https://doi.org/10.1093/jrsssb/qkag145" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>能源价格冲击：价格补贴与定向转移怎样权衡？</h3>
-<p class="catalog-citation">Levell, P.; O&#x27;Connell, M.; Smith, K. (2026). The welfare effects of price shocks and household relief packages: Evidence from an energy crisis. JPE.</p><p class="catalog-meta">发表日期：2026-11-13</p>
-<p class="catalog-meta">期次日期：2026-11-15</p>
-<p>价格冲击给收入相近的家庭带来的损失也可能不同。文章以英国在2022–23年欧洲能源危机中的经历为背景，结合家庭能源支出和收入面板及价格、政策变化，建立框架比较价格补贴与转移支付。价格补贴更容易覆盖能源损失大的家庭，却会扭曲消费；转移支付较少扭曲价格，但定向支持并不简单。作者讨论如何利用收入和既往能源使用改善政策组合。最优组合取决于家庭需求反应、损失分布与福利设定，不能直接推广成所有价格冲击下的统一补贴主张。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%83%BD%E6%BA%90%E4%BB%B7%E6%A0%BC&amp;show-results=1" title="全站搜索：能源价格">能源价格</a> · <a class="tag-link" href="?q=%E7%A6%8F%E5%88%A9%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：福利分析">福利分析</a> · <a class="tag-link" href="?q=%E8%B4%A2%E6%94%BF%E8%A1%A5%E8%B4%B4&amp;show-results=1" title="全站搜索：财政补贴">财政补贴</a></p>
-<p class="catalog-actions"><a href="../issues/20261115/#paper-10-1086-744933">查看本期</a><a href="https://doi.org/10.1086/744933" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>结果是一条曲线或一张网络，断点设计怎样定义效应？</h3>
+<p class="catalog-citation">Kurisu, D. et al. (2026). Regression discontinuity designs for functional data and random objects in geodesic spaces. Journal of the Royal Statistical Society Series B: Statistical Methodology.</p><p class="catalog-meta">发表日期：2026-11-17</p>
+<p class="catalog-meta">期次日期：2026-11-20</p>
+<p>当政策结果是一条污染浓度曲线、一组份额或一张网络时，传统断点设计中相减求效应的做法未必能直接套用。文章把断点设计扩展到测地度量空间中的随机对象，以处理组和对照组局部 Fréchet 均值之间的测地线表示截点效应，并讨论局部回归、空间嵌入和 Bootstrap 推断。应用涉及投票构成和污染曲线，也讨论不完全服从的情形。几何扩展服务于复杂结果的比较，因果解释仍须满足相应断点设计条件。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%AD%E7%82%B9%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：断点设计">断点设计</a> · <a class="tag-link" href="?q=%E5%87%BD%E6%95%B0%E5%9E%8B%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：函数型数据">函数型数据</a> · <a class="tag-link" href="?q=%E9%9D%9E%E6%AC%A7%E5%BC%8F%E7%BB%93%E6%9E%9C&amp;show-results=1" title="全站搜索：非欧式结果">非欧式结果</a></p>
+<p class="catalog-actions"><a href="../issues/20261120/#paper-10-1093-jrsssb-qkag143">查看本期</a><a href="https://doi.org/10.1093/jrsssb/qkag143" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>用表达艺术干预执法偏见：印度警察的集群随机试验</h3>
-<p class="catalog-citation">Amaral, S. et al. (2026). Debiasing law enforcement officers: Evidence from an expressive arts intervention in India. NBER Working Paper No. 35986 (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-05</p>
-<p class="catalog-meta">期次日期：2026-11-15</p>
-<p>一线公共服务人员拥有裁量权，改变既有人员的态度能否改善服务？研究在印度比哈尔邦警察机构开展集群随机试验，评估基于参与式戏剧的短期表达艺术干预。作者结合态度与法律知识调查、标准化受害者审访和行政记录，报告对性别暴力受害者的回应及相关工作环境有所改善。人员调动带来的证据还提示效果可能持续并向同事扩散，但作者将这一部分表述为提示性证据。干预内容、当地警务资源和实施方式都是理解适用范围的重要条件，不能直接外推到所有机构或培训方案。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9B%86%E7%BE%A4%E9%9A%8F%E6%9C%BA%E8%AF%95%E9%AA%8C&amp;show-results=1" title="全站搜索：集群随机试验">集群随机试验</a> · <a class="tag-link" href="?q=%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1&amp;show-results=1" title="全站搜索：公共服务">公共服务</a> · <a class="tag-link" href="?q=%E6%80%A7%E5%88%AB%E6%9A%B4%E5%8A%9B&amp;show-results=1" title="全站搜索：性别暴力">性别暴力</a></p>
-<p class="catalog-actions"><a href="../issues/20261115/#paper-nber-w35986">查看本期</a><a href="https://www.nber.org/papers/w35986" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>生物多样性风险是否进入了公司债价格？</h3>
+<p class="catalog-citation">Soylemezgil, S.; Uzmanoglu, C. (2026). Biodiversity Risk in the Corporate Bond Market. Management Science.</p><p class="catalog-meta">发表日期：2026-11-16</p>
+<p class="catalog-meta">期次日期：2026-11-20</p>
+<p>企业对自然生态的影响与依赖，是否已反映在融资成本中？文章以联合国生物多样性大会前后为背景，研究美国公司债的定价与发行。作者发现，大会之后，较高的企业生物多样性足迹与较高的信用利差相连，这种联系在部分期限债券中更明显，并讨论其与气候风险的区别。研究把自然风险带入债券分析，但大会前后的观察比较不能简单理解为随机实验，也不能直接用于所有市场的债券估值。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%94%9F%E7%89%A9%E5%A4%9A%E6%A0%B7%E6%80%A7&amp;show-results=1" title="全站搜索：生物多样性">生物多样性</a> · <a class="tag-link" href="?q=%E5%85%AC%E5%8F%B8%E5%80%BA&amp;show-results=1" title="全站搜索：公司债">公司债</a> · <a class="tag-link" href="?q=%E4%BF%A1%E7%94%A8%E5%88%A9%E5%B7%AE&amp;show-results=1" title="全站搜索：信用利差">信用利差</a></p>
+<p class="catalog-actions"><a href="../issues/20261120/#paper-10-1287-mnsc-2024-07660">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.07660" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>模型被数据拒绝后，怎样把多种假设修复纳入推断？</h3>
-<p class="catalog-citation">Hounyo, U. (2026). Inference after model refutation: Uniform post-relaxation inference for partially identified models. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-11</p>
-<p class="catalog-meta">期次日期：2026-11-15</p>
-<p>计量模型被数据拒绝后，可能有多组同样合理的假设放松方案。若只选择其中一种修复，得到的区间可能排除其他方案仍支持的参数值。文章提出放松后投影方法，将同一个同时置信事件传递到可能的最小修复集合，并把这些修复下可行的目标集合纳入推断。它适合研究识别假设冲突后的不确定性，而非把修复选择视为已经确定。结论依赖所定义的修复规则和原始界限，不能理解为任意事后修改模型都保持有效。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%83%A8%E5%88%86%E8%AF%86%E5%88%AB&amp;show-results=1" title="全站搜索：部分识别">部分识别</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E6%8B%92%E7%BB%9D&amp;show-results=1" title="全站搜索：模型拒绝">模型拒绝</a> · <a class="tag-link" href="?q=%E6%95%8F%E6%84%9F%E6%80%A7%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：敏感性推断">敏感性推断</a></p>
-<p class="catalog-actions"><a href="../issues/20261115/#paper-arxiv-2611-15552">查看本期</a><a href="https://arxiv.org/abs/2611.15552v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>模糊 DID 的 Wald 比值何时具有因果含义？</h3>
+<p class="catalog-citation">Picchetti, P. (2026). Design-based inference for fuzzy difference-in-differences. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-18</p>
+<p class="catalog-meta">期次日期：2026-11-20</p>
+<p>模糊 DID 中，政策分配与实际接受处理并不完全一致，Wald 比值也未必直接等于服从者效应。文章从设计型视角出发，把潜在结果和处理决定固定、政策分配看作随机，分解这一目标量可能包含的服从者效应及其他成分，并给出具有因果解释的条件。作者提出 Anderson–Rubin 型检验、保守方差与敏感性分析，以处理弱一阶段问题。检验的有效性仍以相应的分配机制和方差条件为前提，不能把弱一阶段稳健理解为免除设计假设。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%A8%A1%E7%B3%8ADID&amp;show-results=1" title="全站搜索：模糊DID">模糊DID</a> · <a class="tag-link" href="?q=%E5%BC%B1%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：弱工具变量">弱工具变量</a> · <a class="tag-link" href="?q=%E8%AE%BE%E8%AE%A1%E5%9E%8B%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：设计型推断">设计型推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261120/#paper-arxiv-2611-24402">查看本期</a><a href="https://arxiv.org/abs/2611.24402v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>断点处密度是否跳跃：用相邻观测间距构造检验</h3>
-<p class="catalog-citation">Firmin, W. T. (2026). Testing density discontinuity using spacings. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-12</p>
-<p class="catalog-meta">期次日期：2026-11-15</p>
-<p>断点回归研究常用运行变量密度的连续性检验辅助检查设计可信度。本文使用断点两侧相邻有序观测之间的间距构造连续统计量，分别讨论间距数量固定及随样本量缓慢增加的渐近情形，并分析显著性水平与一致性。它为传统密度诊断提供另一种构造思路。检验仍受其渐近框架和调参条件约束；密度未拒绝连续并不能单独证明不存在操纵，也不能替代断点设计的其他识别假设。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%AD%E7%82%B9%E5%9B%9E%E5%BD%92&amp;show-results=1" title="全站搜索：断点回归">断点回归</a> · <a class="tag-link" href="?q=%E5%AF%86%E5%BA%A6%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：密度检验">密度检验</a> · <a class="tag-link" href="?q=%E7%9B%B8%E9%82%BB%E9%97%B4%E8%B7%9D&amp;show-results=1" title="全站搜索：相邻间距">相邻间距</a></p>
-<p class="catalog-actions"><a href="../issues/20261115/#paper-arxiv-2611-16199">查看本期</a><a href="https://arxiv.org/abs/2611.16199v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>援助交付的最后一公里：组织能力与一线人员</h3>
+<p class="catalog-citation">Deserranno, E.; Guariso, A.; Qian, N. (2026). Last-mile delivery and the future of aid. NBER (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-13</p>
+<p class="catalog-meta">期次日期：2026-11-20</p>
+<p>援助项目的资金安排之外，还要问医疗、教育等服务能否抵达目标人群。这篇综述围绕两类问题组织既有证据：非政府组织等非国家提供者扩张后，政府的服务能力与跨机构协调如何变化；直接服务受益者的一线人员，应如何选拔、激励与管理。它为项目评估提供组织能力和执行环节的检查框架。不同地区和服务类别的证据不能直接合并为统一援助效果，也不宜将综述当成一项新的随机实验。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8F%B4%E5%8A%A9%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：援助评估">援助评估</a> · <a class="tag-link" href="?q=%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1&amp;show-results=1" title="全站搜索：公共服务">公共服务</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E7%BB%BC%E8%BF%B0&amp;show-results=1" title="全站搜索：文献综述">文献综述</a></p>
+<p class="catalog-actions"><a href="../issues/20261120/#paper-nber-w36012">查看本期</a><a href="https://www.nber.org/papers/w36012" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>把 SGD 当作非线性时间序列：固定步长的收敛与在线推断</h3>
-<p class="catalog-citation">Li, J. et al. (2026). Stochastic gradient descent: A nonlinear time series perspective. Journal of the Royal Statistical Society, Series B.</p><p class="catalog-meta">发表日期：2026-11-13</p>
-<p class="catalog-meta">期次日期：2026-11-15</p>
-<p>固定步长的随机梯度下降会在最优点附近持续波动，迭代值之间也存在依赖。文章把 SGD 写成随机函数迭代，用非线性时间序列中的几何矩收缩分析初始值影响如何消退，并研究平均化 SGD 的极限分布与在线推断。作者还通过多个步长的 Richardson–Romberg 外推减少固定步长偏差。相关结论针对文中的强凸目标、独立同分布数据及步长和矩条件，不能直接套用于任意非凸神经网络训练；渐近区间也不等于有限样本覆盖保证。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D&amp;show-results=1" title="全站搜索：随机梯度下降">随机梯度下降</a> · <a class="tag-link" href="?q=%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97&amp;show-results=1" title="全站搜索：时间序列">时间序列</a> · <a class="tag-link" href="?q=%E5%9C%A8%E7%BA%BF%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：在线推断">在线推断</a></p>
-<p class="catalog-actions"><a href="../issues/20261115/#paper-10-1093-jrsssb-qkag141">查看本期</a><a href="https://doi.org/10.1093/jrsssb/qkag141" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>年度收入平稳，为什么月月工资仍会波动？</h3>
+<p class="catalog-citation">Ganong, P. et al. (2026). Earnings Instability. QJE.</p><p class="catalog-meta">发表日期：2026-11-17</p>
+<p class="catalog-meta">期次日期：2026-11-20</p>
+<p>年度收入看起来平稳，是否就意味着家庭每个月都能拿到稳定工资？文章利用美国高频行政数据，考察持续雇佣关系中的月度工资变化。作者发现，年度统计会掩盖月度收入的不稳定，低收入、按小时计酬的劳动者面临更大波动，企业安排的工时变化占有重要位置。文章还讨论收入不稳定与消费波动、离职之间的联系。研究提示，理解家庭财务压力需要观察工资到账的时间结构，不能只看全年收入总额；这些联系也不应直接解释为某项政策的因果效果。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E8%B5%84%E6%B3%A2%E5%8A%A8&amp;show-results=1" title="全站搜索：工资波动">工资波动</a> · <a class="tag-link" href="?q=%E5%8A%B3%E5%8A%A8%E6%94%B6%E5%85%A5&amp;show-results=1" title="全站搜索：劳动收入">劳动收入</a> · <a class="tag-link" href="?q=%E9%AB%98%E9%A2%91%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：高频数据">高频数据</a></p>
+<p class="catalog-actions"><a href="../issues/20261120/#paper-10-1093-qje-qjag059">查看本期</a><a href="https://doi.org/10.1093/qje/qjag059" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>德国工资不平等为何转向？劳动力市场紧张与企业间流动</h3>
-<p class="catalog-citation">Dustmann, C. et al. (2026). Labor market tightness and the reversal of inequality trends in Germany. QJE.</p><p class="catalog-meta">发表日期：2026-11-11</p>
-<p class="catalog-meta">期次日期：2026-11-15</p>
-<p>德国工资分布底部的工资在2010年后开始更快增长，这一转向早于2015年最低工资制度。文章将其与大衰退后更加紧张的劳动力市场联系起来，考察工作之间的流动、从低薪企业转向高薪企业，以及企业工资溢价分布的变化。作者还讨论技能溢价、工人与企业匹配及企业买方力量的变化。研究提供了需求条件和企业间差异如何影响工资不平等的解释视角；宏观趋势与机制证据不能直接替代对最低工资政策的单独因果评价。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E8%B5%84%E4%B8%8D%E5%B9%B3%E7%AD%89&amp;show-results=1" title="全站搜索：工资不平等">工资不平等</a> · <a class="tag-link" href="?q=%E5%8A%B3%E5%8A%A8%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：劳动市场">劳动市场</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E5%B7%A5%E8%B5%84%E5%B7%AE%E5%BC%82&amp;show-results=1" title="全站搜索：企业工资差异">企业工资差异</a></p>
-<p class="catalog-actions"><a href="../issues/20261115/#paper-10-1093-qje-qjag057">查看本期</a><a href="https://doi.org/10.1093/qje/qjag057" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>Probit 工具变量不完全外生时，怎样做敏感性分析？</h3>
+<p class="catalog-citation">Taylor, L.; Wulff, J. N. (2026). Plausibly exogenous instruments in probit models: Sensitivity bounds for average partial and interaction effects. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-17</p>
+<p class="catalog-meta">期次日期：2026-11-20</p>
+<p>工具变量可能并非完全外生时，线性模型中的敏感性区间未必适合二元结果的概率效应。文章将可信外生框架扩展到控制函数 Probit，考察平均偏效应与交互效应，并给出相关区间及覆盖条件。作者强调，外生性偏离须放在正确的潜在尺度上设定，否则可能误校准区间；研究附有 Stata 与 R 实现。方法仍依赖控制函数模型、偏离范围和校准条件，不能仅凭有配套程序就认定工具变量有效。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=Probit&amp;show-results=1" title="全站搜索：Probit">Probit</a> · <a class="tag-link" href="?q=%E6%95%8F%E6%84%9F%E6%80%A7%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：敏感性分析">敏感性分析</a></p>
+<p class="catalog-actions"><a href="../issues/20261120/#paper-arxiv-2611-23438">查看本期</a><a href="https://arxiv.org/abs/2611.23438v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>因子模型怎样比较？把牛市与熊市分开看</h3>
-<p class="catalog-citation">Ahmed, S. et al. (2026). Comparing factor models under regime switching. Management Science.</p><p class="catalog-meta">发表日期：2026-11-13</p>
-<p class="catalog-meta">期次日期：2026-11-15</p>
-<p>一个因子模型在总体样本中领先，并不表示它在每种市场状态下都占优。文章将因子定价模型比较扩展到状态切换情形，指出存在收益状态变化时，无条件平方夏普比率不再是合适的统一比较指标，而应考察给定状态下的条件指标。作者比较多种模型，发现牛市中的领先关系与熊市中的表现并不相同，无条件排序可能掩盖这种差异。结论依赖状态划分和相应统计检验；未检出显著差异不等于证明模型等价，也不构成投资收益承诺。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：资产定价">资产定价</a> · <a class="tag-link" href="?q=%E7%8A%B6%E6%80%81%E5%88%87%E6%8D%A2&amp;show-results=1" title="全站搜索：状态切换">状态切换</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E6%AF%94%E8%BE%83&amp;show-results=1" title="全站搜索：模型比较">模型比较</a></p>
-<p class="catalog-actions"><a href="../issues/20261115/#paper-10-1287-mnsc-2025-04942">查看本期</a><a href="https://doi.org/10.1287/mnsc.2025.04942" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>银行改名能否缓解负面声誉冲击？</h3>
+<p class="catalog-citation">Jaremski, M.; Mitchener, K. J.; Rieder, K. (2026). Banking on a corporate rebrand. Management Science.</p><p class="catalog-meta">发表日期：2026-11-13</p>
+<p class="catalog-meta">期次日期：2026-11-19</p>
+<p>负面舆论冲击之后，企业改名能否改善处境？文章以美国一战时期德语名称银行为历史场景，比较反德情绪冲击后保留原名与改名银行的资产、存款和市场份额变化。作者报告，改名银行受到的不利变化较小，并讨论新名称的类型与结果之间的关系。研究提供了危机品牌调整的历史证据；是否改名并非简单随机决定，不能把这一制度背景下的比较理解为所有企业换名字都会奏效。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%93%81%E7%89%8C%E8%B0%83%E6%95%B4&amp;show-results=1" title="全站搜索：品牌调整">品牌调整</a> · <a class="tag-link" href="?q=%E5%A3%B0%E8%AA%89%E5%86%B2%E5%87%BB&amp;show-results=1" title="全站搜索：声誉冲击">声誉冲击</a> · <a class="tag-link" href="?q=%E9%93%B6%E8%A1%8C%E7%BB%8F%E8%90%A5&amp;show-results=1" title="全站搜索：银行经营">银行经营</a></p>
+<p class="catalog-actions"><a href="../issues/20261119/#paper-10-1287-mnsc-2025-03635">查看本期</a><a href="https://doi.org/10.1287/mnsc.2025.03635" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>企业应对碳税：清洁生产，还是降低产能利用？</h3>
-<p class="catalog-citation">Adbi, A.; Wu, X. (2026). How firms respond to carbon taxation. Organization Science.</p><p class="catalog-meta">发表日期：2026-11-13</p>
-<p class="catalog-meta">期次日期：2026-11-15</p>
-<p>企业减少碳排放，既可能依靠更清洁的生产，也可能只是降低产能利用。本文结合钢厂卫星排放数据，以加拿大碳税的双重差分和跨国堆叠双重差分设计，比较跨国布局与设备技术如何影响这两类调整。作者的分析强调，跨国布局与具体生产技术需要共同考察，不能只按企业是否跨国经营判断减排路径。对碳政策研究，这提醒我们把排放强度与产能利用分开衡量；因果解释仍依赖差分设计的识别条件和样本，不能由排放下降直接推出技术升级。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%A2%B3%E7%A8%8E&amp;show-results=1" title="全站搜索：碳税">碳税</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E5%87%8F%E6%8E%92&amp;show-results=1" title="全站搜索：企业减排">企业减排</a></p>
-<p class="catalog-actions"><a href="../issues/20261115/#paper-10-1287-orsc-2024-19313">查看本期</a><a href="https://doi.org/10.1287/orsc.2024.19313" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>负面环境与社会事件之后，消费者和企业怎样回应？</h3>
+<p class="catalog-citation">Xiao, Z.; Zheng, X.; Zheng, Y. (2026). From incidents to outcomes: consumer reactions and firm responses to negative environmental and social practices. Review of Accounting Studies.</p><p class="catalog-meta">发表日期：2026-11-14</p>
+<p class="catalog-meta">期次日期：2026-11-19</p>
+<p>企业环境或社会事件的负面报道，会带来怎样的消费反应？文章把 SafeGraph 高频门店访问数据与 RepRisk 事件记录相连，考察事件之后的到店行为、企业信息披露和广告支出。作者报告，平均到店量有所下降，不同消费群体和市场环境下的反应存在差异，企业短期自愿披露减少，较长期广告增加。门店访问并不等于销售额，地区差异也不能直接解释为个人偏好的因果效果，结论应结合数据覆盖和事件识别口径阅读。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%B6%88%E8%B4%B9%E8%80%85%E5%8F%8D%E5%BA%94&amp;show-results=1" title="全站搜索：消费者反应">消费者反应</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：企业披露">企业披露</a> · <a class="tag-link" href="?q=%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6&amp;show-results=1" title="全站搜索：环境与社会事件">环境与社会事件</a></p>
+<p class="catalog-actions"><a href="../issues/20261119/#paper-10-1007-s11142-026-09998-5">查看本期</a><a href="https://doi.org/10.1007/s11142-026-09998-5" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-6.html">上一页</a><span aria-current="page">第 7 / 65 页 · 共 641 条</span><a rel="next" href="research-frontier-8.html">下一页</a><a href="research-frontier-65.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-6.html">上一页</a><span aria-current="page">第 7 / 69 页 · 共 684 条</span><a rel="next" href="research-frontier-8.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
 
-<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="llm-agent-2026" data-course-start="2026-11-28" data-course-end="2026-11-29" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1940.html" target="_blank" rel="noopener noreferrer">LLM × Agent：超级研究者专题</a><span class="course-dates">11/28、11/29</span></li><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

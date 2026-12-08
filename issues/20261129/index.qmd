@@ -1,0 +1,89 @@
+---
+title: "连享会 · 快讯 | 2026.11.29"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### Google LangExtract：从文本到结构化数据 {#post-2010}
+
+以教学构造的民事判决书为例，演示 LangExtract 的提取规则、少样本示例、模型调用、原文定位及交互核查，并介绍长文档处理。适合把文本整理为可审查的结构化数据；定位到原文后，仍要核对上下文和研究定义。
+
+标签：<a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a> · <a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a>
+
+<a href="https://www.lianxh.cn/details/2010.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### AI 便宜了一千倍，穷国为什么还可能越落越远？ {#post-2011}
+
+从两国增长模型解释 AI 成本下降与发展差距之间的关系，梳理技能互补、需求饱和和资源竞争等机制，并讨论补贴、培训及跨国转移的政策取舍。文章解读 NBER 工作论文，模型反事实需要结合其假设理解，不能当作已经发生的国家间效果。
+
+标签：<a class="tag-link" href="?q=AI%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：AI经济学">AI经济学</a> · <a class="tag-link" href="?q=%E5%8F%91%E5%B1%95%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：发展经济学">发展经济学</a> · <a class="tag-link" href="?q=%E7%90%86%E8%AE%BA%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：理论模型">理论模型</a>
+
+<a href="https://www.lianxh.cn/details/2011.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 企业心中的资本成本，为什么不同于市场预期回报？ {#paper-10-1093-qje-qjag056}
+
+<p class="myapa">Gormsen, N. J. &amp; Huber, K. (2026). Firms’ perceived cost of capital. The Quarterly Journal of Economics (forthcoming). <a href="https://doi.org/10.1093/qje/qjag056" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Firms%E2%80%99%20perceived%20cost%20of%20capital" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+企业作投资决策时采用的资本成本，是否等于债权人和股东要求的预期回报？文章以人工收集的数据比较企业的资本成本认知与不同定价基准，并用模型讨论这种认知差异如何影响资本配置。它把企业决策中的主观判断与资产定价连接起来；所用基准和资源配置含义依赖模型设定。
+
+标签：<a class="tag-link" href="?q=%E8%B5%84%E6%9C%AC%E6%88%90%E6%9C%AC&amp;show-results=1" title="全站搜索：资本成本">资本成本</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：企业投资">企业投资</a> · <a class="tag-link" href="?q=%E4%B8%BB%E8%A7%82%E4%BF%A1%E5%BF%B5&amp;show-results=1" title="全站搜索：主观信念">主观信念</a>
+
+<small>来源日期：2026-11-26</small>
+
+
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 短期实验应测量什么，才能研究长期处理效应？ {#paper-arxiv-2611-30599}
+
+<p class="myapa">Kawato, K. (2026). What should an experiment measure? Combining a short-term experiment with confounded observational data to identify long-term treatment effects. arXiv. <a href="https://arxiv.org/abs/2611.30599" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2611.30599.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=What%20should%20an%20experiment%20measure%3F%20Combining%20a%20short-term%20experiment%20with%20confounded%20observational%20data%20to%20identify%20long-term%20treatment%20effects" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+长期观察数据可能有未观测混杂，随机实验又缺少长期随访。工作论文研究短期实验该收集哪些粗细程度的处理后测量，才能与观察数据结合识别长期平均处理效应，并提出基于有效影响函数的估计方法。识别依赖排除限制、完备性及测量设计等条件，并非把两类数据合并就能自动消除混杂。
+
+标签：<a class="tag-link" href="?q=%E9%95%BF%E6%9C%9F%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：长期处理效应">长期处理效应</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E8%9E%8D%E5%90%88&amp;show-results=1" title="全站搜索：数据融合">数据融合</a> · <a class="tag-link" href="?q=%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：实验设计">实验设计</a>
+
+<small>来源日期：2026-11-23</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 过度自信指标，是否混入了真实能力？ {#paper-10-1287-mnsc-2024-05184}
+
+<p class="myapa">Spiller, S. A. (2026). Widely used measures of overconfidence are confounded with ability. Management Science. <a href="https://doi.org/10.1287/mnsc.2024.05184" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Widely%20used%20measures%20of%20overconfidence%20are%20confounded%20with%20ability" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+用自我评价减去实际表现来测量过度自信时，表现并不是能力的无误差观测。文章从分析模型与既有研究的重新分析出发，说明常用指标为何可能同时反映能力，并影响与其他行为的相关性解释。它质疑特定测量和推断方式，并不意味着所有信念偏差都可归因于能力。
+
+标签：<a class="tag-link" href="?q=%E8%BF%87%E5%BA%A6%E8%87%AA%E4%BF%A1&amp;show-results=1" title="全站搜索：过度自信">过度自信</a> · <a class="tag-link" href="?q=%E6%B5%8B%E9%87%8F%E8%AF%AF%E5%B7%AE&amp;show-results=1" title="全站搜索：测量误差">测量误差</a> · <a class="tag-link" href="?q=%E8%83%BD%E5%8A%9B%E5%B7%AE%E5%BC%82&amp;show-results=1" title="全站搜索：能力差异">能力差异</a>
+
+<small>来源日期：2026-11-24</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

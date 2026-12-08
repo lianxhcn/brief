@@ -1,0 +1,89 @@
+---
+title: "连享会 · 快讯 | 2026.12.08"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### 理解内生性：遗漏变量与选择偏差 {#post-2029}
+
+在回归框架下联系遗漏变量偏误、混淆、内生性和选择偏差，借 DAG 区分后门路径及对撞结构，并用 Stata 模拟说明系数和区间如何变化。文章摘译并扩展 Stata Blog 的概念讲解，适合在选择识别策略前梳理偏误来源。
+
+标签：<a class="tag-link" href="?q=%E5%86%85%E7%94%9F%E6%80%A7&amp;show-results=1" title="全站搜索：内生性">内生性</a> · <a class="tag-link" href="?q=DAG&amp;show-results=1" title="全站搜索：DAG">DAG</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>
+
+<a href="https://www.lianxh.cn/details/2029.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### 因果推断的三大识别假设 {#post-2030}
+
+从自愿参加的就业培训项目出发，解释潜在结果、一致性、强可忽略性中的条件独立与正值性，以及 SUTVA 的无干扰和处理版本要求。文章讨论重叠诊断、修剪及各类方法与假设的关系，也说明假设分类存在重叠；诊断结果不能替代不可检验假设的论证。
+
+标签：<a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a> · <a class="tag-link" href="?q=%E8%AF%86%E5%88%AB%E5%81%87%E8%AE%BE&amp;show-results=1" title="全站搜索：识别假设">识别假设</a> · <a class="tag-link" href="?q=%E6%BD%9C%E5%9C%A8%E7%BB%93%E6%9E%9C&amp;show-results=1" title="全站搜索：潜在结果">潜在结果</a>
+
+<a href="https://www.lianxh.cn/details/2030.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 一封提醒信，能否打通货币政策的家庭传导？ {#paper-10-1111-jofi-70102}
+
+<p class="myapa">Byrne, S., Devine, K., King, M., Mccarthy, Y., &amp; Palmer, C. (2026). The last mile of monetary policy: Inattention, reminders, and the refinancing channel. The Journal of Finance. <a href="https://doi.org/10.1111/jofi.70102" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=The%20last%20mile%20of%20monetary%20policy%3A%20Inattention%2C%20reminders%2C%20and%20the%20refinancing%20channel" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+借款人可能因注意力不足而错过再融资机会。文章利用爱尔兰家庭的现场实验，区分提醒与披露设计的作用，并把实验结果纳入金融决策模型。它把政策传导中的信息可得性与实际注意力区别开来；效果来自相应借款人群体和沟通方式。
+
+标签：<a class="tag-link" href="?q=%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%91%A9%E6%93%A6&amp;show-results=1" title="全站搜索：注意力摩擦">注意力摩擦</a> · <a class="tag-link" href="?q=%E7%8E%B0%E5%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：现场实验">现场实验</a> · <a class="tag-link" href="?q=%E5%86%8D%E8%9E%8D%E8%B5%84&amp;show-results=1" title="全站搜索：再融资">再融资</a>
+
+<small>来源日期：2026-11-30</small>
+
+
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 计量方法如何演变？一项 AI 辅助主题测量 {#paper-arxiv-2612-08511}
+
+<p class="myapa">Chen, M., Li, T., Liu, H., Tang, T., Yang, K., Zhang, H., Zhang, Z., &amp; Zhou, W. (2026). The evolution of econometric methods: AI-augmented topic modeling. arXiv. <a href="https://arxiv.org/abs/2612.08511v1" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2612.08511.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=The%20evolution%20of%20econometric%20methods%3A%20AI-augmented%20topic%20modeling" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+文章把文献中的概念构造与主题估计分开：先用语言模型识别同义表达和上下文定义，再用可追溯规则跨文献对齐概念，最后估计主题。作者据此研究经济学期刊方法论文的长期变化。它提供文献测量框架，主题含义与趋势仍依赖语料、概念对齐和识别条件。
+
+标签：<a class="tag-link" href="?q=%E4%B8%BB%E9%A2%98%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：主题模型">主题模型</a> · <a class="tag-link" href="?q=%E8%AE%A1%E9%87%8F%E6%96%B9%E6%B3%95&amp;show-results=1" title="全站搜索：计量方法">计量方法</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a>
+
+<small>来源日期：2026-12-05</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 现金转移扩大规模后，局部乘数还能代表全国效果吗？ {#paper-wb-wps11515}
+
+<p class="myapa">Mendes, A., Miyamoto, W., Nguyen, T. L., &amp; Pennings, S. M. (2026). Cash transfers in developing countries: Local multipliers, aggregate effects, and external adjustment. World Bank. <a href="https://doi.org/10.1596/1813-9450-11515" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Cash%20transfers%20in%20developing%20countries%3A%20Local%20multipliers%2C%20aggregate%20effects%2C%20and%20external%20adjustment" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+文章以马拉维现金转移实验的前期资料校准两地区开放经济模型，比较局部与全国效果，并讨论项目扩张时的变化。局部需求收益与汇率、出口和跨地区溢出可能共同作用。这里的规模与政策反事实来自模型，取决于资本流动、汇率制度及家庭约束。
+
+标签：<a class="tag-link" href="?q=%E7%8E%B0%E9%87%91%E8%BD%AC%E7%A7%BB&amp;show-results=1" title="全站搜索：现金转移">现金转移</a> · <a class="tag-link" href="?q=%E5%A4%96%E9%83%A8%E6%95%88%E5%BA%A6&amp;show-results=1" title="全站搜索：外部效度">外部效度</a> · <a class="tag-link" href="?q=%E5%BC%80%E6%94%BE%E7%BB%8F%E6%B5%8E&amp;show-results=1" title="全站搜索：开放经济">开放经济</a>
+
+<small>来源日期：2026-12-07</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

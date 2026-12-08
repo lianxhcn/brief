@@ -8,91 +8,91 @@ title: "新推文 · 第 8 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-7.html">上一页</a><span aria-current="page">第 8 / 9 页 · 共 90 条</span><a rel="next" href="lianxh-new-9.html">下一页</a><a href="lianxh-new-9.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-7.html">上一页</a><span aria-current="page">第 8 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-9.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="catalog-grid">
 <article class="catalog-card">
-<h3>ReproAI-上：向编辑部提交论文复现包前的自动预检</h3>
+<h3>Jev：快速、低成本的语义判断，用于 Agent 分流与文本分析</h3>
 
-<p class="catalog-meta">来源日期：2026-09-03</p>
-<p>介绍 ReproAI 的复现包预检流程：静态检查、问题排序、副本修订和按需运行。适合作为提交前材料检查入口，预检结果仍需结合数据逻辑与研究判断。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=ReproAI&amp;show-results=1" title="全站搜索：ReproAI">ReproAI</a> · <a class="tag-link" href="?q=%E8%AE%BA%E6%96%87%E5%A4%8D%E7%8E%B0&amp;show-results=1" title="全站搜索：论文复现">论文复现</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1912">查看历史条目</a><a href="https://www.lianxh.cn/details/1912.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-03</p>
+<p>文章把 Jev 的 Noul、Choice 和 Score 接口用于 Agent 的任务分流、检索筛选、工具结果检查和上下文管理，再讨论企业文本中关注、计划与实施披露的区分。相较前期接口介绍，本篇增加工作流接入和中文语料验证方案。模型置信指标需校准，披露标签不等于真实采用，效率应按整个流程评估。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Jev&amp;show-results=1" title="全站搜索：Jev">Jev</a> · <a class="tag-link" href="?q=Agent&amp;show-results=1" title="全站搜索：Agent">Agent</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%B5%8B%E9%87%8F&amp;show-results=1" title="全站搜索：文本测量">文本测量</a></p>
+<p class="catalog-actions"><a href="../issues/20261003/#post-1953">查看本期</a><a href="https://www.lianxh.cn/details/1953.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>招聘数据如何进入因果推断？度量误差、平台漂移与识别陷阱</h3>
+<h3>人工标注通过以后，LLM 文本变量还要做哪些验证？</h3>
 
-<p class="catalog-meta">来源日期：2026-09-02</p>
-<p>将招聘文本进入因果分析的风险分为生成变量误差、平台覆盖漂移和设计识别三层。文章分别讨论 DID 与 shift-share 的检查环节，可与前两篇连读。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8B%9B%E8%81%98%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：招聘数据">招聘数据</a> · <a class="tag-link" href="?q=%E5%BA%A6%E9%87%8F%E8%AF%AF%E5%B7%AE&amp;show-results=1" title="全站搜索：度量误差">度量误差</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1909">查看历史条目</a><a href="https://www.lianxh.cn/details/1909.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-02</p>
+<p>以年报中的管理层乐观程度为例，文章说明人工标签与模型高度一致以后仍需完成哪些检验。内容包括区分开发、测试和外推样本，检查关键子样本的系统性误差，以及跨时期、跨行业和合理测量方案的稳定性。测试样本不能反复用于调提示词；总体准确率也不能保证测量误差不影响后续回归和因果解释。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%B5%8B%E9%87%8F&amp;show-results=1" title="全站搜索：文本测量">文本测量</a> · <a class="tag-link" href="?q=%E6%A0%B7%E6%9C%AC%E5%A4%96%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：样本外检验">样本外检验</a> · <a class="tag-link" href="?q=LLM&amp;show-results=1" title="全站搜索：LLM">LLM</a></p>
+<p class="catalog-actions"><a href="../issues/20261002/#post-1950">查看本期</a><a href="https://www.lianxh.cn/details/1950.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>公司给近 4000 名员工配上 AI，谁真正会用？</h3>
+<h3>Stata新命令tvpreg：时变参数回归分析</h3>
 
-<p class="catalog-meta">来源日期：2026-09-02</p>
-<p>文章解读企业内部 GenAI 日志研究，区分使用频率与使用方式，并讨论提示信息和任务组织的衡量。研究来自单一企业的观察资料，适合思考使用质量指标。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E9%87%87%E7%94%A8&amp;show-results=1" title="全站搜索：AI采用">AI采用</a> · <a class="tag-link" href="?q=%E5%8A%B3%E5%8A%A8%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：劳动经济学">劳动经济学</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1910">查看历史条目</a><a href="https://www.lianxh.cn/details/1910.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-02</p>
+<p>文章介绍时变参数回归命令 <code>tvpreg</code>，将固定系数扩展为随时间变化的参数路径，并结合 TVP-VAR、局部投影、工具变量与弱工具变量场景解释语法和图形输出。读者可据此区分参数不稳定与离散结构突变，了解 <code>tvpplot</code> 和 <code>predict</code> 的用法。应用仍需核对时间序列设定、工具变量有效性及所用模型的条件。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=tvpreg&amp;show-results=1" title="全站搜索：tvpreg">tvpreg</a> · <a class="tag-link" href="?q=%E6%97%B6%E5%8F%98%E5%8F%82%E6%95%B0&amp;show-results=1" title="全站搜索：时变参数">时变参数</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261002/#post-1949">查看本期</a><a href="https://www.lianxh.cn/details/1949.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>用 AI-Agent 推送 GitHub：本地仓库同步与授权指南</h3>
+<h3>Stata 新命令 sreg：随机实验的回归系数未必是你关心的平均效应</h3>
 
-<p class="catalog-meta">来源日期：2026-09-01</p>
-<p>从本地文件夹与远程仓库的关系讲起，说明项目边界、授权和同步检查流程。适合作为整理公开附件前的阅读材料。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=GitHub&amp;show-results=1" title="全站搜索：GitHub">GitHub</a> · <a class="tag-link" href="?q=Agent&amp;show-results=1" title="全站搜索：Agent">Agent</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1906">查看历史条目</a><a href="https://www.lianxh.cn/details/1906.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-30</p>
+<p>文章以分层随机实验解释固定效应回归的权重为何可能偏离研究者关心的平均处理效应，并介绍 Stata 命令 <code>sreg</code> 的估计与推断。内容包括人口权重与精度权重、实验前控制变量、与分配设计匹配的标准误及秘鲁学生实验。安装可用 <code>ssc install sreg, all replace</code>。随机分配视频的效应不能直接解释为服药效应，干预后的服药数量也不宜作为估计总效应的控制变量。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=sreg&amp;show-results=1" title="全站搜索：sreg">sreg</a> · <a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：随机实验">随机实验</a> · <a class="tag-link" href="?q=%E5%B9%B3%E5%9D%87%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：平均处理效应">平均处理效应</a></p>
+<p class="catalog-actions"><a href="../issues/20260930/#post-1948">查看本期</a><a href="https://www.lianxh.cn/details/1948.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>招聘数据能测什么？指标构造与 LLM 标注</h3>
+<h3>LLM文本标注：一换 prompt 系数就变号？用 DSL 纠偏</h3>
 
-<p class="catalog-meta">来源日期：2026-09-01</p>
-<p>讨论职位名称、任职要求、技能与任务的不同测量对象，并给出 LLM 标注及人工审计流程。适合在构造企业或地区指标前明确变量含义。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8B%9B%E8%81%98%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：招聘数据">招聘数据</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：文本标注">文本标注</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1908">查看历史条目</a><a href="https://www.lianxh.cn/details/1908.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-30</p>
+<p>文章用 Financial PhraseBank 比较三套提示词生成的情绪标签，说明较高总体准确率仍可能伴随回归系数变号。随后介绍 DSL 如何让人工验证样本进入估计方程，包括 LLM 变量出现在回归两侧以及不等概率抽取标注样本的情形。文中区分真实文本标签实验与模拟的收益变量；校正仍依赖标注质量、已知抽样概率和相应推断条件。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=DSL&amp;show-results=1" title="全站搜索：DSL">DSL</a> · <a class="tag-link" href="?q=%E6%B5%8B%E9%87%8F%E8%AF%AF%E5%B7%AE&amp;show-results=1" title="全站搜索：测量误差">测量误差</a> · <a class="tag-link" href="?q=%E6%8F%90%E7%A4%BA%E8%AF%8D%E6%95%8F%E6%84%9F%E6%80%A7&amp;show-results=1" title="全站搜索：提示词敏感性">提示词敏感性</a></p>
+<p class="catalog-actions"><a href="../issues/20260930/#post-1946">查看本期</a><a href="https://www.lianxh.cn/details/1946.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>招聘数据如何获取？数据来源、去重与字段清洗</h3>
+<h3>LLM 文本标注不再写长答案：Jev 直接返回分类、评分和判断概率</h3>
 
-<p class="catalog-meta">来源日期：2026-09-01</p>
-<p>文章区分招聘广告、职位空缺和实际录用，整理数据获取、去重和字段标准化的工作口径。重点是保留来源和样本覆盖变化，避免把数据管道变化当作招聘需求变化。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8B%9B%E8%81%98%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：招聘数据">招聘数据</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97&amp;show-results=1" title="全站搜索：数据清洗">数据清洗</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1907">查看历史条目</a><a href="https://www.lianxh.cn/details/1907.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-30</p>
+<p>文章介绍 Jev 将文本判断直接输出为类别、评分和概率的接口，比较它与自由文本生成及普通模型结构化输出的差别。重点讨论概率在不同提问形式之间未必一致、排序表现不等于校准良好，以及本地标签对阈值选择的作用。模型输出仍需在自己的类别定义与文本分布上验证，不能把返回概率视为研究变量已通过效度检验。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Jev&amp;show-results=1" title="全站搜索：Jev">Jev</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E7%B1%BB&amp;show-results=1" title="全站搜索：文本分类">文本分类</a> · <a class="tag-link" href="?q=%E6%A6%82%E7%8E%87%E6%A0%A1%E5%87%86&amp;show-results=1" title="全站搜索：概率校准">概率校准</a></p>
+<p class="catalog-actions"><a href="../issues/20260930/#post-1947">查看本期</a><a href="https://www.lianxh.cn/details/1947.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>我会 AI，为什么还拿不到实习？</h3>
+<h3>AI 预测不能直接当真值：如何用少量人工标注改进统计推断？——从 PPI 到 RePPI</h3>
 
-<p class="catalog-meta">来源日期：2026-08-31</p>
-<p>文章从需求澄清、过程留痕、结果核查和汇报四个环节讨论项目能力展示。适合把零散课程作业整理成可检查的求职作品，而不是仅列工具名称。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E6%8A%80%E8%83%BD&amp;show-results=1" title="全站搜索：AI技能">AI技能</a> · <a class="tag-link" href="?q=%E8%81%8C%E4%B8%9A%E5%8F%91%E5%B1%95&amp;show-results=1" title="全站搜索：职业发展">职业发展</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1905">查看历史条目</a><a href="https://www.lianxh.cn/details/1905.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-30</p>
+<p>文章讨论少量人工标签与大量 AI 预测如何共同服务于统计推断，区分直接替换结果变量与利用预测提高效率。通过 PPI、RePPI 的均值和 OLS 设定，解释再校准、三折交叉拟合及标准误计算，并提供 Python 材料。人工验证样本需要与研究总体相匹配，预测准确率不能代替参数和区间的检验；效率改善依赖具体任务。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=PPI&amp;show-results=1" title="全站搜索：PPI">PPI</a> · <a class="tag-link" href="?q=RePPI&amp;show-results=1" title="全站搜索：RePPI">RePPI</a> · <a class="tag-link" href="?q=%E4%BA%BA%E5%B7%A5%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：人工标注">人工标注</a></p>
+<p class="catalog-actions"><a href="../issues/20260930/#post-1945">查看本期</a><a href="https://www.lianxh.cn/details/1945.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>去 AI 味的 10 个 Skills 怎么选？论文、报告和推文不能只靠一套规则</h3>
+<h3>Sphinx + Agent：快速生成 Python 项目主页和在线文档</h3>
 
-<p class="catalog-meta">来源日期：2026-08-31</p>
-<p>按论文、报告和推文等文体比较润色规则，讨论样文、修改边界及验收方法。文章将事实和术语检查放在语言自然度之前，适合制定项目写作规范。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%AD%A6%E6%9C%AF%E5%86%99%E4%BD%9C&amp;show-results=1" title="全站搜索：学术写作">学术写作</a> · <a class="tag-link" href="?q=Skills&amp;show-results=1" title="全站搜索：Skills">Skills</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1904">查看历史条目</a><a href="https://www.lianxh.cn/details/1904.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-29</p>
+<p>文章以 panelcheck_demo 为例，展示如何让本地 Agent 审计 Python 项目，再用 Sphinx、MyST 和 autodoc 组织教程、函数说明与在线主页，并发布到 GitHub Pages。重点是代码更新后哪些说明可自动同步，哪些仍需人工维护；还讨论独立运行示例、doctest 和严格构建检查。文档生成和测试通过各有范围，不能据此推断统计程序已经覆盖所有输入或环境。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Sphinx&amp;show-results=1" title="全站搜索：Sphinx">Sphinx</a> · <a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a> · <a class="tag-link" href="?q=%E9%A1%B9%E7%9B%AE%E6%96%87%E6%A1%A3&amp;show-results=1" title="全站搜索：项目文档">项目文档</a></p>
+<p class="catalog-actions"><a href="../issues/20260929/#post-1944">查看本期</a><a href="https://www.lianxh.cn/details/1944.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>平行趋势不成立怎么办？用 DiDwb、MDiD 和 RD 重新识别政策效果</h3>
+<h3>LLM标注与人工标注高度一致，文本变量就可靠吗？</h3>
 
-<p class="catalog-meta">来源日期：2026-08-29</p>
-<p>围绕空气污染政策评估，解释基线污染与后续趋势相关时的 DID 风险，并比较 DiDwb、MDiD 和 RD 的识别思路。阅读时应同时核对样本与目标参数。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B9%B3%E8%A1%8C%E8%B6%8B%E5%8A%BF&amp;show-results=1" title="全站搜索：平行趋势">平行趋势</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a> · <a class="tag-link" href="?q=%E6%96%AD%E7%82%B9%E5%9B%9E%E5%BD%92&amp;show-results=1" title="全站搜索：断点回归">断点回归</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1902">查看历史条目</a><a href="https://www.lianxh.cn/details/1902.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-29</p>
+<p>文章区分事实提取、规则型分类和解释型构念三类文本任务。LLM 与人工标签高度一致，说明模型能够复现某套参照判断，但还需检查人工标签是否真正对应研究概念。文中讨论编码手册、标注者视角、争议案例及外部效度证据，适合在把文本评分放入回归前检查测量设计。不能仅凭准确率或 F1 值就断言变量可靠，也不能把所有人工分歧都当作随机噪声。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=LLM%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：LLM标注">LLM标注</a> · <a class="tag-link" href="?q=%E6%9E%84%E5%BF%B5%E6%95%88%E5%BA%A6&amp;show-results=1" title="全站搜索：构念效度">构念效度</a> · <a class="tag-link" href="?q=%E7%BC%96%E7%A0%81%E6%89%8B%E5%86%8C&amp;show-results=1" title="全站搜索：编码手册">编码手册</a></p>
+<p class="catalog-actions"><a href="../issues/20260929/#post-1943">查看本期</a><a href="https://www.lianxh.cn/details/1943.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>LLM 文本标注成本降 80%：一次放几条、一次问几个变量？</h3>
+<h3>ChatGPT：数据帝，何许人也？</h3>
 
-<p class="catalog-meta">来源日期：2026-08-29</p>
-<p>文章分别讨论一次提交多条文本与一次标注多个变量的成本和质量权衡。适合在大规模标注前设计小样本校准、保留失败记录并检查下游变量误差。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=LLM&amp;show-results=1" title="全站搜索：LLM">LLM</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：文本标注">文本标注</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1901">查看历史条目</a><a href="https://www.lianxh.cn/details/1901.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-27</p>
+<p>文章梳理陈沁的数据研究路径，重点讨论怎样把公开文本和持续积累的数据转为研究材料：先明确测量对象，再组合语义识别、文本归类、规则提取和规模化处理。阅读价值在于理解研究问题、变量构造与工程实现如何衔接。正文由 ChatGPT 起草、编辑核查，人物介绍和研究案例仍应沿原文来源继续核对；AI 摘要不能替代识别判断与人工质量检查。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%B5%8B%E9%87%8F&amp;show-results=1" title="全站搜索：文本测量">文本测量</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E6%B5%81%E7%A8%8B&amp;show-results=1" title="全站搜索：研究流程">研究流程</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：数据分析">数据分析</a></p>
+<p class="catalog-actions"><a href="../issues/20260927/#post-1942">查看本期</a><a href="https://www.lianxh.cn/details/1942.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-7.html">上一页</a><span aria-current="page">第 8 / 9 页 · 共 90 条</span><a rel="next" href="lianxh-new-9.html">下一页</a><a href="lianxh-new-9.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-7.html">上一页</a><span aria-current="page">第 8 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-9.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
-<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="llm-agent-2026" data-course-start="2026-11-28" data-course-end="2026-11-29" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1940.html" target="_blank" rel="noopener noreferrer">LLM × Agent：超级研究者专题</a><span class="course-dates">11/28、11/29</span></li><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

@@ -1,0 +1,85 @@
+---
+title: "连享会 · 快讯 | 2026.11.28"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### 构建记忆管理器：让 AI Agent 拥有记忆 {#post-2008}
+
+介绍为 Agent 建立记忆管理器的实现流程，涉及数据库、向量检索与辅助依赖，并说明如何存储和召回跨任务信息。适合了解记忆系统的组成和操作关系，具体部署仍需按自身数据、依赖与权限核对。
+
+标签：<a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a>
+
+<a href="https://www.lianxh.cn/details/2008.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### AI 助力大规模复现：社会科学研究的可复现性新范式 {#post-2009}
+
+介绍 AI 辅助大规模论文复现的工作流，将确定性编排、有界修复、代码执行与表格数值核对分开，并附单篇操作材料。能运行与结果匹配是不同验收环节，复现诊断还需解释失败位置和可比条件，原研究报告的成功率不能无条件推广。
+
+标签：<a class="tag-link" href="?q=%E8%AE%BA%E6%96%87%E5%A4%8D%E7%8E%B0&amp;show-results=1" title="全站搜索：论文复现">论文复现</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a>
+
+<a href="https://www.lianxh.cn/details/2009.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 新方法
+
+::: {.brief-entry}
+
+#### tidyMacro：结构 VAR 与局部投影的 R 工具 {#tool-tidymacro-1-1-2}
+
+提供结构向量自回归和局部投影接口，支持递归、长期、外部工具变量及符号约束等识别方式，文档包含与经典研究对应的示例。当前 CRAN 版本为 1.1.2，底层使用 C++，要求 R 4.1 及以上。从源码安装需要编译环境；应依据具体模型核对识别限制及推断方式。维护者提供跨软件比较与复现画廊，使用具体方法时可据此查阅对应示例。
+
+标签：<a class="tag-link" href="?q=%E7%BB%93%E6%9E%84VAR&amp;show-results=1" title="全站搜索：结构VAR">结构VAR</a> · <a class="tag-link" href="?q=%E5%B1%80%E9%83%A8%E6%8A%95%E5%BD%B1&amp;show-results=1" title="全站搜索：局部投影">局部投影</a> · <a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>
+
+<a href="https://cran.r-project.org/package=tidyMacro" target="_blank" rel="noopener noreferrer">CRAN</a>
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### DML 的二阶偏误，何时值得继续修正？ {#paper-arxiv-2611-33069}
+
+<p class="myapa">Chernozhukov, V. &amp; Shi, C. (2026). Pragmatic deeply debiased ML. arXiv. <a href="https://arxiv.org/abs/2611.33069" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2611.33069.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=Pragmatic%20deeply%20debiased%20ML" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+DML 消除一阶正则化偏误后，回归误差与加权误差的配合仍可能留下二阶偏误。工作论文提出用残差学习和独立样本估计相关修正，并把若干深度去偏构造解释为事后回归更新。作者也强调，初始学习器较强时，修正可能小于抽样不确定性，可作为诊断与敏感性分析的一部分；这不是所有 DML 应用都必须加一层修正的结论。
+
+标签：<a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：双重机器学习">双重机器学习</a> · <a class="tag-link" href="?q=%E5%8E%BB%E5%81%8F&amp;show-results=1" title="全站搜索：去偏">去偏</a> · <a class="tag-link" href="?q=%E6%95%8F%E6%84%9F%E6%80%A7%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：敏感性分析">敏感性分析</a>
+
+<small>来源日期：2026-11-24</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 机器学习选出的投资组合，夏普比率怎样推断？ {#paper-arxiv-2611-29747}
+
+<p class="myapa">Barendse, S. &amp; Cheng, M. (2026). Sharpe ratio inference after machine learning. arXiv. <a href="https://arxiv.org/abs/2611.29747" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2611.29747.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=Sharpe%20ratio%20inference%20after%20machine%20learning" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+收益信号由机器学习估计时，夏普比率的不确定性也包含信号估计误差。工作论文用正交组合矩与时间序列交叉拟合构造去偏估计、区间和检验，允许资产数量较多及截面依赖。点估计变化不大并不意味着区间与检验也相同；保证依赖预测误差界和论文设定的组合规则。
+
+标签：<a class="tag-link" href="?q=%E5%A4%8F%E6%99%AE%E6%AF%94%E7%8E%87&amp;show-results=1" title="全站搜索：夏普比率">夏普比率</a> · <a class="tag-link" href="?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：机器学习">机器学习</a> · <a class="tag-link" href="?q=%E4%BA%A4%E5%8F%89%E6%8B%9F%E5%90%88&amp;show-results=1" title="全站搜索：交叉拟合">交叉拟合</a>
+
+<small>来源日期：2026-11-22</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

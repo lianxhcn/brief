@@ -8,9 +8,57 @@ title: "新方法"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 17 页 · 共 164 条</span><a rel="next" href="methods-tools-2.html">下一页</a><a href="methods-tools-17.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 17 页 · 共 170 条</span><a rel="next" href="methods-tools-2.html">下一页</a><a href="methods-tools-17.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>btransport：调查与普查数据结合时的有界迁移敏感性分析</h3>
+
+<p class="catalog-meta">期次日期：2026-12-06</p>
+<p>当离散分类变量只在小型调查中出现、结果变量同时见于调查与普查或行政数据时，btransport 用有界迁移限制分析同一类别在两个单元间的结果均值差异及其跨样本变化。参数控制同一单元内按结果排序后的分布差异，输出识别界及结论翻转的敏感性值，并可通过子抽样推断。各分类在单元内的总体份额仍需能够迁移，单调性等默认限制必须核对；官方示例用模拟数据演示了完整操作流程。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E7%BB%93%E5%90%88&amp;show-results=1" title="全站搜索：数据结合">数据结合</a> · <a class="tag-link" href="?q=%E9%83%A8%E5%88%86%E8%AF%86%E5%88%AB&amp;show-results=1" title="全站搜索：部分识别">部分识别</a> · <a class="tag-link" href="?q=%E6%95%8F%E6%84%9F%E6%80%A7%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：敏感性分析">敏感性分析</a></p>
+<p class="catalog-actions"><a href="../issues/20261206/#tool-btransport-1-0">查看本期</a><a href="https://ideas.repec.org/c/boc/bocode/s460066.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>mergemap：把多个 do-file 中的数据合并过程画成地图</h3>
+
+<p class="catalog-meta">期次日期：2026-11-30</p>
+<p>读取按运行顺序给出的 do-file，记录 merge、append、joinby、cross、frlink 等操作及周边筛选和变形步骤，可输出编号记录、HTML、图形或 Mermaid/DOT。默认 scan 仅静态读取代码；run 模式才实际执行并采集匹配数和重复键。适合接手项目、定位合并问题及整理数据流程附录；动态宏和循环可能无法由静态扫描完全还原，地图也不能替代对合并含义的检查。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%90%88%E5%B9%B6&amp;show-results=1" title="全站搜索：数据合并">数据合并</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E6%BA%AF%E6%BA%90&amp;show-results=1" title="全站搜索：数据溯源">数据溯源</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261130/#tool-mergemap-0-5-6">查看本期</a><a href="https://ideas.repec.org/c/boc/bocode/s460060.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>tidyMacro：结构 VAR 与局部投影的 R 工具</h3>
+
+<p class="catalog-meta">期次日期：2026-11-28</p>
+<p>提供结构向量自回归和局部投影接口，支持递归、长期、外部工具变量及符号约束等识别方式，文档包含与经典研究对应的示例。当前 CRAN 版本为 1.1.2，底层使用 C++，要求 R 4.1 及以上。从源码安装需要编译环境；应依据具体模型核对识别限制及推断方式。维护者提供跨软件比较与复现画廊，使用具体方法时可据此查阅对应示例。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E7%BB%93%E6%9E%84VAR&amp;show-results=1" title="全站搜索：结构VAR">结构VAR</a> · <a class="tag-link" href="?q=%E5%B1%80%E9%83%A8%E6%8A%95%E5%BD%B1&amp;show-results=1" title="全站搜索：局部投影">局部投影</a> · <a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a></p>
+<p class="catalog-actions"><a href="../issues/20261128/#tool-tidymacro-1-1-2">查看本期</a><a href="https://cran.r-project.org/package=tidyMacro" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>LPDDD：带季节基期的堆叠局部投影三重差分</h3>
+
+<p class="catalog-meta">期次日期：2026-11-27</p>
+<p>把事件窗口、处理批次和符合条件的单位组织成堆叠局部投影三重差分，也可切换为双重差分。帮助文件说明季节性基期、从未处理及尚未处理比较组、分期与区间结果及聚类协方差，并提供完整模拟示例。适合需要结合季节数据和动态效应的设计；估计前仍需论证比较组、处理时点和差分识别条件。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%B1%80%E9%83%A8%E6%8A%95%E5%BD%B1&amp;show-results=1" title="全站搜索：局部投影">局部投影</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261127/#tool-lpddd-0-4-0">查看本期</a><a href="https://ideas.repec.org/c/boc/bocode/s460058.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>fewclust：少簇重复二元结果的回归与推断</h3>
+
+<p class="catalog-meta">期次日期：2026-11-26</p>
+<p>用于少量组簇内重复观察的二元结果，默认采用带收敛检查的边际化多层模型，也提供带小样本修正的 GEE 及符号翻转得分检验。0.4.3 是首次 CRAN 发行，NEWS 明确说明拟合及其数值沿用 0.4.2；默认模型失败时的回退路径和收敛信息需要一并查看。文档中的模拟研究支持特定设计下的方法选择，不能据此保证所有少簇样本中的推断。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%B0%91%E7%B0%87%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：少簇推断">少簇推断</a> · <a class="tag-link" href="?q=%E4%BA%8C%E5%85%83%E7%BB%93%E6%9E%9C&amp;show-results=1" title="全站搜索：二元结果">二元结果</a> · <a class="tag-link" href="?q=%E9%87%8D%E5%A4%8D%E6%B5%8B%E9%87%8F&amp;show-results=1" title="全站搜索：重复测量">重复测量</a></p>
+<p class="catalog-actions"><a href="../issues/20261126/#tool-fewclust-0-4-3">查看本期</a><a href="https://cran.r-project.org/package=fewclust" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>ptetools 1.1.0：面板处理效应的共同支撑诊断与推断修复</h3>
+
+<p class="catalog-meta">期次日期：2026-11-24</p>
+<p>将面板处理效应分析拆为整理数据、构造组别和时期、估计组别时期效应及聚合等步骤，便于替换具体估计过程。1.1.0 新增逐单元共同支撑诊断，并改进外推及小处理组的警告；维护者同时列出分位效应置信带、时期重编码及部分聚合推断的修复。使用相关结果时应核对发行说明和比较组定义，不能把诊断通过理解为识别假设已经成立。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：面板处理效应">面板处理效应</a> · <a class="tag-link" href="?q=%E5%85%B1%E5%90%8C%E6%94%AF%E6%92%91&amp;show-results=1" title="全站搜索：共同支撑">共同支撑</a> · <a class="tag-link" href="?q=%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：推断">推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261124/#tool-ptetools-1-1-0">查看本期</a><a href="https://cran.r-project.org/package=ptetools" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>nethist 1.2.0：从多层关系网络提取区块结构</h3>
 
@@ -43,56 +91,8 @@ title: "新方法"
 <p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%BC%82%E5%B8%B8%E6%A3%80%E6%B5%8B&amp;show-results=1" title="全站搜索：异常检测">异常检测</a> · <a class="tag-link" href="?q=%E8%BF%91%E9%82%BB%E6%96%B9%E6%B3%95&amp;show-results=1" title="全站搜索：近邻方法">近邻方法</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E8%B4%A8%E9%87%8F&amp;show-results=1" title="全站搜索：数据质量">数据质量</a></p>
 <p class="catalog-actions"><a href="../issues/20261121/#tool-weird-3-2-0">查看本期</a><a href="https://cran.r-project.org/package=weird" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>ale 0.6.0：为已有模型解释补充统计量与检验</h3>
-
-<p class="catalog-meta">期次日期：2026-11-21</p>
-<p>累积局部效应(ALE)用于解释模型预测随特征变化的规律。ale 0.6.0 新增 <code>append_stats()</code> 和 <code>append_p()</code>，可在已有 ALE 结果上补算统计量或附加由显式参考分布计算的 p 值，不必重新计算 ALE。若要补算 Bootstrap 统计量，原对象须保留逐次重抽样数据；平均曲线和逐点置信区间不能替代这些记录。参考分布须单独生成并满足相应模型与尺度条件，不能把显著的预测关联直接解释为因果效应。可用 <code>install.packages(&quot;ale&quot;)</code> 安装，要求 R 4.2 及以上。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E8%A7%A3%E9%87%8A&amp;show-results=1" title="全站搜索：模型解释">模型解释</a> · <a class="tag-link" href="?q=ALE&amp;show-results=1" title="全站搜索：ALE">ALE</a> · <a class="tag-link" href="?q=Bootstrap&amp;show-results=1" title="全站搜索：Bootstrap">Bootstrap</a></p>
-<p class="catalog-actions"><a href="../issues/20261121/#tool-ale-0-6-0">查看本期</a><a href="https://cran.r-project.org/package=ale" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>APRScenario 0.0.5.0：情景约束怎样更新 SVAR 参数后验？</h3>
-
-<p class="catalog-meta">期次日期：2026-11-21</p>
-<p>给定未来通胀或产出的路径，不仅会改变预测分布，也可能改变对模型参数的判断。APRScenario 0.0.5.0 新增 <code>wz_posterior()</code>，从已有贝叶斯 SVAR 后验抽样计算受情景条件更新的参数后验，支持硬条件、带噪声条件及 APR 算法，并报告权重有效样本量和 KL 散度。输入须是符合要求的等权后验抽样，情景与结构识别假设仍需论证；硬条件下某些路径散度可为无穷，不能机械比较数值。可用 <code>install.packages(&quot;APRScenario&quot;)</code> 安装，要求 R 4.1 及以上及 LAPACK。维护方另指出早期版本的多期响应递推有误，旧情景结果应按发行说明检查。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=SVAR&amp;show-results=1" title="全站搜索：SVAR">SVAR</a> · <a class="tag-link" href="?q=%E6%83%85%E6%99%AF%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：情景分析">情景分析</a> · <a class="tag-link" href="?q=%E8%B4%9D%E5%8F%B6%E6%96%AF%E8%AE%A1%E7%AE%97&amp;show-results=1" title="全站搜索：贝叶斯计算">贝叶斯计算</a></p>
-<p class="catalog-actions"><a href="../issues/20261121/#tool-aprscenario-0-0-5-0">查看本期</a><a href="https://cran.r-project.org/package=APRScenario" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>gptr 1.1.0：在当前 R 会话中记录与回放 Agent 操作</h3>
-
-<p class="catalog-meta">期次日期：2026-11-20</p>
-<p>gptr 让语言模型在当前 R 会话中读取对象、执行代码并保存分析过程，可将已执行代码记录到脚本或研究文档后回放。1.1.0 调整工具调用与检查点开销，并修正撤销时的对象冲突检测等问题；维护者的速度比较不等于跨环境保证。要求 R 4.2 及以上，可用 <code>install.packages(&quot;gptr&quot;)</code> 安装，并另行配置模型接口、CLI 或本地 Ollama。权限检查是提示性保护，不提供隔离环境；远程模型可能接收数据预览，回放代码也会重现其副作用。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=R%20%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：R 工作流">R 工作流</a> · <a class="tag-link" href="?q=Agent&amp;show-results=1" title="全站搜索：Agent">Agent</a> · <a class="tag-link" href="?q=%E4%BB%A3%E7%A0%81%E5%9B%9E%E6%94%BE&amp;show-results=1" title="全站搜索：代码回放">代码回放</a></p>
-<p class="catalog-actions"><a href="../issues/20261120/#tool-gptr-1-1-0">查看本期</a><a href="https://cran.r-project.org/package=gptr" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>fbrglm 0.2.0：正则化回归的秩亏与因子水平处理</h3>
-
-<p class="catalog-meta">期次日期：2026-11-20</p>
-<p>fbrglm 在 glmnet 外提供公式接口，保存训练时的因子水平与对比编码，便于在预测时重建一致的设计矩阵。0.2.0 新增 <code>rank_policy</code>：默认先删除线性相关列，而 <code>keep</code> 将完整设计交给惩罚估计；高维情形尤其需要留意这种差别。当前仅实现 <code>infer=&quot;none&quot;</code>，不提供选择后推断；Cox、多项及多响应路径仍属实验支持。可用 <code>install.packages(&quot;fbrglm&quot;)</code> 安装，另依赖 glmnet 等包。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E6%AD%A3%E5%88%99%E5%8C%96%E5%9B%9E%E5%BD%92&amp;show-results=1" title="全站搜索：正则化回归">正则化回归</a> · <a class="tag-link" href="?q=%E8%AE%BE%E8%AE%A1%E7%9F%A9%E9%98%B5&amp;show-results=1" title="全站搜索：设计矩阵">设计矩阵</a> · <a class="tag-link" href="?q=%E5%9B%A0%E5%AD%90%E7%BC%96%E7%A0%81&amp;show-results=1" title="全站搜索：因子编码">因子编码</a></p>
-<p class="catalog-actions"><a href="../issues/20261120/#tool-fbrglm-0-2-0">查看本期</a><a href="https://cran.r-project.org/package=fbrglm" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>CGEMOD 2.0.0：从社会核算矩阵比较政策情景</h3>
-
-<p class="catalog-meta">期次日期：2026-11-20</p>
-<p>CGEMOD 以社会核算矩阵(SAM)校准单国开放经济的一般均衡模型，可比较取消关税、世界价格变化及不同汇率闭合方式下的情景，并导出宏观和住户结果。文档区分弹性估计的回归诊断与校准模型的均衡、敏感性检查，适合已有 SAM 与 CGE 基础的读者。情景结论依赖账户结构、替代弹性及宏观闭合假设，不等同于从观察数据识别的政策因果效应。当前帮助文件标为 2.0.0(11 月 15 日)，可用 <code>ssc install cgemod</code> 安装；ado 要求 Stata 15 及以上。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%80%E8%88%AC%E5%9D%87%E8%A1%A1&amp;show-results=1" title="全站搜索：一般均衡">一般均衡</a> · <a class="tag-link" href="?q=%E7%A4%BE%E4%BC%9A%E6%A0%B8%E7%AE%97%E7%9F%A9%E9%98%B5&amp;show-results=1" title="全站搜索：社会核算矩阵">社会核算矩阵</a> · <a class="tag-link" href="?q=%E6%94%BF%E7%AD%96%E6%83%85%E6%99%AF&amp;show-results=1" title="全站搜索：政策情景">政策情景</a></p>
-<p class="catalog-actions"><a href="../issues/20261120/#tool-cgemod-2-0-0">查看本期</a><a href="https://ideas.repec.org/c/boc/bocode/s460034.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>coresynth 1.2.0：多种合成控制估计与推断的重要修正</h3>
-
-<p class="catalog-meta">期次日期：2026-11-19</p>
-<p>coresynth 用统一公式接口连接多种合成控制及相关面板估计方法。维护者说明，1.2.0 修正了矩阵补全的惩罚网格、GSC 协变量迭代、SDID/GSC/SI 的重抽样推断及共形区间边界搜索，部分设定的点估计、p 值或置信区间会随之改变。使用旧版的研究者宜保留旧结果，并按 NEWS 核对受影响的设定。统一接口不意味着各方法的识别条件相同，也不保证小样本推断自动有效。可用 <code>install.packages(&quot;coresynth&quot;)</code> 更新，要求 R 4.1 及以上，源代码安装包含 C++ 编译。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%90%88%E6%88%90%E6%8E%A7%E5%88%B6&amp;show-results=1" title="全站搜索：合成控制">合成控制</a> · <a class="tag-link" href="?q=%E6%8E%A8%E6%96%AD%E4%BF%AE%E6%AD%A3&amp;show-results=1" title="全站搜索：推断修正">推断修正</a> · <a class="tag-link" href="?q=%E7%9F%A9%E9%98%B5%E8%A1%A5%E5%85%A8&amp;show-results=1" title="全站搜索：矩阵补全">矩阵补全</a></p>
-<p class="catalog-actions"><a href="../issues/20261119/#tool-coresynth-1-2-0">查看本期</a><a href="https://cran.r-project.org/package=coresynth" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 17 页 · 共 164 条</span><a rel="next" href="methods-tools-2.html">下一页</a><a href="methods-tools-17.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 17 页 · 共 170 条</span><a rel="next" href="methods-tools-2.html">下一页</a><a href="methods-tools-17.html">末页</a></nav>
 
-<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="llm-agent-2026" data-course-start="2026-11-28" data-course-end="2026-11-29" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1940.html" target="_blank" rel="noopener noreferrer">LLM × Agent：超级研究者专题</a><span class="course-dates">11/28、11/29</span></li><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

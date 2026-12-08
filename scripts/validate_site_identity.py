@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 
 from site_config import CONFIG_PATH, ROOT, SITE, date_compact, detail_url, is_demo_issue
+from issue_dates import is_website_only_backfill, website_only_backfill_errors
 
 EXPECTED_CONFIG = {
     "site_title": "连享会 · 快讯",
@@ -88,6 +89,13 @@ def check_pages_and_wechat(issues: list[dict], errors: list[str]) -> None:
         if is_demo_issue(issue):
             if not page_source.exists() or not rendered.exists():
                 errors.append(f"{compact}: DEMO 日期页缺少本地构建产物")
+        errors.extend(f"{compact}: {error}" for error in website_only_backfill_errors(issue))
+        if is_website_only_backfill(issue):
+            # This scope has no historical short version. Any existing dated
+            # original/revision remains a conflict, never a file to overwrite.
+            for path in sorted((ROOT / "publish" / "wechat").glob(f"{day}*.txt")):
+                errors.append(f"{path}: 仅网站补刊不得存在历史微信 TXT")
+            continue
         expected = detail_url(issue)
         output = ROOT / "publish" / "wechat" / f"{day}.txt"
         text = read_text(output, errors)

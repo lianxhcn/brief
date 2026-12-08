@@ -1,0 +1,89 @@
+---
+title: "连享会 · 快讯 | 2026.12.05"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### StatsClaw：AI 协作的统计软件开发工作流 {#post-2023}
+
+介绍 StatsClaw 将统计软件开发拆为职责和信息受限的多 Agent 流程，用理解检查、代码生成和独立验证组织工作。文章以 Probit 案例、角色提示词和 Python 模拟代码说明实施方式；其案例结果对应特定任务，应用到新方法时仍须设计独立的数值核验依据。
+
+标签：<a class="tag-link" href="?q=%E7%BB%9F%E8%AE%A1%E8%BD%AF%E4%BB%B6&amp;show-results=1" title="全站搜索：统计软件">统计软件</a> · <a class="tag-link" href="?q=%E7%8B%AC%E7%AB%8B%E9%AA%8C%E8%AF%81&amp;show-results=1" title="全站搜索：独立验证">独立验证</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a>
+
+<a href="https://www.lianxh.cn/details/2023.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### 如何搭建团队的 AI 提示词库：集中管理、模板复用与持续维护 {#post-2024}
+
+围绕集中管理、检索、模板复用和持续维护介绍团队提示词库，给出权限、文件夹、标签、命名和模板示例。文章编译自实践指南，适合研究团队把常见任务的要求与质量审查留在可维护资料中，并按实际任务持续调整。
+
+标签：<a class="tag-link" href="?q=%E6%8F%90%E7%A4%BA%E8%AF%8D%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：提示词管理">提示词管理</a> · <a class="tag-link" href="?q=%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C&amp;show-results=1" title="全站搜索：团队协作">团队协作</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a>
+
+<a href="https://www.lianxh.cn/details/2024.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 资产定价中的少数因子假设，怎样检验？ {#paper-10-1093-rfs-hhag102}
+
+<p class="myapa">He, J., Zhao, L., &amp; Zhou, G. (2026). A sparsity test of the factor loading matrix: A diagnostic tool in asset pricing. The Review of Financial Studies (forthcoming). <a href="https://doi.org/10.1093/rfs/hhag102" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=A%20sparsity%20test%20of%20the%20factor%20loading%20matrix%3A%20A%20diagnostic%20tool%20in%20asset%20pricing" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+少数因子是否足以解释收益的共同变动，是特征型资产定价模型的关键问题。文章提出因子载荷矩阵的稀疏性检验，用于判断数据需要较低维还是较丰富的因子结构。它提供模型诊断工具，具体因子数量与结论仍依赖所检验的模型、资产集合与样本。
+
+标签：<a class="tag-link" href="?q=%E5%9B%A0%E5%AD%90%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：因子模型">因子模型</a> · <a class="tag-link" href="?q=%E7%A8%80%E7%96%8F%E6%80%A7%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：稀疏性检验">稀疏性检验</a> · <a class="tag-link" href="?q=%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：资产定价">资产定价</a>
+
+<small>来源日期：2026-11-30</small>
+
+
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 房价上涨带来的房产税，如何影响不愿借款的业主？ {#paper-10-1093-restud-rdag127}
+
+<p class="myapa">Wong, F. (2026). Taxing homeowners who can&#x27;t or won&#x27;t borrow. Review of Economic Studies (forthcoming). <a href="https://doi.org/10.1093/restud/rdag127" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Taxing%20homeowners%20who%20can%27t%20or%20won%27t%20borrow" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+房产升值并不自动变成可用于缴税的现金。文章利用美国业主行政资料研究房产税上涨后的消费、财务困境与迁居，并区分流动性约束和不愿负债的行为。它提示分析住房税负时需要同时考虑资产价值与现金流；福利比较依赖作者的分析框架。
+
+标签：<a class="tag-link" href="?q=%E6%88%BF%E4%BA%A7%E7%A8%8E&amp;show-results=1" title="全站搜索：房产税">房产税</a> · <a class="tag-link" href="?q=%E5%AE%B6%E5%BA%AD%E6%B5%81%E5%8A%A8%E6%80%A7&amp;show-results=1" title="全站搜索：家庭流动性">家庭流动性</a> · <a class="tag-link" href="?q=%E4%BD%8F%E6%88%BF&amp;show-results=1" title="全站搜索：住房">住房</a>
+
+<small>来源日期：2026-11-23</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 竞争更激烈，企业就会披露更多信息吗？ {#paper-10-1093-restud-rdag129}
+
+<p class="myapa">Boleslavsky, R. &amp; Krasteva, S. (2026). Limits of disclosure in search markets. Review of Economic Studies (forthcoming). <a href="https://doi.org/10.1093/restud/rdag129" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Limits%20of%20disclosure%20in%20search%20markets" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+文章研究搜索成本不同的消费者共同参与市场时，企业会披露多少信息。模型中，容易比较产品的消费者鼓励真实披露，搜索成本较高的消费者则可能形成隐瞒激励，因此激烈竞争也可能伴随部分披露。消费者福利的变化并不一致，结论取决于搜索成本与市场结构。
+
+标签：<a class="tag-link" href="?q=%E6%90%9C%E7%B4%A2%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：搜索市场">搜索市场</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：信息披露">信息披露</a> · <a class="tag-link" href="?q=%E6%B6%88%E8%B4%B9%E8%80%85%E5%BC%82%E8%B4%A8%E6%80%A7&amp;show-results=1" title="全站搜索：消费者异质性">消费者异质性</a>
+
+<small>来源日期：2026-11-23</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

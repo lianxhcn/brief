@@ -8,91 +8,91 @@ title: "新推文 · 第 6 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-5.html">上一页</a><span aria-current="page">第 6 / 9 页 · 共 90 条</span><a rel="next" href="lianxh-new-7.html">下一页</a><a href="lianxh-new-9.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-5.html">上一页</a><span aria-current="page">第 6 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-7.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="catalog-grid">
 <article class="catalog-card">
-<h3>CatalyzeX：查论文，顺手找代码</h3>
+<h3>LLM 文本标注：准确率很高，回归结论就可靠吗？</h3>
 
-<p class="catalog-meta">期次日期：2026-09-23</p>
-<p>文章演示从论文题名或研究主题进入 CatalyzeX，再沿代码入口核对 GitHub 仓库的方法，并介绍在 Google Scholar 结果旁查找实现的浏览器扩展。经管读者可用于寻找文本分析、因果机器学习与预测算法的实现线索。找到仓库后仍要确认作者、论文版本、数据与依赖；代码链接不等于完整复现包，没有按钮也不等于没有公开代码。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%AE%BA%E6%96%87%E4%BB%A3%E7%A0%81&amp;show-results=1" title="全站搜索：论文代码">论文代码</a> · <a class="tag-link" href="?q=%E5%A4%8D%E7%8E%B0%E6%9D%90%E6%96%99&amp;show-results=1" title="全站搜索：复现材料">复现材料</a> · <a class="tag-link" href="?q=CatalyzeX&amp;show-results=1" title="全站搜索：CatalyzeX">CatalyzeX</a></p>
-<p class="catalog-actions"><a href="../issues/20260923/#post-1937">查看本期</a><a href="https://www.lianxh.cn/details/1937.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-22</p>
+<p>推文用教学反例说明：相同准确率甚至相同混淆矩阵，仍可能对应方向相反的回归系数。文章给出独立人工验证、分组误判检查和固定样本的提示词敏感性分析，并介绍 DSL 校正的条件；附无需调用 API 的 Python 示例。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：文本标注">文本标注</a> · <a class="tag-link" href="?q=%E6%B5%8B%E9%87%8F%E8%AF%AF%E5%B7%AE&amp;show-results=1" title="全站搜索：测量误差">测量误差</a> · <a class="tag-link" href="?q=%E4%BA%BA%E5%B7%A5%E9%AA%8C%E8%AF%81&amp;show-results=1" title="全站搜索：人工验证">人工验证</a></p>
+<p class="catalog-actions"><a href="../issues/20261022/#lianxh-1976">查看本期</a><a href="https://www.lianxh.cn/details/1976.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>Stata 命令 xttestpanel：面板数据模型跑完后，六项检验一起做</h3>
+<h3>面板中介分析+双重机器学习：识别、估计与研究设计</h3>
 
-<p class="catalog-meta">期次日期：2026-09-22</p>
-<p>文章用 xttestpanel 整理线性面板模型的异方差、序列相关、截面相关、函数形式、Hausman 与 VIF 六类诊断，并提供真实数据和固定种子模拟示例。安装命令为 <code>ssc install xttestpanel</code>。检验应结合样本结构与原假设解释，缺失结果不等于不拒绝，Hausman 也不是 FE/RE 自动选择器；单次模拟不构成检验性能验证。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：面板数据">面板数据</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E8%AF%8A%E6%96%AD&amp;show-results=1" title="全站搜索：模型诊断">模型诊断</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
-<p class="catalog-actions"><a href="../issues/20260922/#post-1936">查看本期</a><a href="https://www.lianxh.cn/details/1936.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-20</p>
+<p>文章围绕历史相关的直接、间接与总效应，介绍面板中介分析中的一阶差分、个体层面交叉拟合和联合 DML–GMM。固定效应与灵活控制不能自动解决时变未观测混杂，处理路径、当期时序和序贯识别条件仍需结合研究背景论证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：面板数据">面板数据</a> · <a class="tag-link" href="?q=%E4%B8%AD%E4%BB%8B%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：中介分析">中介分析</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：双重机器学习">双重机器学习</a></p>
+<p class="catalog-actions"><a href="../issues/20261020/#lianxh-1974">查看本期</a><a href="https://www.lianxh.cn/details/1974.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>Harness 和 Agent 到底有什么区别？</h3>
+<h3>从线性模型说起：关于统计建模的一些思考</h3>
 
-<p class="catalog-meta">期次日期：2026-09-22</p>
-<p>文章区分模型、Agent 与 Harness：模型生成判断，Harness 提供工具、权限、记忆和反馈，Agent 在这些条件下持续执行任务。以 DeepSeek Harness 演示工作区、模型和插件配置，建议先用只读权限检查项目。适合理解研究自动化的运行条件；接入更多工具并不等于任务结果已经可靠。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Agent&amp;show-results=1" title="全站搜索：Agent">Agent</a> · <a class="tag-link" href="?q=Harness&amp;show-results=1" title="全站搜索：Harness">Harness</a> · <a class="tag-link" href="?q=%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：工作流">工作流</a></p>
-<p class="catalog-actions"><a href="../issues/20260922/#post-1935">查看本期</a><a href="https://www.lianxh.cn/details/1935.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-20</p>
+<p>文章以住房租金为例，区分条件均值、分位数、方差和完整条件分布，串联线性回归、GLM 与 OLS、GMM、MLE。它强调先明确预测、描述或干预问题，再选择模型假设和推断方法；估计方法本身不能提供因果识别。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BB%9F%E8%AE%A1%E5%BB%BA%E6%A8%A1&amp;show-results=1" title="全站搜索：统计建模">统计建模</a> · <a class="tag-link" href="?q=%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92&amp;show-results=1" title="全站搜索：线性回归">线性回归</a></p>
+<p class="catalog-actions"><a href="../issues/20261020/#lianxh-1973">查看本期</a><a href="https://www.lianxh.cn/details/1973.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>ChatGPT、Codex 怎么用才不浪费额度？</h3>
+<h3>用大白话绘制科研图：scipilot-figure-skill</h3>
 
-<p class="catalog-meta">期次日期：2026-09-22</p>
-<p>文章把使用 AI 的成本拆成额度、等待时间和人工切换成本，通过任务边界、交付物和验收条件讨论如何安排问答与代码执行。对研究者的启发是先明确需要讨论问题还是修改文件，再选择工作入口与推理强度，避免反复搬运上下文。产品规则具有时效性，具体可用入口与用量仍应以账户当时显示为准。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E4%BB%BB%E5%8A%A1%E5%88%86%E6%B5%81&amp;show-results=1" title="全站搜索：任务分流">任务分流</a> · <a class="tag-link" href="?q=%E9%A2%9D%E5%BA%A6%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：额度管理">额度管理</a></p>
-<p class="catalog-actions"><a href="../issues/20260922/#post-1932">查看本期</a><a href="https://www.lianxh.cn/details/1932.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-18</p>
+<p>文章以五幅世界银行数据图为例，演示在 Codex 中安装 scipilot-figure-skill、检查 Python 与中文字体，再用自然语言完成取数、绘图和返修。重点是按实际展示尺寸检查图例、刻度与样本口径，并在调整样式时保留数据和统计设定。AI 生成的图形仍需核对指标、样本与解释。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%A7%91%E7%A0%94%E7%BB%98%E5%9B%BE&amp;show-results=1" title="全站搜索：科研绘图">科研绘图</a> · <a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a> · <a class="tag-link" href="?q=AI-Agent&amp;show-results=1" title="全站搜索：AI-Agent">AI-Agent</a></p>
+<p class="catalog-actions"><a href="../issues/20261018/#lianxh-1972">查看本期</a><a href="https://www.lianxh.cn/details/1972.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>连续 DID：系数分解、适用条件与 Stata 和 Python 实现</h3>
+<h3>HANK、OLG、BLP：家庭差异、世代交叠与市场结构</h3>
 
-<p class="catalog-meta">期次日期：2026-09-21</p>
-<p>文章用可手算的两期例子，将连续处理 DID 系数分解为处理组与控制组的比较，以及处理组内部的强度比较，并给出 Stata 与 Python 配套程序。读者可以据此检查一个系数混合了哪些差异。分解是理解回归的工具；把强度斜率解释为因果效应，还需要相应识别条件，普通平行趋势不能自动排除处理收益选择。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BF%9E%E7%BB%ADDID&amp;show-results=1" title="全站搜索：连续DID">连续DID</a> · <a class="tag-link" href="?q=%E5%A4%84%E7%90%86%E5%BC%BA%E5%BA%A6&amp;show-results=1" title="全站搜索：处理强度">处理强度</a> · <a class="tag-link" href="?q=%E5%B9%B3%E8%A1%8C%E8%B6%8B%E5%8A%BF&amp;show-results=1" title="全站搜索：平行趋势">平行趋势</a></p>
-<p class="catalog-actions"><a href="../issues/20260921/#post-1933">查看本期</a><a href="https://www.lianxh.cn/details/1933.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-14</p>
+<p>推文分别用货币政策、养老金与差异化产品市场解释 HANK、OLG 和 BLP：家庭异质性、世代交叠与需求估计各解决不同问题。这些模型名称不处于同一分类层级，阅读时应区分经济环境、行为关系和估计框架，避免把缩写当作可直接替换的模型菜单。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%80%E8%88%AC%E5%9D%87%E8%A1%A1&amp;show-results=1" title="全站搜索：一般均衡">一般均衡</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a> · <a class="tag-link" href="?q=%E6%94%BF%E7%AD%96%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：政策分析">政策分析</a></p>
+<p class="catalog-actions"><a href="../issues/20261014/#post-1971">查看本期</a><a href="https://www.lianxh.cn/details/1971.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>readraster：在 Stata 里直接读 GeoTIFF 和 NetCDF 地理栅格数据</h3>
+<h3>DSGE、CGE、QSM：三种一般均衡模型怎么看、怎么选？</h3>
 
-<p class="catalog-meta">期次日期：2026-09-21</p>
-<p>文章介绍在 Stata 中读取 GeoTIFF 和 NetCDF，并通过行政区分区统计或点位匹配整理研究数据，附夜间灯光、气候数据及湖南地区示例。安装入口为 <code>ssc install readraster</code>，部分功能需要配置 Java 依赖。实际使用应先核对坐标系、缺失值和聚合口径；气候情景输出也不能当作已经发生的天气观测。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9C%B0%E7%90%86%E6%A0%85%E6%A0%BC&amp;show-results=1" title="全站搜索：地理栅格">地理栅格</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E7%A9%BA%E9%97%B4%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：空间数据">空间数据</a></p>
-<p class="catalog-actions"><a href="../issues/20260921/#post-1934">查看本期</a><a href="https://www.lianxh.cn/details/1934.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-14</p>
+<p>推文以提前宣布提高钢材关税为例，说明一般均衡中的价格、收入和市场反馈，再比较 DSGE 的跨期调整、CGE 的部门联系与 QSM 的空间配置。三种名称对应常见建模重心，并非互斥分类；选模型前应先明确政策问题和需要保留的传导机制。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%80%E8%88%AC%E5%9D%87%E8%A1%A1&amp;show-results=1" title="全站搜索：一般均衡">一般均衡</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a> · <a class="tag-link" href="?q=%E6%94%BF%E7%AD%96%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：政策分析">政策分析</a></p>
+<p class="catalog-actions"><a href="../issues/20261014/#post-1970">查看本期</a><a href="https://www.lianxh.cn/details/1970.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>llm-for-zotero 实操指南：在 Zotero 里把一篇论文读透</h3>
+<h3>结构模型速览：研究思路与知识地图</h3>
 
-<p class="catalog-meta">期次日期：2026-09-14</p>
-<p>文章在 Zotero 阅读器中组织论文提问、原文定位、跨论文比较和笔记保存，并说明复杂 PDF 的解析及 Agent 文库操作。读者可按示例核查表格和识别策略；AI 回答适合辅助阅读，关键数字与结论仍须回到原文，云端模型或解析服务的数据去向也需留意。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Zotero&amp;show-results=1" title="全站搜索：Zotero">Zotero</a> · <a class="tag-link" href="?q=%E8%AE%BA%E6%96%87%E7%B2%BE%E8%AF%BB&amp;show-results=1" title="全站搜索：论文精读">论文精读</a> · <a class="tag-link" href="?q=%E8%AF%81%E6%8D%AE%E6%A0%B8%E9%AA%8C&amp;show-results=1" title="全站搜索：证据核验">证据核验</a></p>
-<p class="catalog-actions"><a href="../issues/20260914/#post-1931">查看本期</a><a href="https://www.lianxh.cn/details/1931.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-13</p>
+<p>推文从主体、目标、约束和市场联系出发，梳理结构模型的研究步骤，并比较局部均衡与一般均衡以及 DSGE、CGE、QSM 等模型传统。读者可据此辨认论文中的行为关系和反事实问题；模型能够求解并不保证参数可识别，仍需核对数据提供的经验约束。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E8%AF%86%E5%88%AB&amp;show-results=1" title="全站搜索：因果识别">因果识别</a> · <a class="tag-link" href="?q=%E5%8F%8D%E4%BA%8B%E5%AE%9E&amp;show-results=1" title="全站搜索：反事实">反事实</a></p>
+<p class="catalog-actions"><a href="../issues/20261013/#post-1968">查看本期</a><a href="https://www.lianxh.cn/details/1968.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>annotaid：不用写代码，在本地批量实现文本标注</h3>
+<h3>简约式估计与结构估计：大牛们如何看？</h3>
 
-<p class="catalog-meta">期次日期：2026-09-14</p>
-<p>文章介绍用 annotaid 连接本地大语言模型，对 CSV 中的文本列批量生成标签，并给出 Windows 配置、标注规则和结果检查流程。界面降低操作门槛，研究者仍需定义类别、抽样核验和分析错误；文中作者报告的英文效果不能直接当作中文任务的准确率。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：文本标注">文本标注</a> · <a class="tag-link" href="?q=%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：本地模型">本地模型</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a></p>
-<p class="catalog-actions"><a href="../issues/20260914/#post-1930">查看本期</a><a href="https://www.lianxh.cn/details/1930.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-13</p>
+<p>推文结合多位经济学家的访谈和研究，解释可信因果识别与结构反事实怎样衔接。已经观察到的政策变化可以约束行为参数，但预测尚未实施的政策还需要说明机制、参数稳定性和均衡反馈。适合在立题时判断是否需要完整结构模型，以及新增假设能否获得经验支持。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E8%AF%86%E5%88%AB&amp;show-results=1" title="全站搜索：因果识别">因果识别</a> · <a class="tag-link" href="?q=%E5%8F%8D%E4%BA%8B%E5%AE%9E&amp;show-results=1" title="全站搜索：反事实">反事实</a></p>
+<p class="catalog-actions"><a href="../issues/20261013/#post-1967">查看本期</a><a href="https://www.lianxh.cn/details/1967.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>AI 我知道-07：知识图谱如何用于研究？工具、提示词与工作流</h3>
+<h3>QSM-量化空间模型：4 篇综述和 39 篇论文</h3>
 
-<p class="catalog-meta">期次日期：2026-09-10</p>
-<p>文章把论文拆成带来源、页码和限定条件的知识卡片，再讨论何时需要将卡片连接为知识图谱。它区分文献网络、向量 RAG 与 GraphRAG，并给出小规模文献库的字段、提示词和核验流程；模型抽取的关系仍是候选证据，不能直接当作综述结论。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1&amp;show-results=1" title="全站搜索：知识图谱">知识图谱</a> · <a class="tag-link" href="?q=%E7%9F%A5%E8%AF%86%E5%8D%A1%E7%89%87&amp;show-results=1" title="全站搜索：知识卡片">知识卡片</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E7%BB%BC%E8%BF%B0&amp;show-results=1" title="全站搜索：文献综述">文献综述</a></p>
-<p class="catalog-actions"><a href="../issues/20260910/#post-1929">查看本期</a><a href="https://www.lianxh.cn/details/1929.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-12</p>
+<p>推文以四篇综述为入口，梳理 QSM 从地区间贸易与迁移扩展到城市内部结构、人口异质性和动态调整的研究线索，并提供进一步阅读的论文地图。初学者可先辨认不同模型增加了哪些空间联系，再按自己的研究问题选择阅读路径。它适合搭建文献框架，具体模型和识别条件仍需回到原论文核对。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=QSM&amp;show-results=1" title="全站搜索：QSM">QSM</a> · <a class="tag-link" href="?q=%E7%A9%BA%E9%97%B4%E5%9D%87%E8%A1%A1&amp;show-results=1" title="全站搜索：空间均衡">空间均衡</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB&amp;show-results=1" title="全站搜索：文献阅读">文献阅读</a></p>
+<p class="catalog-actions"><a href="../issues/20261012/#post-1966">查看本期</a><a href="https://www.lianxh.cn/details/1966.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>从美欧调查看「AI 采用」的测量、组织扩散与因果识别</h3>
+<h3>QSM 的建模视角与思路：六篇经典论文解读</h3>
 
-<p class="catalog-meta">期次日期：2026-09-09</p>
-<p>文章从工人和企业调查出发，区分 AI 暴露、实际采用、使用强度与生产率结果，解释问卷口径和组织部署如何改变指标含义。对于使用年报、招聘或调查数据研究 AI 的读者，可借鉴其观察单位、时间窗口和采用路径的核对思路；行业相关性仍不能直接解释为因果效应。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%20%E9%87%87%E7%94%A8&amp;show-results=1" title="全站搜索：AI 采用">AI 采用</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E8%B0%83%E6%9F%A5&amp;show-results=1" title="全站搜索：企业调查">企业调查</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E8%AF%86%E5%88%AB&amp;show-results=1" title="全站搜索：因果识别">因果识别</a></p>
-<p class="catalog-actions"><a href="../issues/20260909/#post-1927">查看本期</a><a href="https://www.lianxh.cn/details/1927.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-10-12</p>
+<p>推文通过六篇经典论文比较 QSM 的关键建模选择，从商品采购、人口空间配置到通勤、福利与动态增长，说明主体选择如何与市场出清共同构成空间均衡。适合带着工资、住房、贸易和迁居之间的联系阅读公式。文章强调，各篇模型的假设不能拼接成通用方程；反事实结果取决于所选机制及参数。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=QSM&amp;show-results=1" title="全站搜索：QSM">QSM</a> · <a class="tag-link" href="?q=%E7%A9%BA%E9%97%B4%E5%9D%87%E8%A1%A1&amp;show-results=1" title="全站搜索：空间均衡">空间均衡</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB&amp;show-results=1" title="全站搜索：文献阅读">文献阅读</a></p>
+<p class="catalog-actions"><a href="../issues/20261012/#post-1965">查看本期</a><a href="https://www.lianxh.cn/details/1965.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-5.html">上一页</a><span aria-current="page">第 6 / 9 页 · 共 90 条</span><a rel="next" href="lianxh-new-7.html">下一页</a><a href="lianxh-new-9.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-5.html">上一页</a><span aria-current="page">第 6 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-7.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
-<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="llm-agent-2026" data-course-start="2026-11-28" data-course-end="2026-11-29" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1940.html" target="_blank" rel="noopener noreferrer">LLM × Agent：超级研究者专题</a><span class="course-dates">11/28、11/29</span></li><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

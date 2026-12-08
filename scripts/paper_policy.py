@@ -3,7 +3,7 @@ import json
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
-from issue_dates import review_date
+from issue_dates import review_date, is_website_only_backfill, CURRENT_BACKFILL_DECISION
 
 POLICY = json.loads((Path(__file__).resolve().parents[1] / 'config/paper-policy.json').read_text(encoding='utf-8-sig'))
 
@@ -22,7 +22,7 @@ def url(value):
     parsed = urlparse(value if isinstance(value, str) else '')
     return parsed.scheme in ('http', 'https') and bool(parsed.netloc)
 
-def coverage(rows, expected, today, max_age, label):
+def coverage(rows, expected, today, max_age, label, *, prior_day_cutoff=None):
     errors = []
     if not isinstance(rows, list):
         return [f'{label}: 缺少逐来源检索记录。']
@@ -48,7 +48,10 @@ def coverage(rows, expected, today, max_age, label):
             start = date.fromisoformat(effective.get('window_start', ''))
             end = date.fromisoformat(effective.get('window_end', ''))
             valid = valid and 0 <= (today - checked).days <= max_age
-            valid = valid and end == checked and (end - start).days >= 14
+            same_day = end == checked
+            actual_backfill_window = (prior_day_cutoff is not None and checked == today
+                                      and end == prior_day_cutoff)
+            valid = valid and (same_day or actual_backfill_window) and (end - start).days >= 14
         except (ValueError, TypeError):
             valid = False
         if not valid:
@@ -69,8 +72,11 @@ def paper_policy_errors(issue):
     review = issue.get('paper_review')
     if not isinstance(review, dict):
         return ['C-23: 缺少 paper_review，不能以 arXiv 单一检索代替来源覆盖。']
-    errors = coverage(review.get('journal_checks'), TOP, today, POLICY['journal_check_max_age_days'], 'Top Journal')
-    errors += coverage(review.get('working_paper_checks'), {norm(s) for s in POLICY['working_paper_sources']}, today, POLICY['working_paper_check_max_age_days'], 'Working paper')
+    cutoff = (date(2026,12,8) if today==date(2026,12,9)
+              and issue.get('backfill',{}).get('decision_id')==CURRENT_BACKFILL_DECISION
+              and is_website_only_backfill(issue) else None)
+    errors = coverage(review.get('journal_checks'), TOP, today, POLICY['journal_check_max_age_days'], 'Top Journal',prior_day_cutoff=cutoff)
+    errors += coverage(review.get('working_paper_checks'), {norm(s) for s in POLICY['working_paper_sources']}, today, POLICY['working_paper_check_max_age_days'], 'Working paper',prior_day_cutoff=cutoff)
     papers = issue.get('papers', [])
     core = [p for p in papers if p.get('priority') == 'core']
     formal = lambda p: p.get('publication_status') in ('published', 'forthcoming')

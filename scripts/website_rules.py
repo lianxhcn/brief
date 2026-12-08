@@ -4,7 +4,7 @@ import hashlib
 from pathlib import Path
 from website_citations import bibliography_metadata, arxiv_pdf
 from trial_selection import identities
-from issue_dates import review_date, item_evaluation_as_of, item_evaluation_date, item_website_record_date, website_addition_errors
+from issue_dates import review_date, item_evaluation_as_of, item_evaluation_date, item_website_record_date, website_addition_errors, backfill_source_date
 from conference_policy import conference_window, conference_publication_errors
 
 CATEGORIES = ('lianxh_posts', 'papers', 'tools', 'research_resources', 'conference_calls')
@@ -87,7 +87,9 @@ def check_website(issue, root=None):
             for field in ('source_url','retrieved_date','published_date'):
                 if not item.get(field): errors.append(item['id'] + ': 补录缺少 ' + field)
             try:
-                source_day=date.fromisoformat(item.get('release_date') if category=='tools' else item['published_date'])
+                source_day=(backfill_source_date(issue,item,category)
+                            if category=='conference_calls' and item.get('published_date')=='unknown' and 'backfill' in issue
+                            else date.fromisoformat(item.get('release_date') if category=='tools' else item['published_date']))
                 source_limit=item_website_record_date(issue,item) if 'website_addition' in item else issue['date']
                 if source_day > date.fromisoformat(source_limit): errors.append(item['id'] + ': 来源晚于期次，不得倒填')
                 age=(date.fromisoformat(issue['date'])-source_day).days

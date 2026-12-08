@@ -2,9 +2,89 @@
 from lianxh_exclusions import screen_post, normalized_url
 from datetime import datetime, time, timedelta
 from trial_selection import evaluation, exact_date, identities, publication_events
+import re
+
+QUEUE_POLICY = 'D-20261209-01'
 
 
-def coverage_errors(coverage, core_posts, as_of, observed_posts, history=()):
+def _queue_coverage_errors(coverage, core_posts, as_of, observed_posts, history, website_posts):
+    """Explicit, evidence-bound backlog arrangement; never claim full coverage.
+
+    No record is turned into a short-version publication by this function.
+    Unknown baseline facts remain unknown in the caller's immutable input.
+    """
+    errors=[]
+    if coverage.get('status') != 'queue-managed':
+        errors.append('C-08 队列须保留 queue-managed，不得冒称 complete')
+    evidence=coverage.get('queue_evidence',{})
+    if not (isinstance(evidence,dict) and evidence.get('source') and evidence.get('locator')
+            and re.fullmatch(r'[a-fA-F0-9]{64}',str(evidence.get('sha256','')))):
+        errors.append('C-08 队列缺来源、定位和 SHA-256 证据')
+    try:
+        if evaluation(coverage.get('checked_to')) != evaluation(as_of):
+            errors.append('C-08 队列检查终点与实际 as-of 不一致')
+    except (TypeError,ValueError):errors.append('C-08 队列实际检查终点无效')
+    if not coverage.get('page_evidence'):errors.append('C-08 缺观察目录来源')
+    rows=coverage.get('post_records')
+    if not isinstance(rows,list) or not isinstance(observed_posts,list):
+        return errors+['C-08 观察或处置清单格式不合法']
+    if any(not isinstance(x,dict) or not x.get('id') for x in rows+observed_posts):
+        return errors+['C-08 观察或处置 ID 缺失']
+    observed={x['id']:x for x in observed_posts};records={x['id']:x for x in rows}
+    if len(observed)!=len(observed_posts) or len(records)!=len(rows):errors.append('C-08 观察或处置 ID 重复')
+    if set(observed)!=set(records):errors.append('C-08 逐篇处置与独立观察目录不一致')
+    selected=set(core_posts)|set(website_posts);proposed=set();deferred=set();pending=set()
+    for pid,post in observed.items():
+        row=records.get(pid)
+        if row is None:continue
+        if row.get('url')!=post.get('url') or row.get('date')!=post.get('date'):
+            errors.append(f'C-08 {pid} 来源 URL / 日期与观察目录不符')
+        try:
+            if exact_date(post.get('date'))>evaluation(as_of).date():errors.append(f'C-08 {pid} 观察日期在未来')
+        except (TypeError,ValueError):errors.append(f'C-08 {pid} 观察日期不明确')
+        decision=row.get('decision')
+        gate=screen_post(dict(post,content_classification=row.get('content_classification',{})))
+        if gate['action']=='excluded':
+            if decision!='excluded' or not row.get('reason') or not row.get('evidence'):
+                errors.append(f'C-08 {pid} 排除项须保留理由和证据')
+        elif decision=='proposed':
+            proposed.add(pid)
+            if gate['action']!='retain':errors.append(f'C-08 {pid} 内容性质尚待核查')
+            if not row.get('reason'):errors.append(f'C-08 {pid} 拟选缺理由')
+        elif decision=='deferred':
+            deferred.add(pid)
+            if not row.get('reason') or not row.get('next_action'):
+                errors.append(f'C-08 {pid} deferred 须有具体理由与下一步')
+        elif decision in {'pending','pending-baseline'}:
+            pending.add(pid)
+            if not row.get('reason') or not row.get('next_action'):
+                errors.append(f'C-08 {pid} 待核项须有具体理由与下一步')
+        elif decision=='already-short':
+            matching=[h for h in history if identities(post)&identities(h)]
+            proven=False
+            for h in matching:
+                for event in publication_events(h,'lianxh_posts'):
+                    try:proven |= evaluation(as_of).date()>=exact_date(event.get('date'))
+                    except (TypeError,ValueError):pass
+            if not proven:
+                errors.append(f'C-08 {pid} 缺对应微信短版收录证据')
+        elif decision=='excluded':
+            if not row.get('reason') or not row.get('evidence'):errors.append(f'C-08 {pid} 排除缺理由或证据')
+        else:errors.append(f'C-08 {pid} 未有合法队列处置')
+    if selected!=proposed:errors.append('C-08 实际网站/core 安排与逐篇 proposed 不一致')
+    if proposed and not 1<=len(proposed)<=3:errors.append('C-08 积压每期安排须为 1–3 篇')
+    if deferred and not proposed:errors.append('C-08 有积压时须安排至少一篇，不能全量暂缓')
+    if set(coverage.get('required_post_ids',[]))!=proposed:errors.append('C-08 required_post_ids 与逐篇处置不一致')
+    if set(coverage.get('deferred_post_ids',[]))!=deferred:errors.append('C-08 deferred_post_ids 与逐篇处置不一致')
+    if set(coverage.get('unresolved_posts',[]))!=pending:errors.append('C-08 unresolved_posts 与逐篇处置不一致')
+    # Pending evidence is never silently promoted to publishable selected content.
+    if pending:errors.append('C-08 尚有推文待核验；队列须明确处置后再发布')
+    return sorted(set(errors))
+
+
+def coverage_errors(coverage, core_posts, as_of, observed_posts, history=(), *, website_posts=()):
+    if coverage.get('policy_id') == QUEUE_POLICY:
+        return _queue_coverage_errors(coverage,core_posts,as_of,observed_posts,history,website_posts)
     errors = []
     if coverage.get('status') != 'complete':
         errors.append('C-08 覆盖不明')

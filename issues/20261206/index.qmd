@@ -1,0 +1,85 @@
+---
+title: "连享会 · 快讯 | 2026.12.06"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### Stata：从 do-file 自动精简数据集——onlyuseful {#post-2025}
+
+介绍 onlyuseful 通过 PowerShell 文本匹配分析 do-file，生成变量保留脚本，并可在批处理模式导出精简数据集。文章演示 dry run 与 newdta()，说明通配符、变量缩写、注释和衍生变量的识别限制；自动匹配后仍需核对实际分析所需变量。
+
+标签：<a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E6%95%B4%E7%90%86&amp;show-results=1" title="全站搜索：数据整理">数据整理</a> · <a class="tag-link" href="?q=%E5%8F%98%E9%87%8F%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：变量管理">变量管理</a>
+
+<a href="https://www.lianxh.cn/details/2025.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### Stata：连续处理强度下的线性设定检验——`yatchew_test` {#post-2026}
+
+介绍 yatchew_test 的排序差分思想，用于检验连续处理变量条件期望函数的线性设定，并讨论异方差稳健版本。文章用含二次项的模拟数据说明图形、线性和多项式检验的关系，提醒检验力与未拒绝结果的解释边界，不能把未拒绝直接当作线性设定正确的证明。
+
+标签：<a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E5%87%BD%E6%95%B0%E5%BD%A2%E5%BC%8F%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：函数形式检验">函数形式检验</a> · <a class="tag-link" href="?q=%E8%BF%9E%E7%BB%AD%E5%A4%84%E7%90%86&amp;show-results=1" title="全站搜索：连续处理">连续处理</a>
+
+<a href="https://www.lianxh.cn/details/2026.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 新方法
+
+::: {.brief-entry}
+
+#### btransport：调查与普查数据结合时的有界迁移敏感性分析 {#tool-btransport-1-0}
+
+当离散分类变量只在小型调查中出现、结果变量同时见于调查与普查或行政数据时，btransport 用有界迁移限制分析同一类别在两个单元间的结果均值差异及其跨样本变化。参数控制同一单元内按结果排序后的分布差异，输出识别界及结论翻转的敏感性值，并可通过子抽样推断。各分类在单元内的总体份额仍需能够迁移，单调性等默认限制必须核对；官方示例用模拟数据演示了完整操作流程。
+
+标签：<a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E7%BB%93%E5%90%88&amp;show-results=1" title="全站搜索：数据结合">数据结合</a> · <a class="tag-link" href="?q=%E9%83%A8%E5%88%86%E8%AF%86%E5%88%AB&amp;show-results=1" title="全站搜索：部分识别">部分识别</a> · <a class="tag-link" href="?q=%E6%95%8F%E6%84%9F%E6%80%A7%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：敏感性分析">敏感性分析</a>
+
+<a href="https://ideas.repec.org/c/boc/bocode/s460066.html" target="_blank" rel="noopener noreferrer">官方文档</a>
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 回购市场的抵押品需求，怎样影响货币政策传导？ {#paper-10-1093-rfs-hhag099}
+
+<p class="myapa">Coen, J., Coen, P., &amp; Hüser, A. C. (2026). Collateral demand in wholesale funding markets. The Review of Financial Studies (forthcoming). <a href="https://doi.org/10.1093/rfs/hhag099" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Collateral%20demand%20in%20wholesale%20funding%20markets" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+回购交易既能融资，也能取得作为抵押品的资产。文章为英国国债回购市场建立异质性交易者模型并作结构估计，讨论抵押品需求如何改变市场活动及政策传导，再比较央行回购工具的设计。政策含义来自特定市场及模型反事实。
+
+标签：<a class="tag-link" href="?q=%E5%9B%9E%E8%B4%AD%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：回购市场">回购市场</a> · <a class="tag-link" href="?q=%E6%8A%B5%E6%8A%BC%E5%93%81%E9%9C%80%E6%B1%82&amp;show-results=1" title="全站搜索：抵押品需求">抵押品需求</a> · <a class="tag-link" href="?q=%E8%B4%A7%E5%B8%81%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：货币政策">货币政策</a>
+
+<small>来源日期：2026-11-23</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### CHILE：市场集中度怎样同时改变流动性和信息效率？ {#paper-10-1093-rfs-hhag100}
+
+<p class="myapa">Avdis, E. &amp; Glebkin, S. (2026). CHILE. The Review of Financial Studies. <a href="https://doi.org/10.1093/rfs/hhag100" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=CHILE" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+CHILE 是一个允许不对称信息、一般效用与任意支付的资产定价框架，随着市场规模扩张，总信息量仍保持有限。文章用它研究不同规模参与者带来的集中度变化，区分流动性和信息效率两个维度。两者可能方向不同，这是模型结论而非通用监管阈值。
+
+标签：<a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%AF%B9%E7%A7%B0&amp;show-results=1" title="全站搜索：信息不对称">信息不对称</a> · <a class="tag-link" href="?q=%E6%B5%81%E5%8A%A8%E6%80%A7&amp;show-results=1" title="全站搜索：流动性">流动性</a> · <a class="tag-link" href="?q=%E5%B8%82%E5%9C%BA%E9%9B%86%E4%B8%AD%E5%BA%A6&amp;show-results=1" title="全站搜索：市场集中度">市场集中度</a>
+
+<small>来源日期：2026-11-23</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

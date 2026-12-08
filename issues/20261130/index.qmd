@@ -1,0 +1,85 @@
+---
+title: "连享会 · 快讯 | 2026.11.30"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### 你需要囤那么多 skill 吗？ {#post-2012}
+
+围绕研究项目是否需要一个 Skill，提出需求核对、安装前后对照、阅读 SKILL.md 和安装后持续维护四道关口，并附判断卡。适合检查科研工作流中的工具堆积、指令冲突与本地化需求；技能推荐和安装本身不能代替任务验证。
+
+标签：<a class="tag-link" href="?q=Agent%20Skills&amp;show-results=1" title="全站搜索：Agent Skills">Agent Skills</a> · <a class="tag-link" href="?q=%E7%A7%91%E7%A0%94%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：科研工作流">科研工作流</a> · <a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：工具管理">工具管理</a>
+
+<a href="https://www.lianxh.cn/details/2012.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### 让豆包帮你配置运行环境：从照抄教程到对话驱动 {#post-2013}
+
+以 Python、Stata、TinyTeX 与 Quarto 环境为例，讲解对话驱动的本机核查、方案选择、安装验证和操作留痕，附可改写提示词。重点是先确认真实解释器和项目需求，再依据具体权限处理覆盖、删除及环境变量修改；文中操作结果属于作者机器。
+
+标签：<a class="tag-link" href="?q=%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE&amp;show-results=1" title="全站搜索：环境配置">环境配置</a> · <a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a>
+
+<a href="https://www.lianxh.cn/details/2013.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 新方法
+
+::: {.brief-entry}
+
+#### mergemap：把多个 do-file 中的数据合并过程画成地图 {#tool-mergemap-0-5-6}
+
+读取按运行顺序给出的 do-file，记录 merge、append、joinby、cross、frlink 等操作及周边筛选和变形步骤，可输出编号记录、HTML、图形或 Mermaid/DOT。默认 scan 仅静态读取代码；run 模式才实际执行并采集匹配数和重复键。适合接手项目、定位合并问题及整理数据流程附录；动态宏和循环可能无法由静态扫描完全还原，地图也不能替代对合并含义的检查。
+
+标签：<a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%90%88%E5%B9%B6&amp;show-results=1" title="全站搜索：数据合并">数据合并</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E6%BA%AF%E6%BA%90&amp;show-results=1" title="全站搜索：数据溯源">数据溯源</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>
+
+<a href="https://ideas.repec.org/c/boc/bocode/s460060.html" target="_blank" rel="noopener noreferrer">官方文档</a>
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 强制轮换审计机构，为什么未必带来首年降价？ {#paper-10-1111-1911-3846-70102}
+
+<p class="myapa">Sufaj, D., Dekeyser, S., &amp; Willekens, M. (2026). The impact of mandatory audit firm rotation on competitive pricing strategies for new audit engagements: Evidence from the European Union. Contemporary Accounting Research. <a href="https://doi.org/10.1111/1911-3846.70102" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=The%20impact%20of%20mandatory%20audit%20firm%20rotation%20on%20competitive%20pricing%20strategies%20for%20new%20audit%20engagements%3A%20Evidence%20from%20the%20European%20Union" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+强制轮换让更多审计项目重新进入市场，也缩短了审计机构收回首年折扣的合作期限。文章研究欧盟规则实施前后的新客户定价，并比较不同任期限制下的变化。结果提示，竞争机会增加与首年折扣扩大不能直接画等号；制度影响还取决于合作期限与定价激励，不能用单一市场指标评价监管成效。
+
+标签：<a class="tag-link" href="?q=%E5%AE%A1%E8%AE%A1%E8%BD%AE%E6%8D%A2&amp;show-results=1" title="全站搜索：审计轮换">审计轮换</a> · <a class="tag-link" href="?q=%E5%B8%82%E5%9C%BA%E7%AB%9E%E4%BA%89&amp;show-results=1" title="全站搜索：市场竞争">市场竞争</a> · <a class="tag-link" href="?q=%E5%AE%9A%E4%BB%B7%E6%BF%80%E5%8A%B1&amp;show-results=1" title="全站搜索：定价激励">定价激励</a>
+
+<small>来源日期：2026-11-18</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 非平稳面板还有内生缺失，怎样估计反事实？ {#paper-10-1287-mnsc-2024-07616}
+
+<p class="myapa">Duan, J., Pelger, M., &amp; Xiong, R. (2026). Factor analysis for large nonstationary panels with endogenous missingness and applications to causal inference. Management Science. <a href="https://doi.org/10.1287/mnsc.2024.07616" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Factor%20analysis%20for%20large%20nonstationary%20panels%20with%20endogenous%20missingness%20and%20applications%20to%20causal%20inference" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+面板的趋势、异质均值和缺失机制可能同时影响因子估计。wi-PCA 先作组内变换，再估计潜在因子，并为插补值构造逐元素推断，用于包含内生处理和潜在混杂的反事实面板。适用性取决于论文的数据生成、缺失模式和因子结构条件，不能视作任意缺失数据的通用修复。
+
+标签：<a class="tag-link" href="?q=%E9%9D%9E%E5%B9%B3%E7%A8%B3%E9%9D%A2%E6%9D%BF&amp;show-results=1" title="全站搜索：非平稳面板">非平稳面板</a> · <a class="tag-link" href="?q=%E7%BC%BA%E5%A4%B1%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：缺失数据">缺失数据</a> · <a class="tag-link" href="?q=%E5%9B%A0%E5%AD%90%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：因子模型">因子模型</a>
+
+<small>来源日期：2026-11-30</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

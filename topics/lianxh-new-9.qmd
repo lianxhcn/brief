@@ -8,91 +8,91 @@ title: "新推文 · 第 9 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-8.html">上一页</a><span aria-current="page">第 9 / 9 页 · 共 90 条</span></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-8.html">上一页</a><span aria-current="page">第 9 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-10.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="catalog-grid">
 <article class="catalog-card">
-<h3>AI 我知道-06：为什么 AI 越聊越乱？上下文腐烂与论文协作工作流</h3>
+<h3>87% 未违约与 13% 违约：投研 AI 的判断会相同吗？</h3>
 
-<p class="catalog-meta">来源日期：2026-08-29</p>
-<p>从变量定义、模型版本和代码修改的混乱出发，讨论任务拆分、项目文件夹与任务日志。适合建立长对话交接规则，避免把过时设定带入当前分析。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：上下文管理">上下文管理</a> · <a class="tag-link" href="?q=%E8%AE%BA%E6%96%87%E5%8D%8F%E4%BD%9C&amp;show-results=1" title="全站搜索：论文协作">论文协作</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1903">查看历史条目</a><a href="https://www.lianxh.cn/details/1903.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-24</p>
+<p>文章以经济含义相同的正负表述为对照，介绍投研 Agent 的表述敏感性压力测试。测试需冻结模型、工具和数据环境，重复运行并比较评分、决策翻转及证据搜索路径，同时用同一表述的波动作为基线。文中示意数字不能作为实测结果；稳定性检查也不能替代对数据、识别方法和投资结论的人工审核。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8A%95%E7%A0%94%20Agent&amp;show-results=1" title="全站搜索：投研 Agent">投研 Agent</a> · <a class="tag-link" href="?q=%E8%A1%A8%E8%BF%B0%E5%81%8F%E5%B7%AE&amp;show-results=1" title="全站搜索：表述偏差">表述偏差</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：模型评估">模型评估</a></p>
+<p class="catalog-actions"><a href="../issues/20260924/#post-1939">查看本期</a><a href="https://www.lianxh.cn/details/1939.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>WorkBuddy 接入 Stata MCP：从文献整理到直接跑回归</h3>
+<h3>从 GraphRAG 到 ColQwen：大模型文本分析有哪些新玩法？</h3>
 
-<p class="catalog-meta">来源日期：2026-08-24</p>
-<p>以文献卡片、数据诊断和 Stata 自带数据测试说明 Agent 与 MCP 的连接流程。适合梳理代码生成、实际执行和日志反馈之间的分工。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=MCP&amp;show-results=1" title="全站搜索：MCP">MCP</a> · <a class="tag-link" href="?q=WorkBuddy&amp;show-results=1" title="全站搜索：WorkBuddy">WorkBuddy</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1898">查看历史条目</a><a href="https://www.lianxh.cn/details/1898.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-23</p>
+<p>文章围绕变量构造与证据查找，梳理语义标注、层级检索、关系构网、多模态读取、Agent 工作流及时间约束六条路线。以 GraphRAG、ColQwen 等方法说明怎样从文本和图表提取意向、关系与数值，同时比较普通检索基线。建议保留原文定位、日期和模型版本，用独立人工样本检查误判与漏检；检索不到不能直接编码为零，预测表现也不能替代因果识别。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a> · <a class="tag-link" href="?q=RAG&amp;show-results=1" title="全站搜索：RAG">RAG</a> · <a class="tag-link" href="?q=%E7%BB%8F%E6%B5%8E%E6%B5%8B%E9%87%8F&amp;show-results=1" title="全站搜索：经济测量">经济测量</a></p>
+<p class="catalog-actions"><a href="../issues/20260923/#post-1938">查看本期</a><a href="https://www.lianxh.cn/details/1938.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>AI 跑出的 DID 很显著，可信吗？用 causal-did 加一道识别防线</h3>
+<h3>CatalyzeX：查论文，顺手找代码</h3>
 
-<p class="catalog-meta">来源日期：2026-08-24</p>
-<p>通过预设反例区分代码运行、结果复现与因果识别，并介绍 causal-did 的设计检查流程。文章提醒读者把识别条件和结果验收写进任务，而不能只要求显著结果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a> · <a class="tag-link" href="?q=%E8%AF%86%E5%88%AB%E5%81%87%E8%AE%BE&amp;show-results=1" title="全站搜索：识别假设">识别假设</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1899">查看历史条目</a><a href="https://www.lianxh.cn/details/1899.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-23</p>
+<p>文章演示从论文题名或研究主题进入 CatalyzeX，再沿代码入口核对 GitHub 仓库的方法，并介绍在 Google Scholar 结果旁查找实现的浏览器扩展。经管读者可用于寻找文本分析、因果机器学习与预测算法的实现线索。找到仓库后仍要确认作者、论文版本、数据与依赖；代码链接不等于完整复现包，没有按钮也不等于没有公开代码。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%AE%BA%E6%96%87%E4%BB%A3%E7%A0%81&amp;show-results=1" title="全站搜索：论文代码">论文代码</a> · <a class="tag-link" href="?q=%E5%A4%8D%E7%8E%B0%E6%9D%90%E6%96%99&amp;show-results=1" title="全站搜索：复现材料">复现材料</a> · <a class="tag-link" href="?q=CatalyzeX&amp;show-results=1" title="全站搜索：CatalyzeX">CatalyzeX</a></p>
+<p class="catalog-actions"><a href="../issues/20260923/#post-1937">查看本期</a><a href="https://www.lianxh.cn/details/1937.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>Skills、MCP、A2A、ARD：科研 Agent 到底该用哪些？</h3>
+<h3>Stata 命令 xttestpanel：面板数据模型跑完后，六项检验一起做</h3>
 
-<p class="catalog-meta">来源日期：2026-08-22</p>
-<p>用文献核验工作流区分 Skills 的操作规则、MCP 的工具连接以及 Agent 协作与发现机制。文章提供按任务选择组合的思路，并保留权限与人工核对环节。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Agent&amp;show-results=1" title="全站搜索：Agent">Agent</a> · <a class="tag-link" href="?q=Skills&amp;show-results=1" title="全站搜索：Skills">Skills</a> · <a class="tag-link" href="?q=MCP&amp;show-results=1" title="全站搜索：MCP">MCP</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1897">查看历史条目</a><a href="https://www.lianxh.cn/details/1897.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-22</p>
+<p>文章用 xttestpanel 整理线性面板模型的异方差、序列相关、截面相关、函数形式、Hausman 与 VIF 六类诊断，并提供真实数据和固定种子模拟示例。安装命令为 <code>ssc install xttestpanel</code>。检验应结合样本结构与原假设解释，缺失结果不等于不拒绝，Hausman 也不是 FE/RE 自动选择器；单次模拟不构成检验性能验证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：面板数据">面板数据</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E8%AF%8A%E6%96%AD&amp;show-results=1" title="全站搜索：模型诊断">模型诊断</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20260922/#post-1936">查看本期</a><a href="https://www.lianxh.cn/details/1936.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>从 reghdfe 到 PyFixest：Python 高维固定效应与 DID 快速上手</h3>
+<h3>Harness 和 Agent 到底有什么区别？</h3>
 
-<p class="catalog-meta">来源日期：2026-08-18</p>
-<p>将固定效应公式、聚类标准误和 DID 估计对象与 PyFixest 接口逐项对照。适合熟悉 reghdfe 的读者理解迁移时应比较哪些模型设定。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=PyFixest&amp;show-results=1" title="全站搜索：PyFixest">PyFixest</a> · <a class="tag-link" href="?q=%E5%9B%BA%E5%AE%9A%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：固定效应">固定效应</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1895">查看历史条目</a><a href="https://www.lianxh.cn/details/1895.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-22</p>
+<p>文章区分模型、Agent 与 Harness：模型生成判断，Harness 提供工具、权限、记忆和反馈，Agent 在这些条件下持续执行任务。以 DeepSeek Harness 演示工作区、模型和插件配置，建议先用只读权限检查项目。适合理解研究自动化的运行条件；接入更多工具并不等于任务结果已经可靠。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Agent&amp;show-results=1" title="全站搜索：Agent">Agent</a> · <a class="tag-link" href="?q=Harness&amp;show-results=1" title="全站搜索：Harness">Harness</a> · <a class="tag-link" href="?q=%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：工作流">工作流</a></p>
+<p class="catalog-actions"><a href="../issues/20260922/#post-1935">查看本期</a><a href="https://www.lianxh.cn/details/1935.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>万能提示词真的存在吗？五份 Prompting Science Report 的实证检验</h3>
+<h3>ChatGPT、Codex 怎么用才不浪费额度？</h3>
 
-<p class="catalog-meta">来源日期：2026-08-18</p>
-<p>围绕五份提示词实验报告，讨论角色、语气、思维链和评价标准如何影响结论。阅读重点是按自己的任务验证提示方案，并将外部材料中的指令与任务要求分开。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8F%90%E7%A4%BA%E8%AF%8D&amp;show-results=1" title="全站搜索：提示词">提示词</a> · <a class="tag-link" href="?q=%E5%AE%9E%E8%AF%81%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：实证检验">实证检验</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1896">查看历史条目</a><a href="https://www.lianxh.cn/details/1896.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-22</p>
+<p>文章把使用 AI 的成本拆成额度、等待时间和人工切换成本，通过任务边界、交付物和验收条件讨论如何安排问答与代码执行。对研究者的启发是先明确需要讨论问题还是修改文件，再选择工作入口与推理强度，避免反复搬运上下文。产品规则具有时效性，具体可用入口与用量仍应以账户当时显示为准。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E4%BB%BB%E5%8A%A1%E5%88%86%E6%B5%81&amp;show-results=1" title="全站搜索：任务分流">任务分流</a> · <a class="tag-link" href="?q=%E9%A2%9D%E5%BA%A6%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：额度管理">额度管理</a></p>
+<p class="catalog-actions"><a href="../issues/20260922/#post-1932">查看本期</a><a href="https://www.lianxh.cn/details/1932.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>SNAP08-社会网络中的「圈子」是怎样识别出来的？</h3>
+<h3>连续 DID：系数分解、适用条件与 Stata 和 Python 实现</h3>
 
-<p class="catalog-meta">来源日期：2026-08-16</p>
-<p>从小网络的候选划分手算模块度，再转到 Louvain 的软件操作。文章强调分辨率、随机性和社群经济含义需要分别判断，可用于网络分析入门教学。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%A4%BE%E4%BC%9A%E7%BD%91%E7%BB%9C&amp;show-results=1" title="全站搜索：社会网络">社会网络</a> · <a class="tag-link" href="?q=%E7%A4%BE%E7%BE%A4%E8%AF%86%E5%88%AB&amp;show-results=1" title="全站搜索：社群识别">社群识别</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1894">查看历史条目</a><a href="https://www.lianxh.cn/details/1894.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-21</p>
+<p>文章用可手算的两期例子，将连续处理 DID 系数分解为处理组与控制组的比较，以及处理组内部的强度比较，并给出 Stata 与 Python 配套程序。读者可以据此检查一个系数混合了哪些差异。分解是理解回归的工具；把强度斜率解释为因果效应，还需要相应识别条件，普通平行趋势不能自动排除处理收益选择。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BF%9E%E7%BB%ADDID&amp;show-results=1" title="全站搜索：连续DID">连续DID</a> · <a class="tag-link" href="?q=%E5%A4%84%E7%90%86%E5%BC%BA%E5%BA%A6&amp;show-results=1" title="全站搜索：处理强度">处理强度</a> · <a class="tag-link" href="?q=%E5%B9%B3%E8%A1%8C%E8%B6%8B%E5%8A%BF&amp;show-results=1" title="全站搜索：平行趋势">平行趋势</a></p>
+<p class="catalog-actions"><a href="../issues/20260921/#post-1933">查看本期</a><a href="https://www.lianxh.cn/details/1933.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>SNAP07-手动计算：社会网络分析中的密度、距离与聚集系数</h3>
+<h3>readraster：在 Stata 里直接读 GeoTIFF 和 NetCDF 地理栅格数据</h3>
 
-<p class="catalog-meta">来源日期：2026-08-16</p>
-<p>用六个节点的小网络手算密度、路径和聚集指标，说明相同边数可以对应不同结构。重点讨论网络断开时指标口径如何变化，并给出代码核对入口。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%A4%BE%E4%BC%9A%E7%BD%91%E7%BB%9C&amp;show-results=1" title="全站搜索：社会网络">社会网络</a> · <a class="tag-link" href="?q=%E7%BD%91%E7%BB%9C%E6%8C%87%E6%A0%87&amp;show-results=1" title="全站搜索：网络指标">网络指标</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1893">查看历史条目</a><a href="https://www.lianxh.cn/details/1893.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-21</p>
+<p>文章介绍在 Stata 中读取 GeoTIFF 和 NetCDF，并通过行政区分区统计或点位匹配整理研究数据，附夜间灯光、气候数据及湖南地区示例。安装入口为 <code>ssc install readraster</code>，部分功能需要配置 Java 依赖。实际使用应先核对坐标系、缺失值和聚合口径；气候情景输出也不能当作已经发生的天气观测。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9C%B0%E7%90%86%E6%A0%85%E6%A0%BC&amp;show-results=1" title="全站搜索：地理栅格">地理栅格</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E7%A9%BA%E9%97%B4%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：空间数据">空间数据</a></p>
+<p class="catalog-actions"><a href="../issues/20260921/#post-1934">查看本期</a><a href="https://www.lianxh.cn/details/1934.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>如何发现因果关系？基于causal-learn的因果推理</h3>
+<h3>llm-for-zotero 实操指南：在 Zotero 里把一篇论文读透</h3>
 
-<p class="catalog-meta">来源日期：2026-08-15</p>
-<p>文章梳理 PC、FCI、GES 等因果发现方法，以及条件独立检验和图评价工具。使用前需要判断潜在混杂、数据类型与算法假设，输出的图结构仍需领域知识核对。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=causal-learn&amp;show-results=1" title="全站搜索：causal-learn">causal-learn</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E5%8F%91%E7%8E%B0&amp;show-results=1" title="全站搜索：因果发现">因果发现</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1892">查看历史条目</a><a href="https://www.lianxh.cn/details/1892.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-14</p>
+<p>文章在 Zotero 阅读器中组织论文提问、原文定位、跨论文比较和笔记保存，并说明复杂 PDF 的解析及 Agent 文库操作。读者可按示例核查表格和识别策略；AI 回答适合辅助阅读，关键数字与结论仍须回到原文，云端模型或解析服务的数据去向也需留意。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Zotero&amp;show-results=1" title="全站搜索：Zotero">Zotero</a> · <a class="tag-link" href="?q=%E8%AE%BA%E6%96%87%E7%B2%BE%E8%AF%BB&amp;show-results=1" title="全站搜索：论文精读">论文精读</a> · <a class="tag-link" href="?q=%E8%AF%81%E6%8D%AE%E6%A0%B8%E9%AA%8C&amp;show-results=1" title="全站搜索：证据核验">证据核验</a></p>
+<p class="catalog-actions"><a href="../issues/20260914/#post-1931">查看本期</a><a href="https://www.lianxh.cn/details/1931.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>Claude Code Hooks-钩子：怎么配，如何迁移到 Codex？</h3>
+<h3>annotaid：不用写代码，在本地批量实现文本标注</h3>
 
-<p class="catalog-meta">来源日期：2026-08-15</p>
-<p>文章从通知、文件保护和结束前检查等场景解释 Hooks，并列出跨平台迁移时需要重新核对的输入字段、路径和行为。适合作为配置前的检查清单。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Claude%20Code&amp;show-results=1" title="全站搜索：Claude Code">Claude Code</a> · <a class="tag-link" href="?q=Hooks&amp;show-results=1" title="全站搜索：Hooks">Hooks</a> · <a class="tag-link" href="?q=Codex&amp;show-results=1" title="全站搜索：Codex">Codex</a></p>
-<p class="catalog-actions"><a href="../history/20260815-20260907/#post-1891">查看历史条目</a><a href="https://www.lianxh.cn/details/1891.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-09-14</p>
+<p>文章介绍用 annotaid 连接本地大语言模型，对 CSV 中的文本列批量生成标签，并给出 Windows 配置、标注规则和结果检查流程。界面降低操作门槛，研究者仍需定义类别、抽样核验和分析错误；文中作者报告的英文效果不能直接当作中文任务的准确率。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：文本标注">文本标注</a> · <a class="tag-link" href="?q=%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：本地模型">本地模型</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a></p>
+<p class="catalog-actions"><a href="../issues/20260914/#post-1930">查看本期</a><a href="https://www.lianxh.cn/details/1930.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-8.html">上一页</a><span aria-current="page">第 9 / 9 页 · 共 90 条</span></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-8.html">上一页</a><span aria-current="page">第 9 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-10.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
-<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="llm-agent-2026" data-course-start="2026-11-28" data-course-end="2026-11-29" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1940.html" target="_blank" rel="noopener noreferrer">LLM × Agent：超级研究者专题</a><span class="course-dates">11/28、11/29</span></li><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

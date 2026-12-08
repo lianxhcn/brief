@@ -8,91 +8,91 @@ title: "新推文 · 第 4 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-3.html">上一页</a><span aria-current="page">第 4 / 9 页 · 共 90 条</span><a rel="next" href="lianxh-new-5.html">下一页</a><a href="lianxh-new-9.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-3.html">上一页</a><span aria-current="page">第 4 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-5.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="catalog-grid">
 <article class="catalog-card">
-<h3>对话式调查：AI 时代问卷调查研究的新模式</h3>
+<h3>边际效应（二）：协变量固定、预测边际与 probit、Poisson 模型</h3>
 
-<p class="catalog-meta">期次日期：2026-10-06</p>
-<p>文章介绍在统一调查主题下设置中性追问和停止规则，再将对话文本转化为可分析变量的流程。对话可以揭示固定问卷遗漏的解释，但追问本身也可能改变受访者态度。研究者需要保留提问路径、提示词和模型版本，并用人工抽样或随机结构化验证问题检查编码；文本更长不等于测量更准确，AI 标签进入回归前仍须核验。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%97%AE%E5%8D%B7%E8%B0%83%E6%9F%A5&amp;show-results=1" title="全站搜索：问卷调查">问卷调查</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%B5%8B%E9%87%8F&amp;show-results=1" title="全站搜索：文本测量">文本测量</a> · <a class="tag-link" href="?q=AI%E8%BE%85%E5%8A%A9%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：AI辅助研究">AI辅助研究</a></p>
-<p class="catalog-actions"><a href="../issues/20261006/#post-1959">查看本期</a><a href="https://www.lianxh.cn/details/1959.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-23</p>
+<p>延续边际效应系列，区分固定协变量取值与对观察样本求平均，说明预测边际的计算，并把思路扩展到 Probit 和 Poisson。不同计算方式回答的问题不同，结果解释应同时说明协变量如何取值及对应的人群。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261123/#post-1999">查看本期</a><a href="https://www.lianxh.cn/details/1999.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>从 DID 到 QSM：柏林墙研究如何连接因果识别与空间均衡</h3>
+<h3>边际效应（一）：为什么 logit 系数不能直接解释？</h3>
 
-<p class="catalog-meta">期次日期：2026-10-06</p>
-<p>文章从柏林墙研究出发，说明政策冲击的局部估计如何与城市空间均衡模型衔接。居民居住与就业选择、企业区位、通勤和土地开发共同决定工资、租金与人口分布，反事实分析需要处理这些反馈。文中区分参数校准、估计与模型反演，并明确柏林墙应用采用长差分和空间暴露差异，不能简单称为标准两期 DID。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%A9%BA%E9%97%B4%E5%9D%87%E8%A1%A1&amp;show-results=1" title="全站搜索：空间均衡">空间均衡</a> · <a class="tag-link" href="?q=%E6%94%BF%E7%AD%96%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：政策评估">政策评估</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a></p>
-<p class="catalog-actions"><a href="../issues/20261006/#post-1958">查看本期</a><a href="https://www.lianxh.cn/details/1958.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-23</p>
+<p>从 Logit 系数、胜算比和概率变化的区别出发，用数据示例及 margins 解释平均边际效应。适合先弄清研究需要解释哪一种效应，再选择报告方式；系数的方向和大小不能直接当作概率变化。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261123/#post-1998">查看本期</a><a href="https://www.lianxh.cn/details/1998.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>figures4papers：借助 AI Agent 绘制科研图</h3>
+<h3>LLM 生成的标签，能直接放进回归吗？</h3>
 
-<p class="catalog-meta">期次日期：2026-10-05</p>
-<p>文章以参考图和可编辑绘图代码为起点，说明如何向 AI Agent 交代研究问题、图形样式和统计约束。事件研究图需要明确基准期、处理时点和置信区间，异质性图则应避免把类别组别画成连续趋势。读者可以借鉴分轮修改和保留源代码的流程；模板与视觉优化不能验证估计设定，最终图形仍须逐项核查。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%A7%91%E7%A0%94%E7%BB%98%E5%9B%BE&amp;show-results=1" title="全站搜索：科研绘图">科研绘图</a> · <a class="tag-link" href="?q=%E4%BA%8B%E4%BB%B6%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：事件研究">事件研究</a> · <a class="tag-link" href="?q=AI%E8%BE%85%E5%8A%A9%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：AI辅助研究">AI辅助研究</a></p>
-<p class="catalog-actions"><a href="../issues/20261005/#post-1956">查看本期</a><a href="https://www.lianxh.cn/details/1956.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-20</p>
+<p>LLM 标签的分类准确率较高，能否保证进入回归后的结论可靠？文章围绕同一批文本、同一模型和多组合理提示词，连接人工验证、误报与漏报检查和回归系数敏感性分析，并提供保留中文文本的 Python 配套工作流。mock 教学例子用于检查数据与作图管线，不代表真实模型效果；变量测量和因果识别仍须分别判断。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：文本标注">文本标注</a> · <a class="tag-link" href="?q=%E6%B5%8B%E9%87%8F%E8%AF%AF%E5%B7%AE&amp;show-results=1" title="全站搜索：测量误差">测量误差</a> · <a class="tag-link" href="?q=%E6%8F%90%E7%A4%BA%E8%AF%8D%E7%A8%B3%E5%81%A5%E6%80%A7&amp;show-results=1" title="全站搜索：提示词稳健性">提示词稳健性</a></p>
+<p class="catalog-actions"><a href="../issues/20261120/#lianxh-1996">查看本期</a><a href="https://www.lianxh.cn/details/1996.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>Stata 调用大模型：用 `catllm` 完成文本分类与主题发现</h3>
+<h3>LLM 文本标注：从提示词到稳健性检验的五步流程</h3>
 
-<p class="catalog-meta">期次日期：2026-10-05</p>
-<p>文章介绍在 Stata 中调用 catllm，将预先定义的分类规则用于文本编码，并从文本中提取候选主题，再由研究者整理分类表。示例强调类别定义、纳入排除条件和多标签规则，需要 Stata、Python 后端及模型服务配合。少量模拟文本演示说明操作流程，不能证明分类准确率；将模型标签用于回归前，还需人工抽样核验和评估测量误差。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E7%B1%BB&amp;show-results=1" title="全站搜索：文本分类">文本分类</a> · <a class="tag-link" href="?q=%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：大语言模型">大语言模型</a></p>
-<p class="catalog-actions"><a href="../issues/20261005/#post-1957">查看本期</a><a href="https://www.lianxh.cn/details/1957.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-20</p>
+<p>文章梳理 LLM 文本标注的五个环节：方法选择、模型配置、提示词设计、成本与规模、验证及稳健性，并用 Kickstarter 案例解释为什么分类准确率与下游回归稳定性需要分别评估。适合规划人工验证集、记录模型与提示词配置，并比较多组合理设定；案例中的相关关系和模型表现不能直接外推到其他文本或解释为因果效应。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：文本标注">文本标注</a> · <a class="tag-link" href="?q=%E4%BA%BA%E5%B7%A5%E9%AA%8C%E8%AF%81&amp;show-results=1" title="全站搜索：人工验证">人工验证</a> · <a class="tag-link" href="?q=%E5%9B%9E%E5%BD%92%E7%A8%B3%E5%81%A5%E6%80%A7&amp;show-results=1" title="全站搜索：回归稳健性">回归稳健性</a></p>
+<p class="catalog-actions"><a href="../issues/20261120/#lianxh-1997">查看本期</a><a href="https://www.lianxh.cn/details/1997.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>别急着做 DID（上）：先把政策背景搞清楚</h3>
+<h3>局部投影法入门(2)：交错处理与LP-DID</h3>
 
-<p class="catalog-meta">期次日期：2026-10-04</p>
-<p>文章从政策制定动机、申请与行政筛选、名单公布和执行强度出发，说明制度细节怎样影响处理组、控制组和事件时间的构造。主动申请、预期反应、门槛及外溢分别对应不同识别威胁，再据此比较 DID、断点与合成控制等设计。方法选择需要政策事实和数据支持，不能仅凭政策前后变化认定自然实验成立。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%94%BF%E7%AD%96%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：政策评估">政策评估</a> · <a class="tag-link" href="?q=%E8%AF%86%E5%88%AB%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：识别设计">识别设计</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a></p>
-<p class="catalog-actions"><a href="../issues/20261004/#post-1954">查看本期</a><a href="https://www.lianxh.cn/details/1954.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-19</p>
+<p>政策分批实施、处理效应又随时间变化时，双向固定效应可能包含不合适的组间比较。文章介绍 LP-DiD，说明如何按预测期限筛选新进入处理的个体与清洁对照组，并讨论长差分、加权方式、协变量和非吸收处理。文中用模拟数据对照 lpdid 命令与手写回归，适合已有 DID 基础的读者理解样本筛选；因果解释仍须满足平行趋势、无预期效应等识别条件。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E4%BA%A4%E9%94%99DID&amp;show-results=1" title="全站搜索：交错DID">交错DID</a> · <a class="tag-link" href="?q=%E6%B8%85%E6%B4%81%E5%AF%B9%E7%85%A7%E7%BB%84&amp;show-results=1" title="全站搜索：清洁对照组">清洁对照组</a> · <a class="tag-link" href="?q=LP-DiD&amp;show-results=1" title="全站搜索：LP-DiD">LP-DiD</a></p>
+<p class="catalog-actions"><a href="../issues/20261119/#lianxh-1995">查看本期</a><a href="https://www.lianxh.cn/details/1995.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>别急着做 DID (下)：让 AI 做你的政策分析「虚拟导师」</h3>
+<h3>局部投影法入门(1)：加息冲击与脉冲响应</h3>
 
-<p class="catalog-meta">期次日期：2026-10-04</p>
-<p>文章提供政策文件、执行规则、关键日期、数据和已有文献组成的研究材料包，以及多轮导师式提问提示词。用绿色工厂认定示例说明如何从申请池、筛选与预期反应逐步修订研究设计，并将已确认事实、推断和缺口分开记录。AI 可以帮助提出问题和组织证据，但不能代替政策原文核查或证明识别假设成立。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%94%BF%E7%AD%96%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：政策分析">政策分析</a> · <a class="tag-link" href="?q=AI%E8%BE%85%E5%8A%A9%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：AI辅助研究">AI辅助研究</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：研究设计">研究设计</a></p>
-<p class="catalog-actions"><a href="../issues/20261004/#post-1955">查看本期</a><a href="https://www.lianxh.cn/details/1955.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-19</p>
+<p>一轮意外加息会怎样影响随后几个月的失业率？文章以这个问题解释局部投影(LP)逐期限回归的逻辑，将脉冲响应、控制变量、长差分与 LP-IV 串联，并用 Stata 自带数据演示估计过程。适合从时间序列回归进入动态效应分析；LP 与 VAR 的选择不能替代冲击外生性判断，工具变量也要满足相应识别条件。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%B1%80%E9%83%A8%E6%8A%95%E5%BD%B1&amp;show-results=1" title="全站搜索：局部投影">局部投影</a> · <a class="tag-link" href="?q=%E8%84%89%E5%86%B2%E5%93%8D%E5%BA%94&amp;show-results=1" title="全站搜索：脉冲响应">脉冲响应</a> · <a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a></p>
+<p class="catalog-actions"><a href="../issues/20261119/#lianxh-1994">查看本期</a><a href="https://www.lianxh.cn/details/1994.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>greCAPTCHA：测测作者是否真的懂自己的论文</h3>
+<h3>招聘大数据处理实操拆解：任务词表与 AI 暴露度</h3>
 
-<p class="catalog-meta">期次日期：2026-10-03</p>
-<p>文章介绍根据论文及作者贡献声明生成问题、限时作答和形成评分报告的 greCAPTCHA 原型，将事实记忆、研究选择、方法基础和失效条件分开考查。它为课程口试与投稿前自检提供思路。31 人概念验证中的区分能力不能转换为作者身份认证准确率；自动评分仍有争议，不能凭低分认定学术不端。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%AE%BA%E6%96%87%E6%8C%87%E5%AF%BC&amp;show-results=1" title="全站搜索：论文指导">论文指导</a> · <a class="tag-link" href="?q=%E6%A0%B8%E9%AA%8C%E8%83%BD%E5%8A%9B&amp;show-results=1" title="全站搜索：核验能力">核验能力</a> · <a class="tag-link" href="?q=AI%E5%86%99%E4%BD%9C&amp;show-results=1" title="全站搜索：AI写作">AI写作</a></p>
-<p class="catalog-actions"><a href="../issues/20261003/#post-1951">查看本期</a><a href="https://www.lianxh.cn/details/1951.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-16</p>
+<p>文章以招聘文本研究为例，拆解职位标准化、招聘要求与工作任务词表构造、全量匹配及任务级 AI 暴露度聚合。做法是让 LLM 承担有限的语义抽取和同义判断，向量检索与正则规则处理批量数据，区分求职者条件与入职后活动。它为大规模重复文本的测量提供可参考流程；词表和规则仍须验证，暴露度不等于岗位被替代概率，语义高度依赖上下文时也需调整分工。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8B%9B%E8%81%98%E6%96%87%E6%9C%AC&amp;show-results=1" title="全站搜索：招聘文本">招聘文本</a> · <a class="tag-link" href="?q=%E4%BB%BB%E5%8A%A1%E8%AF%8D%E8%A1%A8&amp;show-results=1" title="全站搜索：任务词表">任务词表</a> · <a class="tag-link" href="?q=AI%E6%9A%B4%E9%9C%B2%E5%BA%A6&amp;show-results=1" title="全站搜索：AI暴露度">AI暴露度</a></p>
+<p class="catalog-actions"><a href="../issues/20261116/#lianxh-1993">查看本期</a><a href="https://www.lianxh.cn/details/1993.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>LLM 前视偏差：回测的高准确率可信吗？三种检查方法</h3>
+<h3>机器学习中的距离：从几何直觉到常见模型</h3>
 
-<p class="catalog-meta">期次日期：2026-10-03</p>
-<p>文章用业绩公告实验解释三种前视偏差检查：不提供正文的记忆探测、隐去身份和日期，以及使用训练截止日后的事件。各检验还受类别比例、信息损失和市场环境影响。模型自报训练截止时间尚未独立核实；原文收益窗口包含公告前价格变化，不能将事件判断指标写成可交易策略收益。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%89%8D%E8%A7%86%E5%81%8F%E5%B7%AE&amp;show-results=1" title="全站搜索：前视偏差">前视偏差</a> · <a class="tag-link" href="?q=%E5%8E%86%E5%8F%B2%E5%9B%9E%E6%B5%8B&amp;show-results=1" title="全站搜索：历史回测">历史回测</a> · <a class="tag-link" href="?q=LLM&amp;show-results=1" title="全站搜索：LLM">LLM</a></p>
-<p class="catalog-actions"><a href="../issues/20261003/#post-1952">查看本期</a><a href="https://www.lianxh.cn/details/1952.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-14</p>
+<p>文章从同一组二维教学点出发，比较欧氏、曼哈顿与切比雪夫距离，再用范数把距离、残差损失和系数惩罚联系起来。它区分特征缩放与向量归一化，并解释 KNN 的邻居选择、KMeans 的平方距离目标及线性 SVM 的间隔。选择距离要联系变量单位、特征表示和任务；训练数据的缩放参数应在训练折内拟合，不能把几何直觉直接当作模型效果保证。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E8%B7%9D%E7%A6%BB%E4%B8%8E%E8%8C%83%E6%95%B0&amp;show-results=1" title="全站搜索：距离与范数">距离与范数</a> · <a class="tag-link" href="?q=%E7%89%B9%E5%BE%81%E7%BC%A9%E6%94%BE&amp;show-results=1" title="全站搜索：特征缩放">特征缩放</a> · <a class="tag-link" href="?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：机器学习">机器学习</a></p>
+<p class="catalog-actions"><a href="../issues/20261114/#lianxh-1991">查看本期</a><a href="https://www.lianxh.cn/details/1991.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>Jev：快速、低成本的语义判断，用于 Agent 分流与文本分析</h3>
+<h3>文本分类与标注：Laya 与 Jev 两类决策模型怎么选？</h3>
 
-<p class="catalog-meta">期次日期：2026-10-03</p>
-<p>文章把 Jev 的 Noul、Choice 和 Score 接口用于 Agent 的任务分流、检索筛选、工具结果检查和上下文管理，再讨论企业文本中关注、计划与实施披露的区分。相较前期接口介绍，本篇增加工作流接入和中文语料验证方案。模型置信指标需校准，披露标签不等于真实采用，效率应按整个流程评估。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Jev&amp;show-results=1" title="全站搜索：Jev">Jev</a> · <a class="tag-link" href="?q=Agent&amp;show-results=1" title="全站搜索：Agent">Agent</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%B5%8B%E9%87%8F&amp;show-results=1" title="全站搜索：文本测量">文本测量</a></p>
-<p class="catalog-actions"><a href="../issues/20261003/#post-1953">查看本期</a><a href="https://www.lianxh.cn/details/1953.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-14</p>
+<p>文章围绕年报与财经新闻的文本分类，比较本地部署的 Laya 与通过 API 使用的 Jev，讨论类别设定、概率校准、长文切分、微调和独立测试。读者可据此安排人工标注、训练与检验的分工，再比较本地算力维护和 API 数据传输的成本。作者的演示结果不能直接迁移为自己中文任务的准确率；标注质量、样本划分与部署条件仍须另行评估。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：文本标注">文本标注</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E5%BE%AE%E8%B0%83&amp;show-results=1" title="全站搜索：模型微调">模型微调</a> · <a class="tag-link" href="?q=%E6%A6%82%E7%8E%87%E6%A0%A1%E5%87%86&amp;show-results=1" title="全站搜索：概率校准">概率校准</a></p>
+<p class="catalog-actions"><a href="../issues/20261114/#lianxh-1992">查看本期</a><a href="https://www.lianxh.cn/details/1992.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>人工标注通过以后，LLM 文本变量还要做哪些验证？</h3>
+<h3>用 Astra 建一条产线：一句话要求怎样变成每分钟 12 个红瓶</h3>
 
-<p class="catalog-meta">期次日期：2026-10-02</p>
-<p>以年报中的管理层乐观程度为例，文章说明人工标签与模型高度一致以后仍需完成哪些检验。内容包括区分开发、测试和外推样本，检查关键子样本的系统性误差，以及跨时期、跨行业和合理测量方案的稳定性。测试样本不能反复用于调提示词；总体准确率也不能保证测量误差不影响后续回归和因果解释。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%B5%8B%E9%87%8F&amp;show-results=1" title="全站搜索：文本测量">文本测量</a> · <a class="tag-link" href="?q=%E6%A0%B7%E6%9C%AC%E5%A4%96%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：样本外检验">样本外检验</a> · <a class="tag-link" href="?q=LLM&amp;show-results=1" title="全站搜索：LLM">LLM</a></p>
-<p class="catalog-actions"><a href="../issues/20261002/#post-1950">查看本期</a><a href="https://www.lianxh.cn/details/1950.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-11</p>
+<p>文章以 Astra 在《异星工厂》中建设产线的协作记录，说明怎样把目标拆成配比与资源约束、安排脚本执行、根据物流故障修改方案，再把错误加入验收断言，并提供科研小任务的说明卡。案例有预置资料、操作接口、模组及人持续参与，结果仅支持作者所述短时测试；模型版本、起始库存与各工具贡献未分离，不能由此推断长期稳定性、通用智能层级或科研任务效果。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%20Agent&amp;show-results=1" title="全站搜索：AI Agent">AI Agent</a> · <a class="tag-link" href="?q=%E4%BB%BB%E5%8A%A1%E5%88%86%E8%A7%A3&amp;show-results=1" title="全站搜索：任务分解">任务分解</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%9C%E9%AA%8C%E6%94%B6&amp;show-results=1" title="全站搜索：结果验收">结果验收</a></p>
+<p class="catalog-actions"><a href="../issues/20261111/#lianxh-1990">查看本期</a><a href="https://www.lianxh.cn/details/1990.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-3.html">上一页</a><span aria-current="page">第 4 / 9 页 · 共 90 条</span><a rel="next" href="lianxh-new-5.html">下一页</a><a href="lianxh-new-9.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-3.html">上一页</a><span aria-current="page">第 4 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-5.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
-<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="llm-agent-2026" data-course-start="2026-11-28" data-course-end="2026-11-29" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1940.html" target="_blank" rel="noopener noreferrer">LLM × Agent：超级研究者专题</a><span class="course-dates">11/28、11/29</span></li><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

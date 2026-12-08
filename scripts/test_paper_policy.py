@@ -16,6 +16,47 @@ def fixture():
 
 
 class PolicyTests(unittest.TestCase):
+    def backfill_window(self):
+        from test_website_only_backfill import fixture as backfill_fixture
+        issue=backfill_fixture()
+        issue.update(retrieved_date='2026-12-09',as_of='2026-12-09T00:01:00+08:00',
+                     paper_review=fixture()['paper_review'])
+        issue['backfill'].update(decision_id='D-20261209-01',prepared_date='2026-12-09')
+        for rows in issue['paper_review'].values():
+            for row in rows:row.update(checked_at='2026-12-09',window_start='2026-11-09',window_end='2026-12-08')
+        return issue
+
+    def test_actual_backfill_window_can_end_before_check_day(self):
+        issue=self.backfill_window();before=copy.deepcopy(issue)
+        self.assertEqual(paper_policy_errors(issue),[])
+        self.assertEqual(issue,before)
+
+    def test_prior_day_window_does_not_apply_to_daily_old_or_invalid_identity(self):
+        for variant in ('daily','old-decision','outside-scope','wrong-preparation'):
+            issue=self.backfill_window()
+            if variant=='daily':issue.pop('backfill');issue['date']='2026-12-09'
+            if variant=='old-decision':issue['backfill']['decision_id']='D-20261128-01'
+            if variant=='outside-scope':issue['date']='2026-11-22'
+            if variant=='wrong-preparation':issue['backfill']['prepared_date']='2026-12-08'
+            self.assertTrue(paper_policy_errors(issue),variant)
+
+    def test_backfill_window_keeps_failure_age_duration_and_cutoff_gates(self):
+        for change in ({'status':'access-failed'},{'status':'not-searched'},
+                       {'window_start':'2026-12-01'},{'window_end':'2026-12-07'},
+                       {'checked_at':'2026-12-07'},{'candidate_ids':['not-a-no-eligible-row']}):
+            issue=self.backfill_window();issue['paper_review']['journal_checks'][0].update(change)
+            self.assertTrue(paper_policy_errors(issue),change)
+
+    def test_actual_official_fallback_retains_original_failed_status(self):
+        issue=self.backfill_window();row=issue['paper_review']['journal_checks'][0]
+        fallback=copy.deepcopy(row);fallback['evidence_url']='https://example.org/official-fallback'
+        row.update(status='access-failed',reason='Synthetic original 429 remains',fallback=fallback)
+        before=copy.deepcopy(issue)
+        self.assertEqual(paper_policy_errors(issue),[])
+        self.assertEqual(issue,before)
+        row['fallback']['status']='access-failed'
+        self.assertTrue(paper_policy_errors(issue))
+
     def test_complete_and_missing_coverage(self):
         issue = fixture()
         self.assertEqual(paper_policy_errors(issue), [])

@@ -1,0 +1,105 @@
+---
+title: "连享会 · 快讯 | 2026.11.25"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### 三重差分 (DDD) 之二：什么时候会失效 {#post-2002}
+
+围绕差分平行趋势、分组污染和交错处理，解释 DDD 何时不能消除研究中的偏差，并给出相应诊断思路。增加一个差分维度并不会自动加强识别，必须结合政策实施、人群定义和比较组的实际变化论证。
+
+标签：<a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a>
+
+<a href="https://www.lianxh.cn/details/2002.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### 三重差分 (DDD) 之三：Stata 实现与结果呈现 {#post-2003}
+
+在同一份 2×2×2 教学数据上，对照手工三重交互、两份 DiD 相减和相对结果 DiD 三种写法，解释点估计的等价条件与两步法标准误的差异，并讨论少簇推断和表图呈现。等价性需要结合无协变量、格子平衡及统一处理时点理解。
+
+标签：<a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a>
+
+<a href="https://www.lianxh.cn/details/2003.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 实验抽样与处理分配，怎样一起做精细分层？ {#paper-10-1093-restud-rdag131}
+
+<p class="myapa">Cytrynbaum, M. (2026). Fine stratification of survey experiments. Review of Economic Studies (forthcoming). <a href="https://doi.org/10.1093/restud/rdag131" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Fine%20stratification%20of%20survey%20experiments" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+实验先从合格人群抽取参与者，再把入样者分配到处理组或对照组。文章在这两个阶段都采用匹配小组随机化，提供多变量匹配算法，并构造利用两阶段设计的信息进行推断的方法。它把样本代表性与估计精度联系起来；方差收益与可用人群规模、协变量预测能力及设计条件有关。
+
+标签：<a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：随机实验">随机实验</a> · <a class="tag-link" href="?q=%E7%B2%BE%E7%BB%86%E5%88%86%E5%B1%82&amp;show-results=1" title="全站搜索：精细分层">精细分层</a> · <a class="tag-link" href="?q=%E4%BB%A3%E8%A1%A8%E6%80%A7%E6%8A%BD%E6%A0%B7&amp;show-results=1" title="全站搜索：代表性抽样">代表性抽样</a>
+
+<small>来源日期：2026-11-25</small>
+
+
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 贸易依赖怎样转化为国际权力？ {#paper-10-1093-qje-qjag061}
+
+<p class="myapa">Liu, E. &amp; Yang, D. Y. (2026). International power. The Quarterly Journal of Economics (forthcoming). <a href="https://doi.org/10.1093/qje/qjag061" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=International%20power" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+贸易联系在提高效率的同时，也可能让一方获得影响另一方的能力。文章以贸易争端与事后要挟模型构造双边不对称进口依赖指标，并结合双边互动与地缘关系资料研究其变化。它把贸易结构与谈判联系起来；权力的度量及经验解释依赖模型和指标构造。
+
+标签：<a class="tag-link" href="?q=%E8%B4%B8%E6%98%93%E4%BE%9D%E8%B5%96&amp;show-results=1" title="全站搜索：贸易依赖">贸易依赖</a> · <a class="tag-link" href="?q=%E5%9B%BD%E9%99%85%E6%9D%83%E5%8A%9B&amp;show-results=1" title="全站搜索：国际权力">国际权力</a> · <a class="tag-link" href="?q=%E5%9C%B0%E7%BC%98%E6%94%BF%E6%B2%BB&amp;show-results=1" title="全站搜索：地缘政治">地缘政治</a>
+
+<small>来源日期：2026-11-25</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 货币紧缩还会改变劳动供给吗？ {#paper-10-1093-restud-rdag132}
+
+<p class="myapa">Graves, S., Huckfeldt, C., &amp; Swanson, E. T. (2026). The labor demand and labor supply channels of monetary policy. Review of Economic Studies (forthcoming). <a href="https://doi.org/10.1093/restud/rdag132" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=The%20labor%20demand%20and%20labor%20supply%20channels%20of%20monetary%20policy" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+文章把货币政策传导分成劳动需求与劳动供给两个渠道，考察政策公告和美联储主席讲话附近的利率变化与就业状态流动。作者再用异质性家庭和摩擦性劳动市场模型解释求职、退出与就业的联动。政策冲击的经验解释及机制比较依赖相应识别和模型条件。
+
+标签：<a class="tag-link" href="?q=%E8%B4%A7%E5%B8%81%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：货币政策">货币政策</a> · <a class="tag-link" href="?q=%E5%8A%B3%E5%8A%A8%E4%BE%9B%E7%BB%99&amp;show-results=1" title="全站搜索：劳动供给">劳动供给</a> · <a class="tag-link" href="?q=%E5%8A%B3%E5%8A%A8%E5%B8%82%E5%9C%BA%E6%B5%81%E5%8A%A8&amp;show-results=1" title="全站搜索：劳动市场流动">劳动市场流动</a>
+
+<small>来源日期：2026-11-25</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 低薪工作减少，主要靠企业退出还是内部涨薪？ {#paper-10-1177-00031224261500693}
+
+<p class="myapa">Aeppli, C., Roh, S., &amp; Wilmers, N. (2026). Rising wages and the decline of low-wage work. American Sociological Review. <a href="https://doi.org/10.1177/00031224261500693" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Rising%20wages%20and%20the%20decline%20of%20low-wage%20work" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+文章把低薪工作的减少分成企业进入退出、就业重新配置和存续企业内部变化，结合美国行政记录与工作评价面板研究工资增长。研究强调现有工作场所调整的重要性，并讨论劳动力市场趋紧、最低工资及工作重组的关联。不同渠道的分解不能直接当作单一政策的因果贡献。
+
+标签：<a class="tag-link" href="?q=%E4%BD%8E%E8%96%AA%E5%B7%A5%E4%BD%9C&amp;show-results=1" title="全站搜索：低薪工作">低薪工作</a> · <a class="tag-link" href="?q=%E5%B7%A5%E8%B5%84%E5%A2%9E%E9%95%BF&amp;show-results=1" title="全站搜索：工资增长">工资增长</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E5%BC%82%E8%B4%A8%E6%80%A7&amp;show-results=1" title="全站搜索：企业异质性">企业异质性</a>
+
+<small>来源日期：2026-11-19</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

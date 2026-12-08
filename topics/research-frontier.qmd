@@ -8,91 +8,91 @@ title: "新论文"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 65 页 · 共 641 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-65.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 69 页 · 共 684 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
 
 <div class="catalog-grid">
 <article class="catalog-card">
-<h3>风险偏好与主观信念，如何一起影响选择？</h3>
-<p class="catalog-citation">Delavande, A.; Ganguli, J.; Mengel, F. (2026). Uncertainty Attitudes, Subjective Beliefs, and Decisions Under Uncertainty. Management Science.</p><p class="catalog-meta">发表日期：2026-11-10</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>同样面对不确定性，不同选择究竟来自偏好差异，还是对事件概率的判断不同？文章在面向一般人群的健康与金融决策调查实验中，同时收集风险与模糊态度、概率加权、损失厌恶及主观概率信念，用这些信息比较不确定性决策的结构模型。作者发现偏好与信念均有明显异质性；在部分情境中，结合来源相关概率加权的前景理论比主观期望效用更贴合数据。这里的比较依赖具体决策、信念分布与拟合标准，不能据此把某一模型视为普遍优胜者。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%BB%E8%A7%82%E4%BF%A1%E5%BF%B5&amp;show-results=1" title="全站搜索：主观信念">主观信念</a> · <a class="tag-link" href="?q=%E9%A3%8E%E9%99%A9%E5%81%8F%E5%A5%BD&amp;show-results=1" title="全站搜索：风险偏好">风险偏好</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-10-1287-mnsc-2024-06232">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.06232" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>计量方法如何演变？一项 AI 辅助主题测量</h3>
+<p class="catalog-citation">Chen, M. et al. (2026). The evolution of econometric methods: AI-augmented topic modeling. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-05</p>
+<p class="catalog-meta">期次日期：2026-12-08</p>
+<p>文章把文献中的概念构造与主题估计分开：先用语言模型识别同义表达和上下文定义，再用可追溯规则跨文献对齐概念，最后估计主题。作者据此研究经济学期刊方法论文的长期变化。它提供文献测量框架，主题含义与趋势仍依赖语料、概念对齐和识别条件。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%BB%E9%A2%98%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：主题模型">主题模型</a> · <a class="tag-link" href="?q=%E8%AE%A1%E9%87%8F%E6%96%B9%E6%B3%95&amp;show-results=1" title="全站搜索：计量方法">计量方法</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a></p>
+<p class="catalog-actions"><a href="../issues/20261208/#paper-arxiv-2612-08511">查看本期</a><a href="https://arxiv.org/abs/2612.08511v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>长期分位处理效应：结合短期实验与长期观察数据</h3>
-<p class="catalog-citation">Liu, N. et al. (2026). Long-term quantile treatment effects with combined experimental and observational data. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-17</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>短期实验可以提供较可信的近期比较，却未必观察到政策的长期分配影响。文章研究如何结合短期实验与长期观察数据，识别、估计并推断长期分位处理效应曲线。作者在潜在无混淆框架下推导有效影响函数，提出相应的半参数估计与乘数 bootstrap，用于整条分位曲线的同时置信带。长期识别仍依赖数据结合所需的假设；有一份实验数据并不自动使长期观察数据也具有随机分配性质。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%88%86%E4%BD%8D%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：分位处理效应">分位处理效应</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E8%9E%8D%E5%90%88&amp;show-results=1" title="全站搜索：数据融合">数据融合</a> · <a class="tag-link" href="?q=%E9%95%BF%E6%9C%9F%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：长期效应">长期效应</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-arxiv-2611-22984">查看本期</a><a href="https://arxiv.org/abs/2611.22984v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>现金转移扩大规模后，局部乘数还能代表全国效果吗？</h3>
+<p class="catalog-citation">Mendes, A. et al. (2026). Cash transfers in developing countries: Local multipliers, aggregate effects, and external adjustment. World Bank (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-07</p>
+<p class="catalog-meta">期次日期：2026-12-08</p>
+<p>文章以马拉维现金转移实验的前期资料校准两地区开放经济模型，比较局部与全国效果，并讨论项目扩张时的变化。局部需求收益与汇率、出口和跨地区溢出可能共同作用。这里的规模与政策反事实来自模型，取决于资本流动、汇率制度及家庭约束。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%8E%B0%E9%87%91%E8%BD%AC%E7%A7%BB&amp;show-results=1" title="全站搜索：现金转移">现金转移</a> · <a class="tag-link" href="?q=%E5%A4%96%E9%83%A8%E6%95%88%E5%BA%A6&amp;show-results=1" title="全站搜索：外部效度">外部效度</a> · <a class="tag-link" href="?q=%E5%BC%80%E6%94%BE%E7%BB%8F%E6%B5%8E&amp;show-results=1" title="全站搜索：开放经济">开放经济</a></p>
+<p class="catalog-actions"><a href="../issues/20261208/#paper-wb-wps11515">查看本期</a><a href="https://documents.worldbank.org/curated/en/099100312072645942" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>资产流动性溢价，会怎样传导到保险价格？</h3>
-<p class="catalog-citation">Knox, B.; Sørensen, J. A. (2026). Insurers’ Investments and Insurance Prices. Management Science.</p><p class="catalog-meta">发表日期：2026-11-13</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>保险公司的投资收益，为什么可能影响投保人支付的价格？文章提出一个机制：承保业务提供较稳定的资金，使保险公司能够持有非流动资产并获得流动性溢价，再通过较低保险价格把部分收益传给投保人。作者结合寿险与财产意外险的经验数据，考察资金稳定性、预期投资回报和价格之间的关系，并区分由稳定资金驱动的回报部分。研究把负债端融资与保险定价联系起来，但不能由此推断追逐任何高回报资产都会给投保人带来更低保费。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BF%9D%E9%99%A9%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：保险定价">保险定价</a> · <a class="tag-link" href="?q=%E6%B5%81%E5%8A%A8%E6%80%A7%E6%BA%A2%E4%BB%B7&amp;show-results=1" title="全站搜索：流动性溢价">流动性溢价</a> · <a class="tag-link" href="?q=%E7%A8%B3%E5%AE%9A%E8%9E%8D%E8%B5%84&amp;show-results=1" title="全站搜索：稳定融资">稳定融资</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-10-1287-mnsc-2024-09038">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.09038" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>一封提醒信，能否打通货币政策的家庭传导？</h3>
+<p class="catalog-citation">Byrne, S. et al. (2026). The last mile of monetary policy: Inattention, reminders, and the refinancing channel. JF.</p><p class="catalog-meta">发表日期：2026-11-30</p>
+<p class="catalog-meta">期次日期：2026-12-08</p>
+<p>借款人可能因注意力不足而错过再融资机会。文章利用爱尔兰家庭的现场实验，区分提醒与披露设计的作用，并把实验结果纳入金融决策模型。它把政策传导中的信息可得性与实际注意力区别开来；效果来自相应借款人群体和沟通方式。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%91%A9%E6%93%A6&amp;show-results=1" title="全站搜索：注意力摩擦">注意力摩擦</a> · <a class="tag-link" href="?q=%E7%8E%B0%E5%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：现场实验">现场实验</a> · <a class="tag-link" href="?q=%E5%86%8D%E8%9E%8D%E8%B5%84&amp;show-results=1" title="全站搜索：再融资">再融资</a></p>
+<p class="catalog-actions"><a href="../issues/20261208/#paper-10-1111-jofi-70102">查看本期</a><a href="https://doi.org/10.1111/jofi.70102" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>网络未知且存在干扰，工具变量如何调整？</h3>
-<p class="catalog-citation">Niu, Y.; Xu, Z. (2026). Network-adaptive instrumental variables. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-18</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>存在网络干扰、内生协变量且网络权重未知时，怎样构造有效工具变量？文章针对空间自回归模型提出网络自适应工具变量，在网络条件排除限制和信息等价等假设下建立有效矩，并讨论结构均值系数与网络参数的联合识别。扰动溢出参数和创新方差的识别还需要附加协方差限制。作者给出 GMM 估计、渐近推断及均值网络溢出检验；方法并不免除排除限制，也不意味着任意未知网络都可直接套用。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BD%91%E7%BB%9C%E5%B9%B2%E6%89%B0&amp;show-results=1" title="全站搜索：网络干扰">网络干扰</a> · <a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E7%A9%BA%E9%97%B4%E8%87%AA%E5%9B%9E%E5%BD%92&amp;show-results=1" title="全站搜索：空间自回归">空间自回归</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-arxiv-2611-25222">查看本期</a><a href="https://arxiv.org/abs/2611.25222v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>预测评分先求比值再平均，会带来什么问题？</h3>
+<p class="catalog-citation">Pohle, M. O. et al. (2026). Average first, then normalise: Pitfalls of relative scores in forecast evaluation. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-04</p>
+<p class="catalog-meta">期次日期：2026-12-07</p>
+<p>把每次预测损失除以基准损失后再平均，看似直观，却可能偏向基准并扭曲诚实报告预测的激励。文章比较算术、几何平均以及先平均损失再取比值的规则，并讨论点预测与概率预测。评分规则的选择需要结合任务和损失函数，不能只凭某个相对分数排序模型。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A2%84%E6%B5%8B%E8%AF%84%E4%BB%B7&amp;show-results=1" title="全站搜索：预测评价">预测评价</a> · <a class="tag-link" href="?q=%E7%9B%B8%E5%AF%B9%E8%AF%84%E5%88%86&amp;show-results=1" title="全站搜索：相对评分">相对评分</a> · <a class="tag-link" href="?q=%E5%9F%BA%E5%87%86%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：基准模型">基准模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261207/#paper-arxiv-2612-07524">查看本期</a><a href="https://arxiv.org/abs/2612.07524v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>税务机关查看企业年报，会怎样关联跨国利润转移？</h3>
-<p class="catalog-citation">Chi, S. et al. (2026). The Effect of Non‐US Tax Authority Monitoring on Income Shifting by Affiliates of US Multinationals: Evidence From EDGAR Search Activity. CAR.</p><p class="catalog-meta">发表日期：2026-11-10</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>公开年报的访问记录，能否帮助研究跨国税务监管？文章利用外国税务机关下载美国跨国企业 SEC 年报的记录作为监控代理指标，区分子公司属地监控与整个企业集团面对的跨国监控。作者发现，单一属地监控与利润转移的关系并不稳定，而集团层面的合计监控与其他子公司的行为也有关联；这种关联随信息交换安排、披露细节与执法能力而不同。研究提供了利用公开信息访问痕迹研究监管的思路，但下载记录不等同于完整审计强度，相关关系也不能直接解释为普遍因果效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%88%A9%E6%B6%A6%E8%BD%AC%E7%A7%BB&amp;show-results=1" title="全站搜索：利润转移">利润转移</a> · <a class="tag-link" href="?q=%E7%A8%8E%E5%8A%A1%E7%9B%91%E6%8E%A7&amp;show-results=1" title="全站搜索：税务监控">税务监控</a> · <a class="tag-link" href="?q=%E5%85%AC%E5%BC%80%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：公开披露">公开披露</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-10-1111-1911-3846-70101">查看本期</a><a href="https://doi.org/10.1111/1911-3846.70101" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>深随机森林不一致，会怎样影响 DML 的置信区间？</h3>
+<p class="catalog-citation">Chetverikov, D.; Shaikh, A.; Wilhelm, D. (2026). Inconsistency of deep random forests. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-03</p>
+<p class="catalog-meta">期次日期：2026-12-07</p>
+<p>文章证明，在固定节点规模等条件下，深随机森林的方差可能不会随样本量或树数量消失。作者进一步区分基于这类学习器的 DML 点估计一致性与置信区间覆盖，指出训练不确定性需要单独考虑。结论针对论文所定义的深随机森林和构造条件，不能概括为所有随机森林均无效。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E6%A3%AE%E6%9E%97&amp;show-results=1" title="全站搜索：随机森林">随机森林</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：双重机器学习">双重机器学习</a> · <a class="tag-link" href="?q=%E7%BD%AE%E4%BF%A1%E5%8C%BA%E9%97%B4&amp;show-results=1" title="全站搜索：置信区间">置信区间</a></p>
+<p class="catalog-actions"><a href="../issues/20261207/#paper-arxiv-2612-06569">查看本期</a><a href="https://arxiv.org/abs/2612.06569v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>相同企业放在不同国家，投资者为何给出不同评价？</h3>
-<p class="catalog-citation">Colonnelli, E. et al. (2026). How does capital flow to poor countries? Evidence from venture capital and private equity. NBER (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-16</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>文章用带有激励的调查实验，随机改变假设企业的特征、所在国与投资条款，研究风险投资和私募股权投资者如何评价贫穷国家的企业。作者报告，其他条件相近时，贫穷国家的机会得到的兴趣较少，而专注新兴市场的投资者这一差距较小；问卷还考察信息获取、国家风险管理和退出方式。实验对象是假设投资机会的评价，不能把问卷中的差异直接当作实际资本流量的变化或国家风险管理的因果效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B7%A8%E5%9B%BD%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：跨国投资">跨国投资</a> · <a class="tag-link" href="?q=%E5%9B%BD%E5%AE%B6%E9%A3%8E%E9%99%A9&amp;show-results=1" title="全站搜索：国家风险">国家风险</a> · <a class="tag-link" href="?q=%E8%B0%83%E6%9F%A5%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：调查实验">调查实验</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-nber-w36036">查看本期</a><a href="https://www.nber.org/papers/w36036" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>AI 推荐配上解释，为什么未必改善评审？</h3>
+<p class="catalog-citation">Lane, J. N. et al. (2026). The narrative AI advantage? A field experiment on AI-augmented evaluations of early-stage innovations. Management Science.</p><p class="catalog-meta">发表日期：2026-12-07</p>
+<p class="catalog-meta">期次日期：2026-12-07</p>
+<p>文章在早期创新评审的现场实验中，比较人工评审、黑箱 LLM 推荐，以及相同推荐附带文字解释。作者发现，解释可能改变评审者对不同建议的服从方式，并使人更少独立核查。它把服从建议与判断质量区别开来；结论来自特定任务、推荐系统和专家评价基准。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%94%9F%E6%88%90%E5%BC%8FAI&amp;show-results=1" title="全站搜索：生成式AI">生成式AI</a> · <a class="tag-link" href="?q=%E7%8E%B0%E5%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：现场实验">现场实验</a> · <a class="tag-link" href="?q=%E5%88%9B%E6%96%B0%E8%AF%84%E5%AE%A1&amp;show-results=1" title="全站搜索：创新评审">创新评审</a></p>
+<p class="catalog-actions"><a href="../issues/20261207/#paper-10-1287-mnsc-2024-07984">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.07984" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>共同缩放概率，会怎样改变人们的风险选择？</h3>
-<p class="catalog-citation">McGranaghan, C. et al. (2026). Connecting Common Ratio and Common Consequence Preferences. JPE.</p><p class="catalog-meta">发表日期：2026-11-10</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>把两种彩票的获奖概率按同一比例缩小，或者给它们加入相同结果，人们是否还会保持原来的选择？共同比率效应与共同结果效应是偏离期望效用的两类经典现象。文章不把二者分开处理，而是在不同参数组合下考察它们如何共同出现，发现若干现有非期望效用模型难以解释的规律，并据此提出强调上行潜力的模型。它为比较风险选择模型提供了新的实验角度，但这些参数范围内的选择规律不等于对所有情境的统一解释。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%9C%9F%E6%9C%9B%E6%95%88%E7%94%A8&amp;show-results=1" title="全站搜索：期望效用">期望效用</a> · <a class="tag-link" href="?q=%E9%A3%8E%E9%99%A9%E5%81%8F%E5%A5%BD&amp;show-results=1" title="全站搜索：风险偏好">风险偏好</a> · <a class="tag-link" href="?q=%E8%A1%8C%E4%B8%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：行为实验">行为实验</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-10-1086-743896">查看本期</a><a href="https://doi.org/10.1086/743896" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>回购市场的抵押品需求，怎样影响货币政策传导？</h3>
+<p class="catalog-citation">Coen, J.; Coen, P.; Hüser, A. C. (2026). Collateral demand in wholesale funding markets. RFS.</p><p class="catalog-meta">发表日期：2026-11-23</p>
+<p class="catalog-meta">期次日期：2026-12-06</p>
+<p>回购交易既能融资，也能取得作为抵押品的资产。文章为英国国债回购市场建立异质性交易者模型并作结构估计，讨论抵押品需求如何改变市场活动及政策传导，再比较央行回购工具的设计。政策含义来自特定市场及模型反事实。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%9E%E8%B4%AD%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：回购市场">回购市场</a> · <a class="tag-link" href="?q=%E6%8A%B5%E6%8A%BC%E5%93%81%E9%9C%80%E6%B1%82&amp;show-results=1" title="全站搜索：抵押品需求">抵押品需求</a> · <a class="tag-link" href="?q=%E8%B4%A7%E5%B8%81%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：货币政策">货币政策</a></p>
+<p class="catalog-actions"><a href="../issues/20261206/#paper-10-1093-rfs-hhag099">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag099" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>企业共用高管，会增加劳动力市场串谋吗？</h3>
-<p class="catalog-citation">Herrera-Caicedo, A.; Jeffers, J.; Prager, E. (2026). Collusion through Common Leadership. JPE.</p><p class="catalog-meta">发表日期：2026-11-11</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>两家企业共享董事或高管，除了影响治理，还可能怎样改变企业之间的竞争？文章把这种共同领导关系与解封的法院证据结合，观察劳动力市场中的串谋。作者报告，共同领导关系出现后，两家企业发生串谋的可能性上升，这一关系不能简单归结为产品市场或劳动力市场竞争距离更近。研究提示，共享领导人员也可能成为竞争政策需要关注的联系；证据来自特定法院材料和经验设计，不能据此认定所有交叉任职都会引发串谋。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%85%B1%E5%90%8C%E9%AB%98%E7%AE%A1&amp;show-results=1" title="全站搜索：共同高管">共同高管</a> · <a class="tag-link" href="?q=%E5%8A%B3%E5%8A%A8%E5%8A%9B%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：劳动力市场">劳动力市场</a> · <a class="tag-link" href="?q=%E5%8F%8D%E5%9E%84%E6%96%AD&amp;show-results=1" title="全站搜索：反垄断">反垄断</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-10-1086-743900">查看本期</a><a href="https://doi.org/10.1086/743900" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>CHILE：市场集中度怎样同时改变流动性和信息效率？</h3>
+<p class="catalog-citation">Avdis, E.; Glebkin, S. (2026). CHILE. RFS.</p><p class="catalog-meta">发表日期：2026-11-23</p>
+<p class="catalog-meta">期次日期：2026-12-06</p>
+<p>CHILE 是一个允许不对称信息、一般效用与任意支付的资产定价框架，随着市场规模扩张，总信息量仍保持有限。文章用它研究不同规模参与者带来的集中度变化，区分流动性和信息效率两个维度。两者可能方向不同，这是模型结论而非通用监管阈值。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%AF%B9%E7%A7%B0&amp;show-results=1" title="全站搜索：信息不对称">信息不对称</a> · <a class="tag-link" href="?q=%E6%B5%81%E5%8A%A8%E6%80%A7&amp;show-results=1" title="全站搜索：流动性">流动性</a> · <a class="tag-link" href="?q=%E5%B8%82%E5%9C%BA%E9%9B%86%E4%B8%AD%E5%BA%A6&amp;show-results=1" title="全站搜索：市场集中度">市场集中度</a></p>
+<p class="catalog-actions"><a href="../issues/20261206/#paper-10-1093-rfs-hhag100">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag100" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>责任投资承诺，能否改善市场上的信息？</h3>
-<p class="catalog-citation">Agarwal, S. et al. (2026). Do Fund Managers’ Commitments to Responsible Investing Affect Private Information Acquisition, Information Environment, and Corporate Sustainability? Management Science.</p><p class="catalog-meta">发表日期：2026-11-16</p>
-<p class="catalog-meta">期次日期：2026-11-21</p>
-<p>基金承诺责任投资之后，除了调整持仓，还会怎样收集信息？文章考察基金经理的企业实地访问，发现作出联合国责任投资原则承诺之后，环境与社会议题相关调研增加，随后股票层面的分析师一致预测误差下降，受访企业的可持续实践也有改善。作者同时指出，这些访问给基金自身带来的投资价值有限。研究有助于区分私人收益与信息外部性；结论须结合承诺与访问的选择机制理解，不能直接外推为普遍政策效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B4%A3%E4%BB%BB%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：责任投资">责任投资</a> · <a class="tag-link" href="?q=%E5%AE%9E%E5%9C%B0%E8%B0%83%E7%A0%94&amp;show-results=1" title="全站搜索：实地调研">实地调研</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E7%8E%AF%E5%A2%83&amp;show-results=1" title="全站搜索：信息环境">信息环境</a></p>
-<p class="catalog-actions"><a href="../issues/20261121/#paper-10-1287-mnsc-2024-08443">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.08443" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>资产定价中的少数因子假设，怎样检验？</h3>
+<p class="catalog-citation">He, J.; Zhao, L.; Zhou, G. (2026). A sparsity test of the factor loading matrix: A diagnostic tool in asset pricing. RFS.</p><p class="catalog-meta">发表日期：2026-11-30</p>
+<p class="catalog-meta">期次日期：2026-12-05</p>
+<p>少数因子是否足以解释收益的共同变动，是特征型资产定价模型的关键问题。文章提出因子载荷矩阵的稀疏性检验，用于判断数据需要较低维还是较丰富的因子结构。它提供模型诊断工具，具体因子数量与结论仍依赖所检验的模型、资产集合与样本。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%A0%E5%AD%90%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：因子模型">因子模型</a> · <a class="tag-link" href="?q=%E7%A8%80%E7%96%8F%E6%80%A7%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：稀疏性检验">稀疏性检验</a> · <a class="tag-link" href="?q=%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：资产定价">资产定价</a></p>
+<p class="catalog-actions"><a href="../issues/20261205/#paper-10-1093-rfs-hhag102">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag102" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>比较不同人群的 LATE，是否混入了服从者构成变化？</h3>
-<p class="catalog-citation">Huber, M.; Lee, Y.-Y. (2026). Informative local average treatment effects using propensity scores. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-18</p>
-<p class="catalog-meta">期次日期：2026-11-21</p>
-<p>不同协变量人群的局部平均处理效应出现差异，既可能来自效应异质性，也可能来自服从者构成变化。文章对感兴趣的协变量及二元工具变量两种取值下的处理倾向得分作条件化，固定驱动处理选择与服从的未观测区间；未被条件化的协变量构成仍可变化。估计结合交叉拟合、双重稳健得分与局部线性回归，并以 Job Corps 培训作说明。识别和点态推断仍需要条件 IV、支持域、欠平滑及正则条件，不能把它理解为对任意人群都可外推的平均效应。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E5%B1%80%E9%83%A8%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：局部处理效应">局部处理效应</a> · <a class="tag-link" href="?q=%E5%80%BE%E5%90%91%E5%BE%97%E5%88%86&amp;show-results=1" title="全站搜索：倾向得分">倾向得分</a></p>
-<p class="catalog-actions"><a href="../issues/20261121/#paper-arxiv-2611-25253">查看本期</a><a href="https://arxiv.org/abs/2611.25253v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>竞争更激烈，企业就会披露更多信息吗？</h3>
+<p class="catalog-citation">Boleslavsky, R.; Krasteva, S. (2026). Limits of disclosure in search markets. REStud.</p><p class="catalog-meta">发表日期：2026-11-23</p>
+<p class="catalog-meta">期次日期：2026-12-05</p>
+<p>文章研究搜索成本不同的消费者共同参与市场时，企业会披露多少信息。模型中，容易比较产品的消费者鼓励真实披露，搜索成本较高的消费者则可能形成隐瞒激励，因此激烈竞争也可能伴随部分披露。消费者福利的变化并不一致，结论取决于搜索成本与市场结构。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%90%9C%E7%B4%A2%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：搜索市场">搜索市场</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：信息披露">信息披露</a> · <a class="tag-link" href="?q=%E6%B6%88%E8%B4%B9%E8%80%85%E5%BC%82%E8%B4%A8%E6%80%A7&amp;show-results=1" title="全站搜索：消费者异质性">消费者异质性</a></p>
+<p class="catalog-actions"><a href="../issues/20261205/#paper-10-1093-restud-rdag129">查看本期</a><a href="https://doi.org/10.1093/restud/rdag129" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 65 页 · 共 641 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-65.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 69 页 · 共 684 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
 
-<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="llm-agent-2026" data-course-start="2026-11-28" data-course-end="2026-11-29" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1940.html" target="_blank" rel="noopener noreferrer">LLM × Agent：超级研究者专题</a><span class="course-dates">11/28、11/29</span></li><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

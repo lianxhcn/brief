@@ -15,7 +15,8 @@ from urllib.parse import urlparse
 from site_config import date_compact, detail_url, is_demo_issue
 from editorial_rules import uses_v2, check_editorial, LEGACY_V2_MAX_LINES, LEGACY_V2_MAX_CHARS
 from render_wechat import title_line
-from issue_dates import item_evaluation_as_of, item_evaluation_date, item_website_record_date
+from issue_dates import (item_evaluation_as_of, item_evaluation_date, item_website_record_date,
+                         website_only_backfill_errors, is_website_only_backfill)
 
 DAILY_CATEGORIES = ("lianxh_posts", "papers", "tools", "research_resources")
 ALL_CATEGORIES = DAILY_CATEGORIES + ("conference_calls",)
@@ -215,6 +216,13 @@ def validate_history(issue: dict, source: Path, history_dir: Path, errors: list[
         current_date = date.fromisoformat(issue["date"])
     except (KeyError, ValueError):
         return
+    first_short_ids=set()
+    from post_queue import public_first_short_errors
+    for item in issue.get('lianxh_posts',[]):
+        if 'first_short' not in item:continue
+        problems=public_first_short_errors(issue,item,history_dir)
+        errors.extend(item.get('id','?')+': '+p for p in problems)
+        if not problems:first_short_ids.add(item['id'])
     conference_history = []
     for path in history_dir.glob("*.json"):
         if path.resolve() == source.resolve():
@@ -241,6 +249,9 @@ def validate_history(issue: dict, source: Path, history_dir: Path, errors: list[
             if category == 'conference_calls':continue  # 同届身份与提醒在完整历史中统一判断。
             for _, previous in all_items(other):
                 if not identities(item) & identities(previous): continue
+                if (category=='lianxh_posts' and item['id'] in first_short_ids
+                        and previous.get('id')==item['id'] and is_website_only_backfill(other)):
+                    continue  # Explicit first short; the original website is preserved.
                 # 会议提醒或重要更正须额外验证官方变更及前次关联。
                 change = item.get('review', {}).get('change_type')
                 special = change in {'correction','retraction','results-fix','postponement','cancellation'} or item.get('reminder')
@@ -434,6 +445,11 @@ def is_frozen_legacy(issue, path):
 
 
 def validate_wechat(issue: dict, wechat_dir: Path, errors: list[str], *, legacy: bool = False) -> list[Path]:
+    errors.extend(website_only_backfill_errors(issue))
+    if is_website_only_backfill(issue):
+        if list(wechat_dir.glob(f"{issue['date']}*.txt")):
+            errors.append('Website-only backfill must not have any dated WeChat TXT')
+        return []
     if issue.get('release_snapshot'):
         root = Path(__file__).resolve().parents[1]
         snapshot = (root / issue['release_snapshot']).resolve()

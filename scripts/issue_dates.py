@@ -3,10 +3,149 @@ from __future__ import annotations
 
 import re
 from datetime import date, datetime, timedelta, timezone
+from urllib.parse import urlsplit
 
 CATEGORIES = ('lianxh_posts', 'papers', 'tools', 'research_resources', 'conference_calls')
 CST = timezone(timedelta(hours=8))
 WEBSITE_ADDITION_SCOPE = {'conf-cfrn-11592': '2026-11-08', 'conf-cfrn-11593': '2026-11-10'}
+
+
+# Decision identities remain independent: the old two-day scope never expands.
+WEBSITE_ONLY_BACKFILL_DECISION = 'D-20261128-01'
+WEBSITE_ONLY_BACKFILL_DATES = {'2026-11-23', '2026-11-24'}
+WEBSITE_ONLY_BACKFILL_NOT_BEFORE = '2026-11-28'
+CURRENT_BACKFILL_DECISION = 'D-20261209-01'
+WEBSITE_ONLY_BACKFILL_SCOPES = {
+    WEBSITE_ONLY_BACKFILL_DECISION: (frozenset(WEBSITE_ONLY_BACKFILL_DATES), WEBSITE_ONLY_BACKFILL_NOT_BEFORE),
+    CURRENT_BACKFILL_DECISION: (frozenset((date(2026, 11, 23) + timedelta(days=n)).isoformat()
+                                        for n in range(16)), '2026-12-09'),
+}
+
+
+def backfill_source_date(issue: dict, item: dict, category: str) -> date:
+    """Unknown publication remains unknown; a dated observation bounds availability.
+
+    Only the new conference scope can use this alternative. The stable private
+    chain separately binds the observation bytes and same-edition review.
+    """
+    field='release_date' if category=='tools' else 'published_date'
+    if not (category=='conference_calls' and item.get(field)=='unknown'
+            and issue.get('backfill',{}).get('decision_id')==CURRENT_BACKFILL_DECISION):
+        return exact_date(item.get(field))
+    basis=item.get('date_evidence',{})
+    if not isinstance(basis,dict):raise ValueError('会议日期依据须为明确记录')
+    evidence=basis.get('availability_evidence',{})
+    bound=exact_date(basis.get('publicly_available_by'))
+    if not isinstance(evidence,dict):raise ValueError('会议缺有日期公开观察证据')
+    observed=datetime.fromisoformat(evidence.get('observed_at',''))
+    if not isinstance(evidence.get('source_url'),str):raise ValueError('会议公开观察缺原 URL')
+    source=urlsplit(evidence['source_url'])
+    if (observed.tzinfo is None or observed>datetime.now(CST)
+            or observed.astimezone(CST).date()>bound
+            or source.scheme not in {'http','https'} or not source.netloc
+            or not re.fullmatch(r'[a-fA-F0-9]{64}',str(evidence.get('sha256','')))):
+        raise ValueError('会议公开可得上界缺实际带时区观察、原 URL 或 SHA-256')
+    return bound
+
+
+def website_only_backfill_errors(issue: dict) -> list[str]:
+    backfill = issue.get('backfill')
+    if not isinstance(backfill, dict) or 'website_only' not in backfill:
+        return []
+    errors = []
+    if backfill.get('website_only') is not True:
+        errors.append('website_only must be the boolean true')
+    decision=backfill.get('decision_id')
+    scope = WEBSITE_ONLY_BACKFILL_SCOPES.get(decision) if isinstance(decision,str) else None
+    if scope is None:
+        errors.append('Website-only backfill lacks its exact authorization decision')
+    if scope is not None and issue.get('date') not in scope[0]:
+        errors.append('Website-only backfill date is outside its authorized editions')
+    prepared = None
+    try:
+        prepared = exact_date(backfill.get('prepared_date'))
+        if not exact_date(scope[1] if scope else WEBSITE_ONLY_BACKFILL_NOT_BEFORE) <= prepared <= datetime.now(CST).date():
+            raise ValueError('actual preparation must be on/after authorization and not in the future')
+    except (TypeError, ValueError) as exc:
+        errors.append('Website-only backfill preparation: ' + str(exc))
+    def retrieval_errors(value, label):
+        try:
+            retrieved = exact_date(value)
+            if retrieved > datetime.now(CST).date() or (prepared is not None and retrieved > prepared):
+                raise ValueError('retrieval cannot be after actual preparation or in the future')
+        except (TypeError, ValueError) as exc:
+            errors.append(label + ': ' + str(exc))
+    retrieval_errors(issue.get('retrieved_date'), 'Website-only issue retrieval')
+    if issue.get('issue_type') != 'daily' or issue.get('editorial_version') != 2 or issue.get('website_version') != 3:
+        errors.append('Website-only backfill requires the current daily editorial and website versions')
+    if not isinstance(backfill.get('reason'), str) or not backfill['reason'].strip():
+        errors.append('Website-only backfill requires its factual reason')
+    if issue.get('release_snapshot'):
+        errors.append('Website-only backfill cannot invent a prior WeChat release snapshot')
+    if decision==CURRENT_BACKFILL_DECISION and len(issue.get('lianxh_posts',[]))>3:
+        errors.append('Backlog website arrangements must not exceed three posts per edition')
+    if decision==CURRENT_BACKFILL_DECISION and not issue.get('as_of'):
+        errors.append('The current backfill requires its actual timezone-aware evaluation moment')
+    if issue.get('conference_calls') and backfill.get('decision_id') != CURRENT_BACKFILL_DECISION:
+        errors.append('This narrow website-only backfill does not admit conferences')
+    elif issue.get('conference_calls'):
+        from conference_policy import conference_window
+        for item in issue['conference_calls']:
+            label = item.get('id', '<unknown>')
+            review = item.get('review', {})
+            if not (review.get('mainland_confirmed') is True
+                    and review.get('organizer_source_confirmed') is True
+                    and review.get('importance_reason')
+                    and item.get('official_url') == review.get('source_url')):
+                errors.append(label + ': backfill conference requires reviewed mainland importance and original organizer evidence')
+            try:
+                actual = issue.get('as_of') or (prepared.isoformat() if prepared else '')
+                if item.get('status') != 'open' or conference_window(item, actual)['actionable'] is not True:
+                    errors.append(label + ': backfill conference must remain actionable at its actual review time')
+                if exact_date(item.get('retrieved_date')) != prepared or not str(review.get('verified_at', '')).startswith(prepared.isoformat()):
+                    errors.append(label + ': backfill conference needs actual preparation-day verification')
+            except (KeyError, TypeError, ValueError, AttributeError):
+                errors.append(label + ': invalid actual conference review clock')
+    for category in CATEGORIES:
+        for item in issue.get(category, []):
+            label = item.get('id', '<unknown>')
+            retrieval_errors(item.get('retrieved_date'), label)
+            first = item.get('first_discovered_date')
+            if first and first != 'unknown':
+                try:
+                    observed = exact_date(first)
+                    if observed > datetime.now(CST).date() or (prepared is not None and observed > prepared):
+                        raise ValueError('first discovery is after actual preparation or in the future')
+                except (TypeError, ValueError) as exc:
+                    errors.append(label + ': ' + str(exc))
+            verified = item.get('review', {}).get('verified_at')
+            if verified:
+                try:
+                    moment = datetime.fromisoformat(verified)
+                    if moment.tzinfo is None or moment > datetime.now(CST) or (prepared is not None and moment.astimezone(CST).date() > prepared):
+                        raise ValueError('verification needs its real timezone-aware nonfuture moment, no later than preparation')
+                    if issue.get('as_of'):
+                        evaluated=datetime.fromisoformat(issue['as_of'])
+                        if evaluated.tzinfo is None or moment>evaluated:
+                            raise ValueError('verification cannot be after the actual evaluation moment')
+                except (TypeError, ValueError) as exc:
+                    errors.append(label + ': ' + str(exc))
+            if item.get('review', {}).get('change_type') == 'results-fix':
+                errors.append(label + ': results-fix needs its ordinary dedicated review; excluded here')
+    if issue.get('as_of'):
+        try:
+            evaluated = datetime.fromisoformat(issue['as_of'])
+            if evaluated.tzinfo is None or evaluated > datetime.now(CST) or (prepared is not None and evaluated.astimezone(CST).date() != prepared):
+                raise ValueError('as_of must retain a real timezone-aware preparation-day evaluation, consistent with the existing backfill gate')
+        except (TypeError, ValueError) as exc:
+            errors.append('Website-only backfill: ' + str(exc))
+    return errors
+
+
+def is_website_only_backfill(issue: dict) -> bool:
+    backfill = issue.get('backfill')
+    return (isinstance(backfill, dict) and backfill.get('website_only') is True
+            and not website_only_backfill_errors(issue))
 
 
 def exact_date(value: object) -> date:
@@ -50,6 +189,10 @@ def item_website_record_date(issue: dict, item: dict) -> str:
     """Dated public record, not proof of successful deployment or an online moment."""
     if 'website_addition' in item:
         return exact_date(item['website_addition']['added_date']).isoformat()
+    if is_website_only_backfill(issue):
+        # A public record day is not live deployment proof. The private ledger
+        # retains the exact first successful website publication moment.
+        return review_date(issue).isoformat()
     return exact_date(issue['date']).isoformat()
 
 
@@ -109,7 +252,7 @@ def issue_date_errors(issue: dict) -> list[str]:
         content_day = exact_date(issue.get('date'))
     except (TypeError, ValueError) as exc:
         return ['期次日期口径：' + str(exc)]
-    errors = website_addition_errors(issue)
+    errors = website_addition_errors(issue) + website_only_backfill_errors(issue)
     if 'backfill' not in issue:
         return errors
     if issue.get('retrieved_date'):
@@ -130,7 +273,8 @@ def issue_date_errors(issue: dict) -> list[str]:
                     continue
                 try:
                     # 补刊需要日精度，不能把未知日补成月初来通过所属日截止。
-                    when = exact_date(item[field])
+                    when = (backfill_source_date(issue,item,category)
+                            if field==source_field else exact_date(item[field]))
                     limit = content_day if field in ('published_date', 'release_date') else actual_day
                     if when > limit:
                         label_date = '内容所属日期，不得倒填' if field in ('published_date', 'release_date') else '实际补录日期'

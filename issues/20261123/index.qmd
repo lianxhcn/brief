@@ -1,0 +1,107 @@
+---
+title: "连享会 · 快讯 | 2026.11.23"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### 边际效应（一）：为什么 logit 系数不能直接解释？ {#post-1998}
+
+从 Logit 系数、胜算比和概率变化的区别出发，用数据示例及 margins 解释平均边际效应。适合先弄清研究需要解释哪一种效应，再选择报告方式；系数的方向和大小不能直接当作概率变化。
+
+标签：<a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>
+
+<a href="https://www.lianxh.cn/details/1998.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### 边际效应（二）：协变量固定、预测边际与 probit、Poisson 模型 {#post-1999}
+
+延续边际效应系列，区分固定协变量取值与对观察样本求平均，说明预测边际的计算，并把思路扩展到 Probit 和 Poisson。不同计算方式回答的问题不同，结果解释应同时说明协变量如何取值及对应的人群。
+
+标签：<a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>
+
+<a href="https://www.lianxh.cn/details/1999.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 会议征稿
+
+::: {.brief-entry}
+
+#### 2027 中国金融学术年会：2 月 28 日截稿 {#conf-cfrn-11603}
+
+**投稿截止：2027-02-28**
+
+会议：2027-06-29 至 2027-06-30 · 中国北京；具体会场待后续公布
+
+费用：会议注册页待公布，费用未列；分会议主席、每篇接受论文1名宣读人和1名评论人可获不超过3天酒店住宿。
+
+年会将于 2027 年 6 月 29–30 日在北京举行，征集有关中国问题的金融学各领域论文，采用中文和英文交流。请于 2 月 28 日前通过会议系统提交完整 PDF，评审结果拟于 4 月底通知。主办方为分会议主席、每篇接受论文的 1 名宣读人和 1 名评论人提供不超过 3 天酒店住宿；会议注册和收费安排尚待公布，不能将住宿支持理解为所有参会费用全免。
+
+标签：<a class="tag-link" href="?q=%E9%87%91%E8%9E%8D%E4%BC%9A%E8%AE%AE&amp;show-results=1" title="全站搜索：金融会议">金融会议</a> · <a class="tag-link" href="?q=%E4%BC%9A%E8%AE%AE%E5%BE%81%E7%A8%BF&amp;show-results=1" title="全站搜索：会议征稿">会议征稿</a> · <a class="tag-link" href="?q=%E4%B8%AD%E5%9B%BD%E9%87%91%E8%9E%8D&amp;show-results=1" title="全站搜索：中国金融">中国金融</a>
+
+<a href="https://cfrc.pbcsf.tsinghua.edu.cn/cfrc2027zh/lwtj/zwtz.htm" target="_blank" rel="noopener noreferrer">官方通知</a>
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 问卷选项顺序，会改变营商环境约束的排序吗？ {#paper-wb-wps11506}
+
+<p class="myapa">Aga, G. A. &amp; Jolevski, F. (2026). First impressions matter: Measuring and correcting position bias in business environment estimates. World Bank. <a href="https://documents.worldbank.org/curated/en/099117111202610172" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=First%20impressions%20matter%3A%20Measuring%20and%20correcting%20position%20bias%20in%20business%20environment%20estimates" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+企业最关心哪种营商障碍，可能受选项摆放顺序影响。工作论文利用企业调查中的随机选项顺序研究首位效应，并用经验贝叶斯稳定化的逆概率权重作修正，比较修正前后的障碍排序。它说明问卷展示方式也会影响政策诊断；修正是否适用仍需核对本地问卷随机化与回答机制。
+
+标签：<a class="tag-link" href="?q=%E8%B0%83%E6%9F%A5%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：调查设计">调查设计</a> · <a class="tag-link" href="?q=%E4%BD%8D%E7%BD%AE%E5%81%8F%E8%AF%AF&amp;show-results=1" title="全站搜索：位置偏误">位置偏误</a> · <a class="tag-link" href="?q=%E7%BB%8F%E9%AA%8C%E8%B4%9D%E5%8F%B6%E6%96%AF&amp;show-results=1" title="全站搜索：经验贝叶斯">经验贝叶斯</a>
+
+<small>来源日期：2026-11-20</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 网络数据怎样划分训练集和测试集？ {#paper-10-1093-jrsssb-qkag142}
+
+<p class="myapa">Chakrabarty, S., Sengupta, S., &amp; Chen, Y. (2026). Network cross-validation and model selection via subsampling. Journal of the Royal Statistical Society Series B: Statistical Methodology. <a href="https://doi.org/10.1093/jrsssb/qkag142" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Network%20cross-validation%20and%20model%20selection%20via%20subsampling" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+网络中的节点与连边相互关联，普通随机划分未必适合验证网络模型。NETCROP 将网络分成带共享重叠部分的子网络，把子网络用于训练、跨子网络的节点对用于测试，为模型选择和参数调优提供划分方式。文章给出若干任务下的理论依据与数值例子；具体表现仍须结合网络结构和所选模型判断。
+
+标签：<a class="tag-link" href="?q=%E7%BD%91%E7%BB%9C%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：网络数据">网络数据</a> · <a class="tag-link" href="?q=%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81&amp;show-results=1" title="全站搜索：交叉验证">交叉验证</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E9%80%89%E6%8B%A9&amp;show-results=1" title="全站搜索：模型选择">模型选择</a>
+
+<small>来源日期：2026-11-20</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 训练样本有选择偏差，怎样学习决策规则？ {#paper-10-1287-mnsc-2024-08073}
+
+<p class="myapa">Sahoo, R., Lei, L., &amp; Wager, S. (2026). Learning from a biased sample. Management Science. <a href="https://doi.org/10.1287/mnsc.2024.08073" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Learning%20from%20a%20biased%20sample" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+训练样本与实际部署人群不一致时，最小化样本内损失未必得到稳健的规则。文章为可观测与不可观测因素共同影响的样本选择建立有界模型，用分布稳健优化最小化一组可能目标分布下的最坏风险。保证依赖所设定的偏差范围，不能消除对目标人群和敏感性参数的判断。
+
+标签：<a class="tag-link" href="?q=%E6%A0%B7%E6%9C%AC%E9%80%89%E6%8B%A9&amp;show-results=1" title="全站搜索：样本选择">样本选择</a> · <a class="tag-link" href="?q=%E7%A8%B3%E5%81%A5%E4%BC%98%E5%8C%96&amp;show-results=1" title="全站搜索：稳健优化">稳健优化</a> · <a class="tag-link" href="?q=%E5%86%B3%E7%AD%96%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：决策学习">决策学习</a>
+
+<small>来源日期：2026-11-23</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

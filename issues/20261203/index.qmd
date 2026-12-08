@@ -1,0 +1,89 @@
+---
+title: "连享会 · 快讯 | 2026.12.03"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### CLI-Anything 上手记：文档转换、文献引注、录音转写 {#post-2018}
+
+围绕 CLI-Anything，介绍在 Windows 上调用专业软件的文档转换、DOI 引注和录音转写三条流程，保留命令、产出及验收标准，也说明不适合使用的场景。文中的耗时和运行记录属于作者测试，实际表现仍取决于软件版本、文件和运行环境。
+
+标签：<a class="tag-link" href="?q=%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%B7%A5%E5%85%B7&amp;show-results=1" title="全站搜索：命令行工具">命令行工具</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E5%BC%95%E6%B3%A8&amp;show-results=1" title="全站搜索：文献引注">文献引注</a> · <a class="tag-link" href="?q=%E5%BD%95%E9%9F%B3%E8%BD%AC%E5%86%99&amp;show-results=1" title="全站搜索：录音转写">录音转写</a>
+
+<a href="https://www.lianxh.cn/details/2018.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### AI 访谈（一）：能否媲美人类研究者？五项实证研究给出答案 {#post-2019}
+
+解读 AI 主导定性访谈的多项实证研究，区分访谈质量、敏感话题披露和后续编码，并讨论语音交互的作用。文章同时提醒在线样本选择、评分噪声和长时段深度访谈证据不足，适合帮助研究者判断 AI 访谈的用途与限制。
+
+标签：<a class="tag-link" href="?q=AI%E8%AE%BF%E8%B0%88&amp;show-results=1" title="全站搜索：AI访谈">AI访谈</a> · <a class="tag-link" href="?q=%E5%AE%9A%E6%80%A7%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：定性研究">定性研究</a> · <a class="tag-link" href="?q=%E6%B5%8B%E9%87%8F&amp;show-results=1" title="全站搜索：测量">测量</a>
+
+<a href="https://www.lianxh.cn/details/2019.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 绿色资本要求，会不会挤出清洁企业贷款？ {#paper-10-1111-jofi-70104}
+
+<p class="myapa">Oehmke, M. &amp; Opp, M. M. (2026). Green capital requirements: Prudential regulation, credit allocation, and climate policy. The Journal of Finance. <a href="https://doi.org/10.1111/jofi.70104" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Green%20capital%20requirements%3A%20Prudential%20regulation%2C%20credit%20allocation%2C%20and%20climate%20policy" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+银行资本要求既影响风险承担，也改变信贷在企业之间的分配。文章建立模型，说明提高高排放企业贷款的资本要求，可能通过银行资本约束挤出清洁企业融资，并讨论审慎监管与减排目标的权衡。结论并非某项现实政策的直接效果估计，须结合资金约束和替代融资渠道理解。
+
+标签：<a class="tag-link" href="?q=%E8%B5%84%E6%9C%AC%E7%9B%91%E7%AE%A1&amp;show-results=1" title="全站搜索：资本监管">资本监管</a> · <a class="tag-link" href="?q=%E7%BB%BF%E8%89%B2%E4%BF%A1%E8%B4%B7&amp;show-results=1" title="全站搜索：绿色信贷">绿色信贷</a> · <a class="tag-link" href="?q=%E6%B0%94%E5%80%99%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：气候政策">气候政策</a>
+
+<small>来源日期：2026-12-03</small>
+
+
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### AI 预测怎样与 A/B 测试结果结合？ {#paper-arxiv-2612-02894}
+
+<p class="myapa">Kessler, R. &amp; Taubinsky, D. (2026). Forecast information: A practitioner&#x27;s guide to incorporating AI predictions into empirical measurement. arXiv. <a href="https://arxiv.org/abs/2612.02894v1" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2612.02894.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=Forecast%20information%3A%20A%20practitioner%27s%20guide%20to%20incorporating%20AI%20predictions%20into%20empirical%20measurement" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+文章为产品变更评估中的辅助预测建立统计框架，定义预测信息，用来比较预测与真实效应之间的有效联系，再讨论它与实验估计的结合。作者以平台产品实验研究 agentic AI 预测的作用。预测信息的决策含义具有分布条件，应用效果也依赖预测任务和可用示例。
+
+标签：<a class="tag-link" href="?q=A%2FB%E6%B5%8B%E8%AF%95&amp;show-results=1" title="全站搜索：A/B测试">A/B测试</a> · <a class="tag-link" href="?q=%E8%BE%85%E5%8A%A9%E9%A2%84%E6%B5%8B&amp;show-results=1" title="全站搜索：辅助预测">辅助预测</a> · <a class="tag-link" href="?q=%E5%86%B3%E7%AD%96%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：决策评估">决策评估</a>
+
+<small>来源日期：2026-12-01</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 邻近溢出与横截面相关同时存在，DiD 怎样推断？ {#paper-arxiv-2612-04003}
+
+<p class="myapa">Ciaccio, A. &amp; Tosetti, E. (2026). Difference-in-differences with neighbourhood interference and cross-section dependence. arXiv. <a href="https://arxiv.org/abs/2612.04003v1" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2612.04003.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=Difference-in-differences%20with%20neighbourhood%20interference%20and%20cross-section%20dependence" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+文章在分期处理的多期 DiD 中同时考虑邻近干扰与剩余横截面相关，分别定义直接、联合和溢出效应，并提出双重逆概率加权及网络、空间 HAC 推断。它把效应定义与误差依赖区分开来；识别和推断依赖暴露定义、选择调整和弱相关等条件。
+
+标签：<a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a> · <a class="tag-link" href="?q=%E7%A9%BA%E9%97%B4%E6%BA%A2%E5%87%BA&amp;show-results=1" title="全站搜索：空间溢出">空间溢出</a> · <a class="tag-link" href="?q=%E7%A8%B3%E5%81%A5%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：稳健推断">稳健推断</a>
+
+<small>来源日期：2026-12-02</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

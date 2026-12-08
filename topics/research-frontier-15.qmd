@@ -8,91 +8,91 @@ title: "新论文 · 第 15 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-14.html">上一页</a><span aria-current="page">第 15 / 65 页 · 共 641 条</span><a rel="next" href="research-frontier-16.html">下一页</a><a href="research-frontier-65.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-14.html">上一页</a><span aria-current="page">第 15 / 69 页 · 共 684 条</span><a rel="next" href="research-frontier-16.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
 
 <div class="catalog-grid">
 <article class="catalog-card">
-<h3>预测评估中的未来信息泄漏：从 Elliptic++ 基准说起</h3>
-<p class="catalog-citation">Liang, R.; Trimborn, S.; van Giersbergen, N. (2026). Revisiting Elliptic++ for Bitcoin forensics: Feature reconstruction and leakage-resistant evaluation. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-02</p>
-<p class="catalog-meta">期次日期：2026-11-05</p>
-<p>文章重新梳理比特币取证基准 Elliptic++ 的地址特征定义，按地址首次出现划分时间，并限制特征只使用预测时可获得的信息，讨论时间顺序与特征构造中的未来信息如何影响模型比较。这是特定数据集的重新评估，不能据摘要把某种模型的优劣推广到所有预测任务。作者表示提供特征定义和可执行代码，可用于检查训练划分、变量可得时点和评估口径；F1 等回测指标应在这些条件下解读。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%97%B6%E9%97%B4%E6%B3%84%E6%BC%8F&amp;show-results=1" title="全站搜索：时间泄漏">时间泄漏</a> · <a class="tag-link" href="?q=%E7%89%B9%E5%BE%81%E6%9E%84%E9%80%A0&amp;show-results=1" title="全站搜索：特征构造">特征构造</a> · <a class="tag-link" href="?q=%E9%A2%84%E6%B5%8B%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：预测评估">预测评估</a></p>
-<p class="catalog-actions"><a href="../issues/20261105/#paper-arxiv-2611-04000">查看本期</a><a href="https://arxiv.org/abs/2611.04000v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>非民主政治竞争下，资源再分配为何取决于群体协调？</h3>
+<p class="catalog-citation">Persico, N. (2026). A theory of redistribution and public good provision under nondemocracy. JPE.</p><p class="catalog-meta">发表日期：2026-10-30</p>
+<p class="catalog-meta">期次日期：2026-11-10</p>
+<p>论文让两位以掌权为目标的政治人物向公民作出承诺，同时允许政治活动被观察，支持失败一方可能遭到报复。在模型均衡中，公民支持预计获胜者，而非对自己承诺最多者；更能协调行动的群体获得更多资源。它说明，非选举环境下的再分配与公共品供给激励可能不同于投票模型。结论受竞争方式、活动可观测性和报复机制等设定约束，不能当作对所有非民主制度的经验判断。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%94%BF%E6%B2%BB%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：政治经济学">政治经济学</a> · <a class="tag-link" href="?q=%E8%B5%84%E6%BA%90%E5%88%86%E9%85%8D&amp;show-results=1" title="全站搜索：资源分配">资源分配</a> · <a class="tag-link" href="?q=%E7%90%86%E8%AE%BA%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：理论模型">理论模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261110/#paper-10-1086-743332">查看本期</a><a href="https://doi.org/10.1086/743332" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>结果记录在两两互动上时，随机实验怎样做推断？</h3>
-<p class="catalog-citation">Li, Y. et al. (2026). Causal inference with dyadic data in randomized experiments. Journal of the Royal Statistical Society Series B: Statistical Methodology.</p><p class="catalog-meta">发表日期：2026-11-04</p>
-<p class="catalog-meta">期次日期：2026-11-05</p>
-<p>文章关注消息、通话等两两互动结果：一个人的处理分配会影响所有涉及他的互动，按个体简单汇总可能掩盖这种依赖。作者在设计型框架中，为 Bernoulli、完全与整群随机化提出总体平均处理效应估计量，并在明确条件下讨论收敛、保守方差及置信区间；摘要还给出推荐算法与通话功能的在线实验示例。其方法价值在于把结果单位、随机化单位和干扰结构一并定义；不同随机化下的理论保证并不完全相同，不能直接用于任意观察性网络数据。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：随机实验">随机实验</a> · <a class="tag-link" href="?q=%E4%B8%A4%E4%B8%A4%E4%BA%92%E5%8A%A8&amp;show-results=1" title="全站搜索：两两互动">两两互动</a> · <a class="tag-link" href="?q=%E7%BD%91%E7%BB%9C%E5%B9%B2%E6%89%B0&amp;show-results=1" title="全站搜索：网络干扰">网络干扰</a></p>
-<p class="catalog-actions"><a href="../issues/20261105/#paper-10-1093-jrsssb-qkag140">查看本期</a><a href="https://doi.org/10.1093/jrsssb/qkag140" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>重尾目标下，温度调整与重要性权重何时改善 MCMC 稳定性？</h3>
+<p class="catalog-citation">Zhou, Q. (2026). Uniform ergodicity and spectral gap of importance-tempered MCMC with heavy-tailed targets. Biometrika.</p><p class="catalog-meta">发表日期：2026-10-26</p>
+<p class="catalog-meta">期次日期：2026-11-10</p>
+<p>论文通过幂变换调整目标密度，再以重要性权重校正偏差，研究重尾目标下的随机游走 Metropolis 算法。作者把算法联系到连续时间马尔可夫链，在特定多项式尾条件下给出一致遍历的充要条件，并研究谱隙与维数的关系。它把初值敏感性和混合效率联系到可核对的理论条件；这些性质针对指定的链及参数范围，不能推广为任意重尾后验或所有 MCMC 都有相同保证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B4%9D%E5%8F%B6%E6%96%AF%E8%AE%A1%E7%AE%97&amp;show-results=1" title="全站搜索：贝叶斯计算">贝叶斯计算</a> · <a class="tag-link" href="?q=%E9%87%8D%E5%B0%BE%E5%88%86%E5%B8%83&amp;show-results=1" title="全站搜索：重尾分布">重尾分布</a> · <a class="tag-link" href="?q=MCMC&amp;show-results=1" title="全站搜索：MCMC">MCMC</a></p>
+<p class="catalog-actions"><a href="../issues/20261110/#paper-10-1093-biomet-asag068">查看本期</a><a href="https://doi.org/10.1093/biomet/asag068" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>知情卖空是否特别集中于家族企业？</h3>
-<p class="catalog-citation">Akbas, F.; Huang, M.; Meschke, F. (2026). Is informed short selling concentrated in family firms? Evidence from a reinvestigation. JF.</p><p class="catalog-meta">发表日期：2026-11-04</p>
-<p class="catalog-meta">期次日期：2026-11-05</p>
-<p>文章重新检验家族企业是否更容易受到知情卖空的影响，在原公司样本上使用覆盖更完整的卖空数据，并扩展样本期与家族企业定义。摘要报告，卖空对后续收益的预测关系也出现在非家族企业中，负面盈余公告前异常卖空的组间差异并不显著。价值在于展示数据覆盖和分类口径怎样影响原有结论；收益预测关系不能直接证明内部信息泄露，未显著差异也不能等同于两类企业完全相同。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%8D%96%E7%A9%BA&amp;show-results=1" title="全站搜索：卖空">卖空</a> · <a class="tag-link" href="?q=%E5%AE%B6%E6%97%8F%E4%BC%81%E4%B8%9A&amp;show-results=1" title="全站搜索：家族企业">家族企业</a> · <a class="tag-link" href="?q=%E5%A4%8D%E7%8E%B0%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：复现研究">复现研究</a></p>
-<p class="catalog-actions"><a href="../issues/20261105/#paper-10-1111-jofi-70098">查看本期</a><a href="https://doi.org/10.1111/jofi.70098" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>相关矩阵怎样转换成便于建模的坐标？</h3>
+<p class="catalog-citation">Archakov, I.; Hansen, P. R. (2026). Box-Cox transformations of correlation matrices. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-06</p>
+<p class="catalog-meta">期次日期：2026-11-10</p>
+<p>把相关矩阵逐元素当作自由参数会忽略正定约束。文章把原相关系数、矩阵对数的广义 Fisher 变换以及逆相关矩阵的负非对角坐标放进 Box–Cox 参数族，比较可逆性、坐标空间是否无约束、数值条件与高斯抽样下的渐近性质。对选用坐标的研究者，它提示重建矩阵、参数空间和分布近似需要分别判断。可逆并不等于坐标可任意取值，不同统计目标也不意味着同一种变换普遍最优。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%9B%B8%E5%85%B3%E7%9F%A9%E9%98%B5&amp;show-results=1" title="全站搜索：相关矩阵">相关矩阵</a> · <a class="tag-link" href="?q=%E5%8F%82%E6%95%B0%E5%8C%96&amp;show-results=1" title="全站搜索：参数化">参数化</a> · <a class="tag-link" href="?q=%E6%95%B0%E5%80%BC%E6%9D%A1%E4%BB%B6&amp;show-results=1" title="全站搜索：数值条件">数值条件</a></p>
+<p class="catalog-actions"><a href="../issues/20261110/#paper-arxiv-2611-09790">查看本期</a><a href="https://arxiv.org/abs/2611.09790v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>投资者对环境事件的反应，是否取决于财务重要性？</h3>
-<p class="catalog-citation">Kofford, S. D.; Lewis, B. W.; Melancon, M. (2026). Materiality and investor reaction to environmental corporate social responsibility: A replication and extension of Flammer (2013). Strategic Management Journal.</p><p class="catalog-meta">发表日期：2026-10-30</p>
-<p class="catalog-meta">期次日期：2026-11-05</p>
-<p>文章复现并扩展 Flammer (2013) 的环境企业社会责任事件研究，将样本延长至 2019 年，并加入事件对企业财务的重要性分类。摘要报告，环保与环境损害事件的市场反应及长期变化主要集中在具有财务重要性的事件，相关区分在正式标准建立前已出现。它为理解复现、扩展样本和构念分类提供了具体案例；事件窗口、同时发生的消息和重要性编码仍需正文核查，市场反应也不能直接等同于环境政策的社会福利效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%8E%AF%E5%A2%83%E8%B4%A3%E4%BB%BB&amp;show-results=1" title="全站搜索：环境责任">环境责任</a> · <a class="tag-link" href="?q=%E4%BA%8B%E4%BB%B6%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：事件研究">事件研究</a> · <a class="tag-link" href="?q=%E5%A4%8D%E7%8E%B0%E4%B8%8E%E6%89%A9%E5%B1%95&amp;show-results=1" title="全站搜索：复现与扩展">复现与扩展</a></p>
-<p class="catalog-actions"><a href="../issues/20261105/#paper-10-1002-smj-70135">查看本期</a><a href="https://doi.org/10.1002/smj.70135" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>检验阴性设计如何对未测混杂开展敏感性分析？</h3>
+<p class="catalog-citation">Kundu, S. et al. (2026). Sensitivity analysis for the test-negative design. JASA.</p><p class="catalog-meta">发表日期：2026-10-27</p>
+<p class="catalog-meta">期次日期：2026-11-10</p>
+<p>检验阴性设计常用于观察数据中的疫苗效果评估，并希望控制接种者与未接种者不同的就医倾向。文章研究偏离理想设计时，在具有良好就医行为的子总体中如何识别因果优势比：分别考虑未测混杂的部分控制，以及混杂同时影响接种与感染，两条路径还可组合，并结合效应异质性限制收紧界限。它提供的是有假设的敏感性分析，不能把采用检验阴性设计直接当作已消除混杂，也不能将子总体结论无条件外推到一般人群。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a> · <a class="tag-link" href="?q=%E6%95%8F%E6%84%9F%E6%80%A7%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：敏感性分析">敏感性分析</a> · <a class="tag-link" href="?q=%E6%A3%80%E9%AA%8C%E9%98%B4%E6%80%A7%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：检验阴性设计">检验阴性设计</a></p>
+<p class="catalog-actions"><a href="../issues/20261110/#paper-10-1080-01621459-2026-2754151">查看本期</a><a href="https://doi.org/10.1080/01621459.2026.2754151" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>成为父母之后，中国职工的管理权怎样变化？</h3>
-<p class="catalog-citation">Cai, M. (2026). Workplace authority in China: Gender, parenthood, and work sectors. Social Forces.</p><p class="catalog-meta">发表日期：2026-11-03</p>
-<p class="catalog-meta">期次日期：2026-11-05</p>
-<p>文章使用 2010–2022 年中国家庭追踪调查，考察成为父母前后个人获得监督管理权的变化，并区分国有与私营部门。摘要中的固定效应结果显示，女性成为母亲后获得管理权的概率下降，男性总体变化不明显；母职惩罚主要集中在私营部门，父职溢价只在国有部门出现。这提示工资之外还应关注组织内的权力资源。这里描述的是给定模型下的个人内部关联；生育时点选择、职业流动及随时间变化的混杂仍需正文核查，不能把固定效应结果直接解释为生育的因果效应。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%81%8C%E5%9C%BA%E7%AE%A1%E7%90%86%E6%9D%83&amp;show-results=1" title="全站搜索：职场管理权">职场管理权</a> · <a class="tag-link" href="?q=%E7%88%B6%E6%AF%8D%E8%BA%AB%E4%BB%BD&amp;show-results=1" title="全站搜索：父母身份">父母身份</a> · <a class="tag-link" href="?q=%E5%9B%BA%E5%AE%9A%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：固定效应">固定效应</a></p>
-<p class="catalog-actions"><a href="../issues/20261105/#paper-10-1093-sf-soag157">查看本期</a><a href="https://doi.org/10.1093/sf/soag157" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>政策效果不显著之后，决策还需要哪些证据？</h3>
+<p class="catalog-citation">Chau, T. et al. (2026). Policy evaluation beyond significance testing: Evidence from Chicago&#x27;s ShotSpotter contract. NBER Working Paper No. 36005 (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-05</p>
+<p class="catalog-meta">期次日期：2026-11-10</p>
+<p>政策估计未达到传统显著性门槛时，仍可能包含影响成本收益选择的信息。文章以芝加哥声学枪击检测服务为例，将地理断点估计与贝叶斯分析连接，比较不同先验和统计生命价值设定下的决策依据。重点是从是否拒绝零效应转向效果分布与决策损失，而不是把不显著解释为肯定有效。判断仍依赖地理断点的识别条件、先验约束和价值权衡，不能仅凭统计显著与否决定是否续约。 NBER 的 Issue Date 为 11 月 5 日，引用元数据另记 11 月 9 日。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%94%BF%E7%AD%96%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：政策评估">政策评估</a> · <a class="tag-link" href="?q=%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%86%B3%E7%AD%96&amp;show-results=1" title="全站搜索：贝叶斯决策">贝叶斯决策</a> · <a class="tag-link" href="?q=%E6%88%90%E6%9C%AC%E6%94%B6%E7%9B%8A&amp;show-results=1" title="全站搜索：成本收益">成本收益</a></p>
+<p class="catalog-actions"><a href="../issues/20261110/#paper-nber-w36005">查看本期</a><a href="https://www.nber.org/papers/w36005" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>怎样为有界均值检验选择最坏情形下的 e-value？</h3>
-<p class="catalog-citation">Arnold, S.; Clerico, E. (2026). Optimal e-values for testing the mean of a bounded random variable against a composite alternative. Biometrika.</p><p class="catalog-meta">发表日期：2026-11-03</p>
-<p class="catalog-meta">期次日期：2026-11-05</p>
-<p>文章研究有界随机变量均值的检验，分别在 GROW 与 REGROW 准则下推导最坏情形增长率最优的 e-value，并刻画最难区分的备择。摘要特别比较两种准则：某些例子中，REGROW 能给出有信息的选择，而 GROW 可能退化为平凡解。对序贯推断读者，重点是先说明优化目标与备择集合再谈最优；具体有效性条件、构造和例子的推导仍需正文核查，不能理解为对任意数据都最有检验力。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=e-value&amp;show-results=1" title="全站搜索：e-value">e-value</a> · <a class="tag-link" href="?q=%E6%9C%89%E7%95%8C%E5%9D%87%E5%80%BC&amp;show-results=1" title="全站搜索：有界均值">有界均值</a> · <a class="tag-link" href="?q=%E5%A4%8D%E5%90%88%E5%A4%87%E6%8B%A9&amp;show-results=1" title="全站搜索：复合备择">复合备择</a></p>
-<p class="catalog-actions"><a href="../issues/20261105/#paper-10-1093-biomet-asag070">查看本期</a><a href="https://doi.org/10.1093/biomet/asag070" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>如何用公开财报估计美国跨国公司的利润转移？</h3>
+<p class="catalog-citation">Dyreng, S. D.; Hills, R.; Markle, K. S. (2026). Using financial accounting information to estimate the income shifting of US multinationals. CAR.</p><p class="catalog-meta">发表日期：2026-11-06</p>
+<p class="catalog-meta">期次日期：2026-11-10</p>
+<p>文章利用公开财务报告构造美国跨国公司向境外转移利润的公司—年度估计，并与宏观数据口径比较。作者强调，国外收入的重复计算会影响总量判断，利润转移也集中于少数企业及无形资产密集行业。它为国际税收研究提供可定位到企业的测量思路，并提示规模门槛与合规负担可能覆盖不同企业。估计依赖会计口径和跨国收入归属，不能把度量差异直接解释为税率变化的因果效应。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B7%A8%E5%9B%BD%E5%85%AC%E5%8F%B8&amp;show-results=1" title="全站搜索：跨国公司">跨国公司</a> · <a class="tag-link" href="?q=%E5%88%A9%E6%B6%A6%E8%BD%AC%E7%A7%BB&amp;show-results=1" title="全站搜索：利润转移">利润转移</a> · <a class="tag-link" href="?q=%E8%B4%A2%E6%8A%A5%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：财报数据">财报数据</a></p>
+<p class="catalog-actions"><a href="../issues/20261110/#paper-10-1111-1911-3846-70099">查看本期</a><a href="https://doi.org/10.1111/1911-3846.70099" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>完整案例回归：删去缺失样本后，还能估计总体效应吗？</h3>
-<p class="catalog-citation">Lin, W.; Liu, S. (2026). When listwise deletion works: Causal diagrams and complete-case regression. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-03</p>
-<p class="catalog-meta">期次日期：2026-11-05</p>
-<p>删除有缺失值的样本后，还能估计总体平均处理效应吗？文章把缺失指示放进因果图，分别检查调整集合与协变量内比较如何汇总。恒定效应与异质效应的要求不同，后者还需条件效应可向总体迁移，并按总体协变量分布加权。它是在完整观测时既有回归本来有效的前提下讨论完整案例推断，不能仅凭满足 MAR 或画出因果图就认定删除缺失样本后仍无偏。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BC%BA%E5%A4%B1%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：缺失数据">缺失数据</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E5%9B%BE&amp;show-results=1" title="全站搜索：因果图">因果图</a> · <a class="tag-link" href="?q=%E6%80%BB%E4%BD%93%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：总体效应">总体效应</a></p>
-<p class="catalog-actions"><a href="../issues/20261105/#paper-arxiv-2611-04366">查看本期</a><a href="https://arxiv.org/abs/2611.04366v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>党派压力如何改变对美国国会投票极化的解释？</h3>
+<p class="catalog-citation">Canen, N.; Kendall, C.; Trebbi, F. (2026). Political parties as drivers of US polarization: 1927–2018. JPE.</p><p class="catalog-meta">发表日期：2026-10-29</p>
+<p class="catalog-meta">期次日期：2026-11-10</p>
+<p>文章建立多维投票模型与识别策略，区分议员自身的意识形态偏好和党派压力，并用于分析美国国会 1927–2018 年的投票极化。它提示，若模型没有明确纳入党组织，可能把组织约束误归为议员偏好的变化。该分解依赖结构模型及识别设定，不能把估计贡献直接当作政党压力被随机改变后的因果效应，也不宜推广为所有国家或所有形式的政治极化。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%94%BF%E6%B2%BB%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：政治经济学">政治经济学</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a> · <a class="tag-link" href="?q=%E5%85%9A%E6%B4%BE%E6%9E%81%E5%8C%96&amp;show-results=1" title="全站搜索：党派极化">党派极化</a></p>
+<p class="catalog-actions"><a href="../issues/20261110/#paper-10-1086-743333">查看本期</a><a href="https://doi.org/10.1086/743333" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>学校封存手机之后，使用、纪律和成绩怎样变化？</h3>
-<p class="catalog-citation">Allcott, H. et al. (2026). The effects of school phone bans: National evidence from lockable pouches. QJE.</p><p class="catalog-meta">发表日期：2026-10-30</p>
-<p class="catalog-meta">期次日期：2026-11-05</p>
-<p>文章将美国学校的可锁手机袋采购记录与教师调查、GPS 活动、标准化成绩和学校行政记录结合，用错位实施的双重差分比较采用前后的变化。摘要报告手机使用减少，但总体考试成绩变化接近零，纪律与主观幸福感的变化还随实施年限及学段而异。这提供了区分行为变化、适应过程和学习结果的政策评估案例；平行趋势、采用选择及不同实施批次的估计细节仍需正文核查，不能把一种手机袋措施推广为所有禁手机政策的效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%95%99%E8%82%B2%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：教育政策">教育政策</a> · <a class="tag-link" href="?q=%E6%89%8B%E6%9C%BA%E9%99%90%E5%88%B6&amp;show-results=1" title="全站搜索：手机限制">手机限制</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a></p>
-<p class="catalog-actions"><a href="../issues/20261105/#paper-10-1093-qje-qjag050">查看本期</a><a href="https://doi.org/10.1093/qje/qjag050" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>保护公共参与的反 SLAPP 法规如何影响企业污染治理？</h3>
+<p class="catalog-citation">Chen, K. C. W.; Chen, Z.; Sun, C. (2026). The anti-SLAPP statutes and corporate environmental policies. JAR.</p><p class="catalog-meta">发表日期：2026-11-04</p>
+<p class="catalog-meta">期次日期：2026-11-10</p>
+<p>污染企业可能借策略性诉讼抑制公众监督。反 SLAPP 法规通过快速驳回和诉讼费用回收等安排降低这种威胁。论文采用双重差分设计，考察州级立法、当地公众压力与企业有毒排放的关系，并区分污染治理改进、产出减少和排放转移等渠道。研究提供了把法律保护与非正式监督联系起来的设计；法规实施的可比性、同期政策和平行趋势仍需核对，机制解释不能直接推广为所有公众参与政策的普遍效果。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%8E%AF%E5%A2%83%E6%B2%BB%E7%90%86&amp;show-results=1" title="全站搜索：环境治理">环境治理</a> · <a class="tag-link" href="?q=%E5%85%AC%E4%BC%97%E5%8F%82%E4%B8%8E&amp;show-results=1" title="全站搜索：公众参与">公众参与</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a></p>
+<p class="catalog-actions"><a href="../issues/20261110/#paper-10-1111-1475-679x-70095">查看本期</a><a href="https://doi.org/10.1111/1475-679x.70095" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>先检验干扰、再选模型，后续推断怎样处理选择？</h3>
-<p class="catalog-citation">Yanagi, T. (2026). Selective randomization inference for interference. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-02</p>
-<p class="catalog-meta">期次日期：2026-11-05</p>
-<p>研究者常先检验处理是否存在溢出，再决定采用哪种模型或检验哪个效应。文章指出，若后续选择依赖同一数据的预检验结果，通常的推断可能忽略这一步选择；它提出在选择事件条件下开展两阶段随机化推断。拒绝无溢出与未拒绝无溢出的分支，分别针对预设暴露映射下的效应对比或无直接效应进行检验。结论要结合随机化设计、预设映射及各分支假设理解，不代表预检验已经证明无干扰。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B9%B2%E6%89%B0%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：干扰效应">干扰效应</a> · <a class="tag-link" href="?q=%E9%80%89%E6%8B%A9%E6%80%A7%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：选择性推断">选择性推断</a> · <a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E5%8C%96%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：随机化检验">随机化检验</a></p>
-<p class="catalog-actions"><a href="../issues/20261105/#paper-arxiv-2611-02443">查看本期</a><a href="https://arxiv.org/abs/2611.02443v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>RCT 的可信度：检验功效、选择发表与复现资源配置</h3>
+<p class="catalog-citation">Chai, Q.; Lang, K.; Zhong, L. (2026). (In)credible development RCTs: False discoveries, low power, and a solution. NBER Working Paper No. 35999 (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-05</p>
+<p class="catalog-meta">期次日期：2026-11-10</p>
+<p>显著结果的可信度不仅取决于是否随机分配，也取决于检验功效和哪些结果被发表。文章汇总发展经济学 RCT 的主要假设检验，用考虑选择发表的经验贝叶斯混合模型讨论误发现与方向功效，再在预算和证据标准约束下研究复现资源配置。它区分原研究扩样、改变显著性门槛和有针对性复现的作用。模型推断依赖选择机制与分布设定，不是对每篇 RCT 真伪的逐一判决；校准结果也不是普遍适用的最优资助规则。 NBER 的 Issue Date 为 11 月 5 日，引用元数据另记 11 月 9 日。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E8%AF%95%E9%AA%8C&amp;show-results=1" title="全站搜索：随机试验">随机试验</a> · <a class="tag-link" href="?q=%E9%80%89%E6%8B%A9%E5%8F%91%E8%A1%A8&amp;show-results=1" title="全站搜索：选择发表">选择发表</a> · <a class="tag-link" href="?q=%E5%A4%8D%E7%8E%B0%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：复现设计">复现设计</a></p>
+<p class="catalog-actions"><a href="../issues/20261110/#paper-nber-w35999">查看本期</a><a href="https://www.nber.org/papers/w35999" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>美元资产的汇率对冲，怎样传导为本国国债卖压？</h3>
-<p class="catalog-citation">Czech, R. et al. (2026). Unintended consequences of holding dollar assets. JF.</p><p class="catalog-meta">发表日期：2026-11-02</p>
-<p class="catalog-meta">期次日期：2026-11-04</p>
-<p>文章提出一个跨市场传导机制：非美国机构持有美元资产并用远期外汇对冲，危机中美元升值可能触发对冲头寸追加保证金，促使机构出售本国安全资产筹集现金。研究结合疫情危机中英国机构与国债交易的证据，讨论美元敞口与汇率对冲为何仍可能带来流动性压力。机构敞口、交易选择和危机共同冲击仍需正文核查，不能据摘要把所有国债收益率变动都归因于美元资产，或推断对冲必然放大风险。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%B1%87%E7%8E%87%E5%AF%B9%E5%86%B2&amp;show-results=1" title="全站搜索：汇率对冲">汇率对冲</a> · <a class="tag-link" href="?q=%E4%BF%9D%E8%AF%81%E9%87%91&amp;show-results=1" title="全站搜索：保证金">保证金</a> · <a class="tag-link" href="?q=%E8%B7%A8%E5%B8%82%E5%9C%BA%E6%B5%81%E5%8A%A8%E6%80%A7&amp;show-results=1" title="全站搜索：跨市场流动性">跨市场流动性</a></p>
-<p class="catalog-actions"><a href="../issues/20261104/#paper-10-1111-jofi-70097">查看本期</a><a href="https://doi.org/10.1111/jofi.70097" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>AI 代理执行到哪一步，额外核查或纠正才有价值？</h3>
+<p class="catalog-citation">Sawarni, A. et al. (2026). Knowing when to intervene: Causal evaluation of AI agents. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-06</p>
+<p class="catalog-meta">期次日期：2026-11-10</p>
+<p>静态基准分数难以回答代理执行到某一步时，额外核查或更昂贵的监督是否值得。文章利用轨迹内随机干预数据，评估验证、筛选等操作对最终结果的动态因果影响，并考虑状态、环境和后续行为对情境化干预策略的作用。相关风险排序可帮助安排审查优先级。因果解释依赖随机干预设计、数据覆盖及策略评估条件，不能把若干基准中的效果直接当作任意部署环境的安全保证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E4%BB%A3%E7%90%86&amp;show-results=1" title="全站搜索：AI代理">AI代理</a> · <a class="tag-link" href="?q=%E5%8A%A8%E6%80%81%E5%9B%A0%E6%9E%9C%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：动态因果效应">动态因果效应</a> · <a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E5%B9%B2%E9%A2%84&amp;show-results=1" title="全站搜索：随机干预">随机干预</a></p>
+<p class="catalog-actions"><a href="../issues/20261110/#paper-arxiv-2611-09792">查看本期</a><a href="https://arxiv.org/abs/2611.09792v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-14.html">上一页</a><span aria-current="page">第 15 / 65 页 · 共 641 条</span><a rel="next" href="research-frontier-16.html">下一页</a><a href="research-frontier-65.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-14.html">上一页</a><span aria-current="page">第 15 / 69 页 · 共 684 条</span><a rel="next" href="research-frontier-16.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
 
-<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="llm-agent-2026" data-course-start="2026-11-28" data-course-end="2026-11-29" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1940.html" target="_blank" rel="noopener noreferrer">LLM × Agent：超级研究者专题</a><span class="course-dates">11/28、11/29</span></li><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

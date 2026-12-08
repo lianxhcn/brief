@@ -2,7 +2,7 @@
 from datetime import date
 from urllib.parse import urlparse
 from paper_policy import paper_policy_errors
-from issue_dates import issue_date_errors, review_date
+from issue_dates import issue_date_errors, review_date, backfill_source_date
 
 CATEGORIES = ("lianxh_posts", "papers", "tools", "research_resources", "conference_calls")
 
@@ -62,7 +62,10 @@ def check_editorial(issue):
                 continue
             try:
                 value = item[field]
-                when = date.fromisoformat(value + "-01" if len(value) == 7 else value)
+                when = (backfill_source_date(issue,item,category)
+                        if category=='conference_calls' and field=='published_date'
+                        and value=='unknown' and 'backfill' in issue
+                        else date.fromisoformat(value + "-01" if len(value) == 7 else value))
                 limit = review_date(issue) if field == 'retrieved_date' else date.fromisoformat(issue['date'])
                 if when > limit:
                     errors.append(f"{label}: {field} 晚于本期日期。")

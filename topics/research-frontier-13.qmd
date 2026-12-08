@@ -8,91 +8,91 @@ title: "新论文 · 第 13 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-12.html">上一页</a><span aria-current="page">第 13 / 65 页 · 共 641 条</span><a rel="next" href="research-frontier-14.html">下一页</a><a href="research-frontier-65.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-12.html">上一页</a><span aria-current="page">第 13 / 69 页 · 共 684 条</span><a rel="next" href="research-frontier-14.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
 
 <div class="catalog-grid">
 <article class="catalog-card">
-<h3>人口阈值分类：先分清规模差异与数据修订</h3>
-<p class="catalog-citation">Han, B. (2026). Population thresholds and classification stability: Evidence from the World Bank’s Small States classification rule. World Bank Policy Research Working Paper No. 11497 (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-03</p>
-<p class="catalog-meta">期次日期：2026-11-08</p>
-<p>人口规模阈值既涉及分类依据，也涉及数据修订后的执行规则。文章结合跨国比较与人口估计的实时版本数据，分别检查宏观特征是否在既定阈值处出现断点，以及分类变动来自人口变化还是历史数据修订；并比较带有持续期要求的实施规则。这里的阈值诊断和规则设计不能直接解释为断点回归的因果识别。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%98%88%E5%80%BC%E5%88%86%E7%B1%BB&amp;show-results=1" title="全站搜索：阈值分类">阈值分类</a> · <a class="tag-link" href="?q=%E5%AE%9E%E6%97%B6%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：实时数据">实时数据</a> · <a class="tag-link" href="?q=%E4%BA%BA%E5%8F%A3%E4%BF%AE%E8%AE%A2&amp;show-results=1" title="全站搜索：人口修订">人口修订</a></p>
-<p class="catalog-actions"><a href="../issues/20261108/#paper-wb-wps11497">查看本期</a><a href="https://documents.worldbank.org/curated/en/099913211032626714" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>高维组合的夏普边界：正则化会藏起什么？</h3>
+<p class="catalog-citation">Chernov, M. et al. (2026). The hidden Sharpe ratio. NBER Working Paper No. 35988 (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-05</p>
+<p class="catalog-meta">期次日期：2026-11-13</p>
+<p>高维协方差估计中的正则化会压低小特征值方向的贡献，使已构造组合的夏普比率不能直接代表资产集合的最优边界。文章不先构造有效组合，而直接估计大横截面中的最大夏普比率，并讨论上下界与渐近区间。它将组合表现与风险收益边界估计区分开来。边界估计和样本外可实现净收益是不同对象，不能把模型估计上限当作无需交易成本、规模或可实施性约束的投资承诺。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：资产定价">资产定价</a> · <a class="tag-link" href="?q=%E6%AD%A3%E5%88%99%E5%8C%96&amp;show-results=1" title="全站搜索：正则化">正则化</a> · <a class="tag-link" href="?q=%E5%A4%8F%E6%99%AE%E6%AF%94%E7%8E%87&amp;show-results=1" title="全站搜索：夏普比率">夏普比率</a></p>
+<p class="catalog-actions"><a href="../issues/20261113/#paper-nber-w35988">查看本期</a><a href="https://www.nber.org/papers/w35988" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>WTP 空间换了写法，也换了模型吗？</h3>
-<p class="catalog-citation">Hess, S. (2026). Willingness-to-pay space and preference space: A unified treatment of equivalence, heterogeneity and interpretation. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-05</p>
-<p class="catalog-meta">期次日期：2026-11-08</p>
-<p>选择模型写在支付意愿空间或偏好空间，并不自动形成两个不同模型。文章围绕参数化等价条件整理两种写法：非随机系数下可以等价；成本敏感性异质或存在非线性时，支付意愿仍需按边际效用之比解释；随机异质下还要核对两种写法隐含的分布是否一致。独立性约束也不是中性选择。不能将某种参数化视为拟合或解释上的普遍改进。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%A6%BB%E6%95%A3%E9%80%89%E6%8B%A9&amp;show-results=1" title="全站搜索：离散选择">离散选择</a> · <a class="tag-link" href="?q=%E6%94%AF%E4%BB%98%E6%84%8F%E6%84%BF&amp;show-results=1" title="全站搜索：支付意愿">支付意愿</a> · <a class="tag-link" href="?q=%E5%8F%82%E6%95%B0%E5%8C%96&amp;show-results=1" title="全站搜索：参数化">参数化</a></p>
-<p class="catalog-actions"><a href="../issues/20261108/#paper-arxiv-2611-07698">查看本期</a><a href="https://arxiv.org/abs/2611.07698v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>高维尾部风险预测：变量没被选中，就意味着回测通过吗？</h3>
+<p class="catalog-citation">Du, Z.; Escanciano, J. C.; Pei, P. (2026). Backtesting high-dimensional expected shortfall. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-10</p>
+<p class="catalog-meta">期次日期：2026-11-13</p>
+<p>高维模型中的估计与正则化，会影响预期损失 ES 的样本外回测。文章构造正交回测矩，消除对高维 VaR、ES 及评价工具估计带来的一阶偏差；在线性 ES 模型中，可通过带尾部样本量调整得分的 Double Lasso 实现。作者讨论时间序列相关以及重叠、扩展训练窗口下的推断，并以 G7 下行增长预测说明预测变量筛选与回测的不同作用。作者的模拟显示尺寸控制改善，但这不构成任意金融模型或小样本中的有效性保证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B0%BE%E9%83%A8%E9%A3%8E%E9%99%A9&amp;show-results=1" title="全站搜索：尾部风险">尾部风险</a> · <a class="tag-link" href="?q=%E6%AD%A3%E4%BA%A4%E5%8C%96&amp;show-results=1" title="全站搜索：正交化">正交化</a> · <a class="tag-link" href="?q=%E9%A2%84%E6%B5%8B%E5%9B%9E%E6%B5%8B&amp;show-results=1" title="全站搜索：预测回测">预测回测</a></p>
+<p class="catalog-actions"><a href="../issues/20261113/#paper-arxiv-2611-13882">查看本期</a><a href="https://arxiv.org/abs/2611.13882v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>IMFNow：把实时 GDP 预测中的约束放进同一流程</h3>
-<p class="catalog-citation">Abdel-Latif, H.; Centorrino, S.; Dovi, M.-S. (2026). IMFNow: The IMF nowcasting framework in R. IMF Working Paper No. 2026/240 (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-06</p>
-<p class="catalog-meta">期次日期：2026-11-08</p>
-<p>短而嘈杂的样本、不同发布日期、非平稳变量与模型选择，会同时影响实时 GDP 预测。文章介绍 IMFNow 的 R 框架，把机器学习和时间序列方法、依赖样本的交叉验证、平稳性处理、模型筛选及预测区间放进同一流程，并区分快速更新与重新调参。官方摘要还介绍了样本外评估和解释工具。这是一篇工作论文层面的框架介绍，不能据此认定其预测表现或区间覆盖普遍优于其他工具。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%AE%9E%E6%97%B6%E9%A2%84%E6%B5%8B&amp;show-results=1" title="全站搜索：实时预测">实时预测</a> · <a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a> · <a class="tag-link" href="?q=%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7&amp;show-results=1" title="全站搜索：不确定性">不确定性</a></p>
-<p class="catalog-actions"><a href="../issues/20261108/#paper-imf-2026-240">查看本期</a><a href="https://www.elibrary.imf.org/view/journals/001/2026/240/001.2026.issue-240-en.xml" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>把多个处理选项合成一类，IV 还在识别什么？</h3>
+<p class="catalog-citation">Nibbering, D.; Oosterveen, M.; Silva, P. L. (2026). Instrumental variables with treatment clusters. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-09</p>
+<p class="catalog-meta">期次日期：2026-11-13</p>
+<p>将多个无序处理选项合并成大类，再把大类当作二元处理进行 IV 估计，可能掩盖细分选择层面的限制。文章在未合并处理的层面提出假设，说明大类 IV 识别何种局部平均处理效应的加权平均；当细分选择可观测时，还给出因果解释所需的可检验必要条件。应用将专业归并为 STEM 与非 STEM 或八个大类。这里的 treatment clusters 指处理选项的归类，并非抽样聚类或聚类标准误；必要条件通过也不等于全部识别假设成立。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E5%A4%9A%E5%80%BC%E5%A4%84%E7%90%86&amp;show-results=1" title="全站搜索：多值处理">多值处理</a> · <a class="tag-link" href="?q=%E5%B1%80%E9%83%A8%E5%B9%B3%E5%9D%87%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：局部平均处理效应">局部平均处理效应</a></p>
+<p class="catalog-actions"><a href="../issues/20261113/#paper-arxiv-2611-13313">查看本期</a><a href="https://arxiv.org/abs/2611.13313v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>面板 DML：换了函数形式，识别问题就解决了吗？</h3>
-<p class="catalog-citation">Habibnia, A.; Maasoumi, E.; Shah, G. (2026). Double machine learning for panel data: Identification, specification, and a bank regulation effect. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-04</p>
-<p class="catalog-meta">期次日期：2026-11-07</p>
-<p>文章讨论面板双重机器学习的稳健性与因果解释，在共同处理时点的设定下区分识别条件和干扰项限制，并分别研究特定组内变换与一阶差分得分的表示。银行监管例子提醒，资产规模分组、此前增长与倾向得分权重会影响估计；两组银行都获得监管放松，因此对应差异暴露效应。函数形式更灵活不等于识别条件自动成立，也不能把变换后直接套机器学习当作通用修复。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BFDML&amp;show-results=1" title="全站搜索：面板DML">面板DML</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E8%AE%BE%E5%AE%9A&amp;show-results=1" title="全站搜索：模型设定">模型设定</a> · <a class="tag-link" href="?q=%E5%B7%AE%E5%BC%82%E6%9A%B4%E9%9C%B2&amp;show-results=1" title="全站搜索：差异暴露">差异暴露</a></p>
-<p class="catalog-actions"><a href="../issues/20261107/#paper-arxiv-2611-07249">查看本期</a><a href="https://arxiv.org/abs/2611.07249v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>多个货币政策意外，怎样组合成主要冲击？</h3>
+<p class="catalog-citation">Boehm, C.; Kim, H.; Kroner, T. N. (2026). The main monetary policy shock. NBER Working Paper No. 36004 (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-05</p>
+<p class="catalog-meta">期次日期：2026-11-13</p>
+<p>不同高频货币政策意外可能反映不同冲击，单一指标未必代表影响宏观波动的主要方向。文章把多个意外指标线性组合，构造对宏观波动解释力较强的主要货币政策冲击，并比较其利率、价格、汇率与金融条件的动态响应。识别对象随指标集合和构造准则而变，应区分统计上的主要方向与教科书式的结构冲击。经济解释依赖识别限制、样本和模型设定，解释力最大化本身不等于已证明完全外生。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B4%A7%E5%B8%81%E6%94%BF%E7%AD%96%E5%86%B2%E5%87%BB&amp;show-results=1" title="全站搜索：货币政策冲击">货币政策冲击</a> · <a class="tag-link" href="?q=%E9%AB%98%E9%A2%91%E8%AF%86%E5%88%AB&amp;show-results=1" title="全站搜索：高频识别">高频识别</a> · <a class="tag-link" href="?q=%E5%AE%8F%E8%A7%82%E6%B3%A2%E5%8A%A8&amp;show-results=1" title="全站搜索：宏观波动">宏观波动</a></p>
+<p class="catalog-actions"><a href="../issues/20261113/#paper-nber-w36004">查看本期</a><a href="https://www.nber.org/papers/w36004" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>非线性数据怎样形成逐层兼容的低维分解？</h3>
-<p class="catalog-citation">Su, J.; Yao, Z. (2026). Principal decomposition with nested submanifolds. Biometrika.</p><p class="catalog-meta">发表日期：2026-11-06</p>
-<p class="catalog-meta">期次日期：2026-11-07</p>
-<p>文章提出 principal nested submanifolds，利用数据的局部几何结构，把样本投影到维数逐步下降的嵌套光滑子流形上，为主成分分析提供非线性分解思路。摘要以模拟与单细胞 RNA 测序资料说明如何在不同维数之间保留兼容的结构层次，并讨论成分提取与降噪用途。流形拟合、局部几何估计和维数选择仍需正文核查，不能据此断言它在任意数据上优于线性 PCA，或已在经济金融数据中验证。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%9E%E7%BA%BF%E6%80%A7%E9%99%8D%E7%BB%B4&amp;show-results=1" title="全站搜索：非线性降维">非线性降维</a> · <a class="tag-link" href="?q=%E5%B5%8C%E5%A5%97%E5%AD%90%E6%B5%81%E5%BD%A2&amp;show-results=1" title="全站搜索：嵌套子流形">嵌套子流形</a> · <a class="tag-link" href="?q=%E5%B1%80%E9%83%A8%E5%87%A0%E4%BD%95&amp;show-results=1" title="全站搜索：局部几何">局部几何</a></p>
-<p class="catalog-actions"><a href="../issues/20261107/#paper-10-1093-biomet-asag071">查看本期</a><a href="https://doi.org/10.1093/biomet/asag071" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>协变量分布变了，高维非稀疏回归怎样调整预测？</h3>
+<p class="catalog-citation">Lin, Y.; Shi, J.; Wang, P. (2026). High-dimensional nonsparse regression under covariate shift via importance-weighted partial least squares. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-10</p>
+<p class="catalog-meta">期次日期：2026-11-13</p>
+<p>高维预测变量彼此高度相关，而且训练与目标数据的协变量分布不同，原样使用训练域提取的成分可能损害目标域预测。文章提出重要性加权偏最小二乘法，先按目标协变量分布重加权来源观测，再提取与响应相关的成分。由于加权样本协方差通常不再具有标准 Wishart 结构，作者结合加权矩的扰动分析与影响函数分解，讨论单成分和多成分估计的一致性，并建立单成分估计的渐近正态性。模拟和应用中的比较属于作者报告；单成分推断结论不应直接扩展为任意多成分模型的保证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%8D%8F%E5%8F%98%E9%87%8F%E5%81%8F%E7%A7%BB&amp;show-results=1" title="全站搜索：协变量偏移">协变量偏移</a> · <a class="tag-link" href="?q=%E5%81%8F%E6%9C%80%E5%B0%8F%E4%BA%8C%E4%B9%98&amp;show-results=1" title="全站搜索：偏最小二乘">偏最小二乘</a> · <a class="tag-link" href="?q=%E9%AB%98%E7%BB%B4%E5%9B%9E%E5%BD%92&amp;show-results=1" title="全站搜索：高维回归">高维回归</a></p>
+<p class="catalog-actions"><a href="../issues/20261113/#paper-arxiv-2611-13423">查看本期</a><a href="https://arxiv.org/abs/2611.13423v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>自适应策略表现更好，能从日志中审计出原因吗？</h3>
-<p class="catalog-citation">Aldridge, I. (2026). Regret-based characterization, information limits, and the sample complexity of auditing adaptive policies. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-03</p>
-<p class="catalog-meta">期次日期：2026-11-07</p>
-<p>同一策略表现较好，可能来自平均行动分布，也可能来自随状态调整。文章以采用平均行动分布的开环策略为比较对象，刻画自适应价值与信息使用的联系，并研究仅凭现有策略日志何时能审计这种差异。结论限于文中的有限期马尔可夫决策过程和日志反馈设定；即时成本差异不必等于长期价值差异，某些确定性策略在该观测条件下不可审计，并非所有 AI 系统的价值都能由日志直接识别。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%AD%96%E7%95%A5%E5%AE%A1%E8%AE%A1&amp;show-results=1" title="全站搜索：策略审计">策略审计</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E4%BD%BF%E7%94%A8&amp;show-results=1" title="全站搜索：信息使用">信息使用</a> · <a class="tag-link" href="?q=%E8%87%AA%E9%80%82%E5%BA%94%E5%86%B3%E7%AD%96&amp;show-results=1" title="全站搜索：自适应决策">自适应决策</a></p>
-<p class="catalog-actions"><a href="../issues/20261107/#paper-arxiv-2611-05227">查看本期</a><a href="https://arxiv.org/abs/2611.05227v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>交叉随机效应模型：用多维离散化缓解计算负担</h3>
+<p class="catalog-citation">Takeishi, S.; Sugasawa, S. (2026). Scalable estimation of crossed random effects models via multi-way discretization. JASA.</p><p class="catalog-meta">发表日期：2026-11-04</p>
+<p class="catalog-meta">期次日期：2026-11-13</p>
+<p>学生、学校和教师等分类维度相互交叉时，随机效应模型的计算可能很吃力，非高斯结果尤其如此。本文用有限个代表值近似各随机效应的分布，将模型转为可迭代估计的多维离散结构，兼容两个以上交叉维度。作者在逻辑、Poisson 和有序 probit 模型中展示应用，并给出相应条件下的一致性与渐近正态性结果。该方法为复杂分组数据提供了另一种计算思路；理论性质仍取决于模型和分类层级条件，不能据此认定任意交叉数据都能得到同样表现。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BA%A4%E5%8F%89%E9%9A%8F%E6%9C%BA%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：交叉随机效应">交叉随机效应</a> · <a class="tag-link" href="?q=%E7%A6%BB%E6%95%A3%E8%BF%91%E4%BC%BC&amp;show-results=1" title="全站搜索：离散近似">离散近似</a> · <a class="tag-link" href="?q=%E5%B9%BF%E4%B9%89%E7%BA%BF%E6%80%A7%E6%B7%B7%E5%90%88%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：广义线性混合模型">广义线性混合模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261113/#paper-10-1080-01621459-2026-2754930">查看本期</a><a href="https://doi.org/10.1080/01621459.2026.2754930" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>消费者考虑了哪些选项未知，还能评估价格变化的福利吗？</h3>
-<p class="catalog-citation">Bhattacharya, D.; Martin, R. J. (2026). Unobserved consideration and consumer welfare. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-05</p>
-<p class="catalog-meta">期次日期：2026-11-07</p>
-<p>消费者未必考虑所有商品，其考虑集合也可能无法观测。文章区分需求与福利能否识别，以及偏好和考虑机制本身能否识别：在稳定的有限考虑集合下，福利分布可通过结构选择概率表达；集合随价格上升而收缩时，则结合需求和选项流失的界限讨论福利界限。结论依赖集合变化及结构选择设定，不意味着忽略任何注意力限制都不会影响政策评估。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%9C%89%E9%99%90%E8%80%83%E8%99%91%E9%9B%86%E5%90%88&amp;show-results=1" title="全站搜索：有限考虑集合">有限考虑集合</a> · <a class="tag-link" href="?q=%E7%A6%8F%E5%88%A9%E8%AF%86%E5%88%AB&amp;show-results=1" title="全站搜索：福利识别">福利识别</a> · <a class="tag-link" href="?q=%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：需求分析">需求分析</a></p>
-<p class="catalog-actions"><a href="../issues/20261107/#paper-arxiv-2611-07774">查看本期</a><a href="https://arxiv.org/abs/2611.07774v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>ACS：边探索边筛选，如何控制错误发现率？</h3>
+<p class="catalog-citation">Gui, Y. et al. (2026). ACS: An interactive framework for conformal selection. JASA.</p><p class="catalog-meta">发表日期：2026-11-04</p>
+<p class="catalog-meta">期次日期：2026-11-13</p>
+<p>研究者根据数据不断调整筛选模型或加入新信息时，原有错误率保证可能不再适用。自适应保形选择框架 ACS 通过约束决策时可以访问的信息，支持部分数据复用、模型更新和多样化筛选，同时在规定规则下控制错误发现率。作者公开稿还讨论纳入新增标签数据，并以大语言模型部署和药物发现为应用场景。对需要交互筛选的研究，这提供了兼顾灵活性与错误控制的设计方向；保证依赖信息访问规则，不能推广为任意反复查看数据都有效。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BF%9D%E5%BD%A2%E9%80%89%E6%8B%A9&amp;show-results=1" title="全站搜索：保形选择">保形选择</a> · <a class="tag-link" href="?q=%E9%94%99%E8%AF%AF%E5%8F%91%E7%8E%B0%E7%8E%87&amp;show-results=1" title="全站搜索：错误发现率">错误发现率</a> · <a class="tag-link" href="?q=%E4%BA%A4%E4%BA%92%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：交互分析">交互分析</a></p>
+<p class="catalog-actions"><a href="../issues/20261113/#paper-10-1080-01621459-2026-2757634">查看本期</a><a href="https://doi.org/10.1080/01621459.2026.2757634" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>时间序列 attention 预测：patch 长度该怎样选？</h3>
-<p class="catalog-citation">Chen, J.; Chen, L.; Wang, W. (2026). Patch attention wisely: Understanding patch length in attention-based forecasting. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-05</p>
-<p class="catalog-meta">期次日期：2026-11-07</p>
-<p>注意力时间序列模型常把连续观测组成 patch，长度会同时影响模型表示与估计。文章在线性状态空间模型中分解预测系数矩阵，区分预测动态与滤波动态，并据此讨论时间相关下的长度选择准则。较远预测期内某个分量占优，并不一般推出秩一表示；预测结构、注意力头数、样本量和长期相关都参与权衡。理论结果有其模型条件，不能直接保证某个固定长度适合所有 Transformer。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E9%A2%84%E6%B5%8B&amp;show-results=1" title="全站搜索：时间序列预测">时间序列预测</a> · <a class="tag-link" href="?q=%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：注意力模型">注意力模型</a> · <a class="tag-link" href="?q=patch%E9%95%BF%E5%BA%A6&amp;show-results=1" title="全站搜索：patch长度">patch长度</a></p>
-<p class="catalog-actions"><a href="../issues/20261107/#paper-arxiv-2611-08160">查看本期</a><a href="https://arxiv.org/abs/2611.08160v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>预期损失回归：优化的对象究竟是哪一段尾部？</h3>
+<p class="catalog-citation">Li, Y.; Zhang, S.; He, X. (2026). Expected shortfall regression via optimization. JASA.</p><p class="catalog-meta">发表日期：2026-11-11</p>
+<p class="catalog-meta">期次日期：2026-11-12</p>
+<p>预期损失描述分位点之外尾部结果的平均水平，相关回归用于考察协变量与尾部结果的关系。作者 2026 年 2 月公开稿区分运筹学中的 superquantile 回归与统计意义上的预期损失回归，提出线性预期损失回归的优化估计方法，并讨论基于分箱的初始估计和异质性自适应权重。该思路有助于风险研究者先明确估计目标，再选择损失函数。上述方法要点来自作者公开稿；11 月上线期刊版与该公开稿的内容对应程度尚未确认，理论与效率结论均有各自假设和模拟条件。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A2%84%E6%9C%9F%E6%8D%9F%E5%A4%B1&amp;show-results=1" title="全站搜索：预期损失">预期损失</a> · <a class="tag-link" href="?q=%E5%B0%BE%E9%83%A8%E9%A3%8E%E9%99%A9&amp;show-results=1" title="全站搜索：尾部风险">尾部风险</a> · <a class="tag-link" href="?q=%E5%9B%9E%E5%BD%92%E4%BC%B0%E8%AE%A1&amp;show-results=1" title="全站搜索：回归估计">回归估计</a></p>
+<p class="catalog-actions"><a href="../issues/20261112/#paper-10-1080-01621459-2026-2750972">查看本期</a><a href="https://doi.org/10.1080/01621459.2026.2750972" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>无岭惩罚时，probit 回归的目标函数能否保持足够曲率？</h3>
-<p class="catalog-citation">Chak, M.; Rico, Z. F.; Zanella, G. (2026). Strong log-concavity in probit regression. Biometrika.</p><p class="catalog-meta">发表日期：2026-11-05</p>
-<p class="catalog-meta">期次日期：2026-11-07</p>
-<p>文章研究 probit 回归似然的强对数凹性，先刻画固定设计下的非渐近条件，再分析样本量与协变量维数同比增长的随机设计情形。摘要讨论在维数比例足够小等条件下，目标函数的条件数怎样得到控制，为理解未加岭惩罚的 probit 优化问题提供理论线索。这里的性质依赖设计与渐近条件，不能概括为所有 probit 模型都强对数凹，也不等于本项目已验证优化速度或实证推断。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=probit%20%E5%9B%9E%E5%BD%92&amp;show-results=1" title="全站搜索：probit 回归">probit 回归</a> · <a class="tag-link" href="?q=%E5%BC%BA%E5%AF%B9%E6%95%B0%E5%87%B9&amp;show-results=1" title="全站搜索：强对数凹">强对数凹</a> · <a class="tag-link" href="?q=%E9%AB%98%E7%BB%B4%E4%BC%98%E5%8C%96&amp;show-results=1" title="全站搜索：高维优化">高维优化</a></p>
-<p class="catalog-actions"><a href="../issues/20261107/#paper-10-1093-biomet-asag072">查看本期</a><a href="https://doi.org/10.1093/biomet/asag072" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>面板局部投影 IV：如何分开处理暴露与共同冲击路径？</h3>
+<p class="catalog-citation">Wang, E.; Zhang, R. (2026). Hedging out the HEDGE bias: Identifying dynamic partial-equilibrium effects with panel LP-IV. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-10</p>
+<p class="catalog-meta">期次日期：2026-11-12</p>
+<p>用地区或个体对总量政策的不同暴露来估计动态效应时，处理暴露与共同混杂冲击暴露的相关性，以及混杂冲击对处理的反馈，都可能改变估计对象。文章提出 HELP-IV，以暴露加权的冲击代理同时为处理和混杂路径构造工具，比较在混杂路径固定时的部分均衡效应，并讨论多重暴露、前瞻结果和累积乘数。作者以州财政乘数和地区股票财富效应作应用。该框架提示把截面差异搬到宏观模型之前应先明确估计对象，其识别仍依赖相应工具和暴露结构假设。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B1%80%E9%83%A8%E6%8A%95%E5%BD%B1&amp;show-results=1" title="全站搜索：局部投影">局部投影</a> · <a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E5%8A%A8%E6%80%81%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：动态效应">动态效应</a></p>
+<p class="catalog-actions"><a href="../issues/20261112/#paper-arxiv-2611-14434">查看本期</a><a href="https://arxiv.org/abs/2611.14434v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>PanelGP：在因子模型中联合预测收益与风险</h3>
-<p class="catalog-citation">Ruglioni, A.; Filipovic, D. (2026). PanelGP: A probabilistic factor model for asset-return panels. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-02</p>
-<p class="catalog-meta">期次日期：2026-11-07</p>
-<p>PanelGP 将公司特征与因子载荷、经济状态与预期因子分别联系起来，并用高斯过程表达非线性关系，尝试在一个条件因子模型中联合预测收益与协方差。文章采用稀疏变分推断处理大型资产面板。资产配置表现与风险校准取决于样本、核函数、推断和交易成本设定，不能据摘要保证投资收益；摘要也提示预测方差过于压缩。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%9D%A1%E4%BB%B6%E5%9B%A0%E5%AD%90%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：条件因子模型">条件因子模型</a> · <a class="tag-link" href="?q=%E9%AB%98%E6%96%AF%E8%BF%87%E7%A8%8B&amp;show-results=1" title="全站搜索：高斯过程">高斯过程</a> · <a class="tag-link" href="?q=%E9%A3%8E%E9%99%A9%E9%A2%84%E6%B5%8B&amp;show-results=1" title="全站搜索：风险预测">风险预测</a></p>
-<p class="catalog-actions"><a href="../issues/20261107/#paper-arxiv-2611-04040">查看本期</a><a href="https://arxiv.org/abs/2611.04040v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<h3>面板 DML 如何同时处理高维协变量与潜在交互因子？</h3>
+<p class="catalog-citation">Chen, B.; Ma, Y.; Yu, Q. (2026). Semiparametric inference in panel data with interactive and high-dimensional confounding. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-10</p>
+<p class="catalog-meta">期次日期：2026-11-12</p>
+<p>只灵活控制可观测变量，未必能消除面板中的共同潜在冲击。文章提出因子增广 DML：从处理和结果的第一阶段残差估计两组因子空间，结合双重投影与按个体划分的三折交叉拟合，避免因子估计误差中相同训练个体配对带来的影响。其渐近推断依赖固定因子秩、充分强的因子信号、严格外生性及个体数和时期数共同增长等条件。它为面板 DML 提供了一种区分可观测非线性混杂与潜在交互混杂的思路，不能解释为任意小样本或弱因子环境下的保证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：面板数据">面板数据</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：双重机器学习">双重机器学习</a> · <a class="tag-link" href="?q=%E5%9B%A0%E5%AD%90%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：因子模型">因子模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261112/#paper-arxiv-2611-14385">查看本期</a><a href="https://arxiv.org/abs/2611.14385v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-12.html">上一页</a><span aria-current="page">第 13 / 65 页 · 共 641 条</span><a rel="next" href="research-frontier-14.html">下一页</a><a href="research-frontier-65.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-12.html">上一页</a><span aria-current="page">第 13 / 69 页 · 共 684 条</span><a rel="next" href="research-frontier-14.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
 
-<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="llm-agent-2026" data-course-start="2026-11-28" data-course-end="2026-11-29" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1940.html" target="_blank" rel="noopener noreferrer">LLM × Agent：超级研究者专题</a><span class="course-dates">11/28、11/29</span></li><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
