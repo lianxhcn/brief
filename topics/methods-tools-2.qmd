@@ -8,9 +8,25 @@ title: "新方法 · 第 2 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools.html">上一页</a><span aria-current="page">第 2 / 17 页 · 共 170 条</span><a rel="next" href="methods-tools-3.html">下一页</a><a href="methods-tools-17.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools.html">上一页</a><span aria-current="page">第 2 / 18 页 · 共 172 条</span><a rel="next" href="methods-tools-3.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>BMisc 1.4.11：首次处理期与加权分位数的修复值得检查</h3>
+
+<p class="catalog-meta">期次日期：2026-11-22</p>
+<p>处理组别和加权分位数往往是后续实证分析的基础输入。BMisc 1.4.11 的发行说明指出，<code>get_group()</code> 原先可能把未按时间排序数据中的首个处理行误作首次处理期；新版改为先排序，并修正加权及混合经验分布的分位数计算。乘数 Bootstrap 的抽样实现也有调整，固定随机种子下的标准误与临界值可能和旧版略有不同。可用 <code>install.packages(&quot;BMisc&quot;)</code> 安装，要求 R 4.1 及以上；部分平台二进制尚未更新，安装后应核对版本，从源码安装需编译工具。修复不替代对处理定义和研究识别条件的检查。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：面板数据">面板数据</a> · <a class="tag-link" href="?q=%E5%8A%A0%E6%9D%83%E5%88%86%E4%BD%8D%E6%95%B0&amp;show-results=1" title="全站搜索：加权分位数">加权分位数</a> · <a class="tag-link" href="?q=%E5%AE%9E%E8%AF%81%E5%A4%8D%E6%A0%B8&amp;show-results=1" title="全站搜索：实证复核">实证复核</a></p>
+<p class="catalog-actions"><a href="../issues/20261122/#tool-bmisc-1-4-11">查看本期</a><a href="https://cran.r-project.org/package=BMisc" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>weird 3.2.0：异常分数为何会随近邻定义改变？</h3>
+
+<p class="catalog-meta">期次日期：2026-11-21</p>
+<p>异常检测结果依赖邻域和概率模型的具体定义。weird 3.2.0 将 <code>glosh_scores()</code> 和 <code>lof_scores()</code> 的近邻改为不包含观测自身，因此分数会与旧版不同；<code>lof_scores()</code> 也不再把无穷值改成 1。新版本加入类别数据的惊异度计算，并改进混合分布及尾部概率的数值处理。它是 Rob Hyndman 异常检测教材的配套工具，可用 <code>install.packages(&quot;weird&quot;)</code> 安装，要求 R 4.1 及以上。高异常分数只是排查线索，仍须结合数据生成过程判断，不能直接认定记录错误。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%BC%82%E5%B8%B8%E6%A3%80%E6%B5%8B&amp;show-results=1" title="全站搜索：异常检测">异常检测</a> · <a class="tag-link" href="?q=%E8%BF%91%E9%82%BB%E6%96%B9%E6%B3%95&amp;show-results=1" title="全站搜索：近邻方法">近邻方法</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E8%B4%A8%E9%87%8F&amp;show-results=1" title="全站搜索：数据质量">数据质量</a></p>
+<p class="catalog-actions"><a href="../issues/20261121/#tool-weird-3-2-0">查看本期</a><a href="https://cran.r-project.org/package=weird" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>ale 0.6.0：为已有模型解释补充统计量与检验</h3>
 
@@ -75,24 +91,8 @@ title: "新方法 · 第 2 页"
 <p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%B9%BF%E4%B9%89%E5%8A%A0%E6%80%A7%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：广义加性模型">广义加性模型</a> · <a class="tag-link" href="?q=%E5%BD%B1%E5%93%8D%E8%AF%8A%E6%96%AD&amp;show-results=1" title="全站搜索：影响诊断">影响诊断</a> · <a class="tag-link" href="?q=%E7%BE%A4%E4%BD%93%E7%95%99%E4%B8%80&amp;show-results=1" title="全站搜索：群体留一">群体留一</a></p>
 <p class="catalog-actions"><a href="../issues/20261118/#tool-gamfluence-0-1-1">查看本期</a><a href="https://cran.r-project.org/package=gamfluence" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>causalDisco 1.3.0：把时间层级约束写入因果结构学习</h3>
-
-<p class="catalog-meta">期次日期：2026-11-18</p>
-<p>causalDisco 面向观察数据的因果结构学习，允许将变量时间顺序等背景知识交给不同算法。1.3.0 新增 <code>max_lag()</code>，可禁止跨越指定层数的变量连边；层级差由使用者定义，不自动等于日历时间差。同时修复 TPC 原先未按文档默认保守定向的问题，并调整部分 Tetrad 参数的传递。既有分析升级后宜检查图结构与参数设置。可用 <code>install.packages(&quot;causalDisco&quot;)</code> 安装，要求 R 4.2 及以上；使用 Tetrad 后端另需 Java/rJava。算法输出依赖背景知识和相应假设，不能直接当作因果效应的识别证明。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E5%8F%91%E7%8E%B0&amp;show-results=1" title="全站搜索：因果发现">因果发现</a> · <a class="tag-link" href="?q=%E6%97%B6%E9%97%B4%E9%A1%BA%E5%BA%8F&amp;show-results=1" title="全站搜索：时间顺序">时间顺序</a> · <a class="tag-link" href="?q=%E8%83%8C%E6%99%AF%E7%9F%A5%E8%AF%86&amp;show-results=1" title="全站搜索：背景知识">背景知识</a></p>
-<p class="catalog-actions"><a href="../issues/20261118/#tool-causaldisco-1-3-0">查看本期</a><a href="https://cran.r-project.org/package=causalDisco" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>tidyllm 0.8.0：在 R 中批量提出固定问题并读取模型概率</h3>
-
-<p class="catalog-meta">期次日期：2026-11-17</p>
-<p>tidyllm 将不同大模型接口接入 R 工作流。0.8.0 新增 <code>decide()</code>，用预先定义的是非题、类别题或有序等级题批量分类文本，返回模型答案及相应概率，也可按接口能力处理媒体并保留失败条目。适合组织重复标注或筛选任务，问题定义和独立标注验证仍是关键，模型输出概率不自动成为已校准的可靠性证明。不同接口支持的输入与置信字段含义有所区别，调用外部服务前应确认数据可上传。可用 <code>install.packages(&quot;tidyllm&quot;)</code> 安装。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：文本标注">文本标注</a> · <a class="tag-link" href="?q=%E5%9B%BA%E5%AE%9A%E9%97%AE%E9%A2%98&amp;show-results=1" title="全站搜索：固定问题">固定问题</a> · <a class="tag-link" href="?q=LLM%E6%8E%A5%E5%8F%A3&amp;show-results=1" title="全站搜索：LLM接口">LLM接口</a></p>
-<p class="catalog-actions"><a href="../issues/20261117/#tool-tidyllm-0-8-0">查看本期</a><a href="https://cran.r-project.org/package=tidyllm" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools.html">上一页</a><span aria-current="page">第 2 / 17 页 · 共 170 条</span><a rel="next" href="methods-tools-3.html">下一页</a><a href="methods-tools-17.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools.html">上一页</a><span aria-current="page">第 2 / 18 页 · 共 172 条</span><a rel="next" href="methods-tools-3.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

@@ -12,6 +12,30 @@ title: "新推文 · 第 2 页"
 
 <div class="catalog-grid">
 <article class="catalog-card">
+<h3>StatsClaw：AI 协作的统计软件开发工作流</h3>
+
+<p class="catalog-meta">期次日期：2026-12-05</p>
+<p>介绍 StatsClaw 将统计软件开发拆为职责和信息受限的多 Agent 流程，用理解检查、代码生成和独立验证组织工作。文章以 Probit 案例、角色提示词和 Python 模拟代码说明实施方式；其案例结果对应特定任务，应用到新方法时仍须设计独立的数值核验依据。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BB%9F%E8%AE%A1%E8%BD%AF%E4%BB%B6&amp;show-results=1" title="全站搜索：统计软件">统计软件</a> · <a class="tag-link" href="?q=%E7%8B%AC%E7%AB%8B%E9%AA%8C%E8%AF%81&amp;show-results=1" title="全站搜索：独立验证">独立验证</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a></p>
+<p class="catalog-actions"><a href="../issues/20261205/#post-2023">查看本期</a><a href="https://www.lianxh.cn/details/2023.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>pariv：工具变量高度共线性时的 IV 估计</h3>
+
+<p class="catalog-meta">期次日期：2026-12-04</p>
+<p>介绍工具变量近似共线性可能引起的数值不稳定，以及 pariv 的分块回归与随机置换检查，结合 2SLS 公式和作者的 Stata 示例讨论变量顺序与软件版本差异。数值稳定性与工具变量的识别有效性须分别判断，计算改进不能解决工具变量本身不外生的问题。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E6%95%B0%E5%80%BC%E7%A8%B3%E5%AE%9A%E6%80%A7&amp;show-results=1" title="全站搜索：数值稳定性">数值稳定性</a></p>
+<p class="catalog-actions"><a href="../issues/20261204/#post-2021">查看本期</a><a href="https://www.lianxh.cn/details/2021.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>AI 访谈（二）：从零跑通你的第一场 AI 访谈</h3>
+
+<p class="catalog-meta">期次日期：2026-12-04</p>
+<p>按实施顺序介绍 AI 访谈的技术路线、成本估算、Colab 与本地部署、系统提示词、语音轮次和招募对接，附中文模板。还包括试点检查、资料编码、知情同意及数据责任；部署步骤和作者示例应结合具体研究与平台要求核查。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E8%AE%BF%E8%B0%88&amp;show-results=1" title="全站搜索：AI访谈">AI访谈</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E6%96%BD&amp;show-results=1" title="全站搜索：研究实施">研究实施</a> · <a class="tag-link" href="?q=%E6%8F%90%E7%A4%BA%E8%AF%8D&amp;show-results=1" title="全站搜索：提示词">提示词</a></p>
+<p class="catalog-actions"><a href="../issues/20261204/#post-2020">查看本期</a><a href="https://www.lianxh.cn/details/2020.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
 <h3>CLI-Anything 上手记：文档转换、文献引注、录音转写</h3>
 
 <p class="catalog-meta">期次日期：2026-12-03</p>
@@ -66,30 +90,6 @@ title: "新推文 · 第 2 页"
 <p>以 Python、Stata、TinyTeX 与 Quarto 环境为例，讲解对话驱动的本机核查、方案选择、安装验证和操作留痕，附可改写提示词。重点是先确认真实解释器和项目需求，再依据具体权限处理覆盖、删除及环境变量修改；文中操作结果属于作者机器。</p>
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE&amp;show-results=1" title="全站搜索：环境配置">环境配置</a> · <a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a></p>
 <p class="catalog-actions"><a href="../issues/20261130/#post-2013">查看本期</a><a href="https://www.lianxh.cn/details/2013.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>你需要囤那么多 skill 吗？</h3>
-
-<p class="catalog-meta">期次日期：2026-11-30</p>
-<p>围绕研究项目是否需要一个 Skill，提出需求核对、安装前后对照、阅读 SKILL.md 和安装后持续维护四道关口，并附判断卡。适合检查科研工作流中的工具堆积、指令冲突与本地化需求；技能推荐和安装本身不能代替任务验证。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Agent%20Skills&amp;show-results=1" title="全站搜索：Agent Skills">Agent Skills</a> · <a class="tag-link" href="?q=%E7%A7%91%E7%A0%94%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：科研工作流">科研工作流</a> · <a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：工具管理">工具管理</a></p>
-<p class="catalog-actions"><a href="../issues/20261130/#post-2012">查看本期</a><a href="https://www.lianxh.cn/details/2012.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>Google LangExtract：从文本到结构化数据</h3>
-
-<p class="catalog-meta">期次日期：2026-11-29</p>
-<p>以教学构造的民事判决书为例，演示 LangExtract 的提取规则、少样本示例、模型调用、原文定位及交互核查，并介绍长文档处理。适合把文本整理为可审查的结构化数据；定位到原文后，仍要核对上下文和研究定义。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a> · <a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a></p>
-<p class="catalog-actions"><a href="../issues/20261129/#post-2010">查看本期</a><a href="https://www.lianxh.cn/details/2010.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>AI 便宜了一千倍，穷国为什么还可能越落越远？</h3>
-
-<p class="catalog-meta">期次日期：2026-11-29</p>
-<p>从两国增长模型解释 AI 成本下降与发展差距之间的关系，梳理技能互补、需求饱和和资源竞争等机制，并讨论补贴、培训及跨国转移的政策取舍。文章解读 NBER 工作论文，模型反事实需要结合其假设理解，不能当作已经发生的国家间效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：AI经济学">AI经济学</a> · <a class="tag-link" href="?q=%E5%8F%91%E5%B1%95%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：发展经济学">发展经济学</a> · <a class="tag-link" href="?q=%E7%90%86%E8%AE%BA%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：理论模型">理论模型</a></p>
-<p class="catalog-actions"><a href="../issues/20261129/#post-2011">查看本期</a><a href="https://www.lianxh.cn/details/2011.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 

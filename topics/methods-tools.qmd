@@ -8,9 +8,25 @@ title: "新方法"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 17 页 · 共 170 条</span><a rel="next" href="methods-tools-2.html">下一页</a><a href="methods-tools-17.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 18 页 · 共 172 条</span><a rel="next" href="methods-tools-2.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>xtptqr：面板与截面数据的多折点分位数回归</h3>
+
+<p class="catalog-meta">期次日期：2026-12-09</p>
+<p>用于连续多折点分位数回归，估计不同分位数下的折点数量、位置和区间斜率，并提供多种推断选项。面板输入默认使用合并模型；单位效应须另选。文档注明跨分位数协方差未估计，Canay 和相关随机效应的折点扩展尚无已发表理论，单位虚拟变量方案需要较大的时间维度。安装可用 <code>ssc install xtptqr</code>。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%88%86%E4%BD%8D%E6%95%B0%E5%9B%9E%E5%BD%92&amp;show-results=1" title="全站搜索：分位数回归">分位数回归</a> · <a class="tag-link" href="?q=%E5%A4%9A%E6%8A%98%E7%82%B9&amp;show-results=1" title="全站搜索：多折点">多折点</a> · <a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：面板数据">面板数据</a></p>
+<p class="catalog-actions"><a href="../issues/20261209/#tool-xtptqr-1-0-0">查看本期</a><a href="https://ideas.repec.org/c/boc/bocode/s460067.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>PyFixest 0.70.1：回归设定诊断与随包 Agent Skill</h3>
+
+<p class="catalog-meta">期次日期：2026-12-09</p>
+<p>PyFixest 用于 Python 的高维固定效应、工具变量等回归分析。0.70.1 主要改善文档与错误提示，并随包提供 Agent Skill，列明公式、模型支持、标准误和旧代码迁移的接口差异。适合从 R 的 fixest 或 Stata 迁移代码时逐项核对；默认推断方式及各模型可用方法应按当前文档选择。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%BA%E5%AE%9A%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：固定效应">固定效应</a> · <a class="tag-link" href="?q=%E4%BB%A3%E7%A0%81%E8%BF%81%E7%A7%BB&amp;show-results=1" title="全站搜索：代码迁移">代码迁移</a> · <a class="tag-link" href="?q=Agent%20Skill&amp;show-results=1" title="全站搜索：Agent Skill">Agent Skill</a></p>
+<p class="catalog-actions"><a href="../issues/20261209/#tool-pyfixest-0-70-1">查看本期</a><a href="https://github.com/py-econometrics/pyfixest/releases/tag/v0.70.1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>btransport：调查与普查数据结合时的有界迁移敏感性分析</h3>
 
@@ -75,24 +91,8 @@ title: "新方法"
 <p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E8%81%94%E9%82%A6%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：联邦分析">联邦分析</a> · <a class="tag-link" href="?q=%E5%A4%9A%E8%AF%95%E9%AA%8C%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：多试验数据">多试验数据</a> · <a class="tag-link" href="?q=%E5%B9%B3%E5%9D%87%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：平均处理效应">平均处理效应</a></p>
 <p class="catalog-actions"><a href="../issues/20261122/#tool-dsfedateclient-0-1-1">查看本期</a><a href="https://cran.r-project.org/package=dsFedAteClient" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>BMisc 1.4.11：首次处理期与加权分位数的修复值得检查</h3>
-
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>处理组别和加权分位数往往是后续实证分析的基础输入。BMisc 1.4.11 的发行说明指出，<code>get_group()</code> 原先可能把未按时间排序数据中的首个处理行误作首次处理期；新版改为先排序，并修正加权及混合经验分布的分位数计算。乘数 Bootstrap 的抽样实现也有调整，固定随机种子下的标准误与临界值可能和旧版略有不同。可用 <code>install.packages(&quot;BMisc&quot;)</code> 安装，要求 R 4.1 及以上；部分平台二进制尚未更新，安装后应核对版本，从源码安装需编译工具。修复不替代对处理定义和研究识别条件的检查。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：面板数据">面板数据</a> · <a class="tag-link" href="?q=%E5%8A%A0%E6%9D%83%E5%88%86%E4%BD%8D%E6%95%B0&amp;show-results=1" title="全站搜索：加权分位数">加权分位数</a> · <a class="tag-link" href="?q=%E5%AE%9E%E8%AF%81%E5%A4%8D%E6%A0%B8&amp;show-results=1" title="全站搜索：实证复核">实证复核</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#tool-bmisc-1-4-11">查看本期</a><a href="https://cran.r-project.org/package=BMisc" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>weird 3.2.0：异常分数为何会随近邻定义改变？</h3>
-
-<p class="catalog-meta">期次日期：2026-11-21</p>
-<p>异常检测结果依赖邻域和概率模型的具体定义。weird 3.2.0 将 <code>glosh_scores()</code> 和 <code>lof_scores()</code> 的近邻改为不包含观测自身，因此分数会与旧版不同；<code>lof_scores()</code> 也不再把无穷值改成 1。新版本加入类别数据的惊异度计算，并改进混合分布及尾部概率的数值处理。它是 Rob Hyndman 异常检测教材的配套工具，可用 <code>install.packages(&quot;weird&quot;)</code> 安装，要求 R 4.1 及以上。高异常分数只是排查线索，仍须结合数据生成过程判断，不能直接认定记录错误。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%BC%82%E5%B8%B8%E6%A3%80%E6%B5%8B&amp;show-results=1" title="全站搜索：异常检测">异常检测</a> · <a class="tag-link" href="?q=%E8%BF%91%E9%82%BB%E6%96%B9%E6%B3%95&amp;show-results=1" title="全站搜索：近邻方法">近邻方法</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E8%B4%A8%E9%87%8F&amp;show-results=1" title="全站搜索：数据质量">数据质量</a></p>
-<p class="catalog-actions"><a href="../issues/20261121/#tool-weird-3-2-0">查看本期</a><a href="https://cran.r-project.org/package=weird" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 17 页 · 共 170 条</span><a rel="next" href="methods-tools-2.html">下一页</a><a href="methods-tools-17.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 18 页 · 共 172 条</span><a rel="next" href="methods-tools-2.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

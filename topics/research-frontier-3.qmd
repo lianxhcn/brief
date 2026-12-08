@@ -8,9 +8,57 @@ title: "新论文 · 第 3 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-2.html">上一页</a><span aria-current="page">第 3 / 69 页 · 共 684 条</span><a rel="next" href="research-frontier-4.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-2.html">上一页</a><span aria-current="page">第 3 / 69 页 · 共 690 条</span><a rel="next" href="research-frontier-4.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>邻近溢出与横截面相关同时存在，DiD 怎样推断？</h3>
+<p class="catalog-citation">Ciaccio, A.; Tosetti, E. (2026). Difference-in-differences with neighbourhood interference and cross-section dependence. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-02</p>
+<p class="catalog-meta">期次日期：2026-12-03</p>
+<p>文章在分期处理的多期 DiD 中同时考虑邻近干扰与剩余横截面相关，分别定义直接、联合和溢出效应，并提出双重逆概率加权及网络、空间 HAC 推断。它把效应定义与误差依赖区分开来；识别和推断依赖暴露定义、选择调整和弱相关等条件。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a> · <a class="tag-link" href="?q=%E7%A9%BA%E9%97%B4%E6%BA%A2%E5%87%BA&amp;show-results=1" title="全站搜索：空间溢出">空间溢出</a> · <a class="tag-link" href="?q=%E7%A8%B3%E5%81%A5%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：稳健推断">稳健推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261203/#paper-arxiv-2612-04003">查看本期</a><a href="https://arxiv.org/abs/2612.04003v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>绿色资本要求，会不会挤出清洁企业贷款？</h3>
+<p class="catalog-citation">Oehmke, M.; Opp, M. M. (2026). Green capital requirements: Prudential regulation, credit allocation, and climate policy. JF.</p><p class="catalog-meta">发表日期：2026-12-03</p>
+<p class="catalog-meta">期次日期：2026-12-03</p>
+<p>银行资本要求既影响风险承担，也改变信贷在企业之间的分配。文章建立模型，说明提高高排放企业贷款的资本要求，可能通过银行资本约束挤出清洁企业融资，并讨论审慎监管与减排目标的权衡。结论并非某项现实政策的直接效果估计，须结合资金约束和替代融资渠道理解。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B5%84%E6%9C%AC%E7%9B%91%E7%AE%A1&amp;show-results=1" title="全站搜索：资本监管">资本监管</a> · <a class="tag-link" href="?q=%E7%BB%BF%E8%89%B2%E4%BF%A1%E8%B4%B7&amp;show-results=1" title="全站搜索：绿色信贷">绿色信贷</a> · <a class="tag-link" href="?q=%E6%B0%94%E5%80%99%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：气候政策">气候政策</a></p>
+<p class="catalog-actions"><a href="../issues/20261203/#paper-10-1111-jofi-70104">查看本期</a><a href="https://doi.org/10.1111/jofi.70104" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>AI 预测怎样与 A/B 测试结果结合？</h3>
+<p class="catalog-citation">Kessler, R.; Taubinsky, D. (2026). Forecast information: A practitioner&#x27;s guide to incorporating AI predictions into empirical measurement. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-01</p>
+<p class="catalog-meta">期次日期：2026-12-03</p>
+<p>文章为产品变更评估中的辅助预测建立统计框架，定义预测信息，用来比较预测与真实效应之间的有效联系，再讨论它与实验估计的结合。作者以平台产品实验研究 agentic AI 预测的作用。预测信息的决策含义具有分布条件，应用效果也依赖预测任务和可用示例。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=A%2FB%E6%B5%8B%E8%AF%95&amp;show-results=1" title="全站搜索：A/B测试">A/B测试</a> · <a class="tag-link" href="?q=%E8%BE%85%E5%8A%A9%E9%A2%84%E6%B5%8B&amp;show-results=1" title="全站搜索：辅助预测">辅助预测</a> · <a class="tag-link" href="?q=%E5%86%B3%E7%AD%96%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：决策评估">决策评估</a></p>
+<p class="catalog-actions"><a href="../issues/20261203/#paper-arxiv-2612-02894">查看本期</a><a href="https://arxiv.org/abs/2612.02894v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>未公开的研究结果，只是零结果被压下去了吗？</h3>
+<p class="catalog-citation">Fernando Hoces de la Guardia et al. (2026). Beyond Publication Bias: Characterizing and Understanding Missing Results in Economics. NBER (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-23</p>
+<p class="catalog-meta">期次日期：2026-12-02</p>
+<p>研究结果缺失，不必然等于只隐藏不显著结果。工作论文从预注册假设层面追踪经济学研究结果是否公开，并用随机干预比较直接联系作者、提高关注和提供协助等做法。它把完整报告责任从论文层面推进到假设层面，提醒研究者区别结果缺失与显著性选择；结论针对相应注册队列和干预。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A2%84%E6%B3%A8%E5%86%8C&amp;show-results=1" title="全站搜索：预注册">预注册</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%9C%E7%BC%BA%E5%A4%B1&amp;show-results=1" title="全站搜索：结果缺失">结果缺失</a> · <a class="tag-link" href="?q=%E5%8F%91%E8%A1%A8%E5%81%8F%E8%AF%AF&amp;show-results=1" title="全站搜索：发表偏误">发表偏误</a></p>
+<p class="catalog-actions"><a href="../issues/20261202/#paper-nber-w36044">查看本期</a><a href="https://doi.org/10.3386/w36044" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>无条件分位数边际效应，怎样利用更完整的信息估计？</h3>
+<p class="catalog-citation">Kato, R.; Sasaki, Y. (2026). Root-$n$ asymptotically normal estimation of unconditional quantile partial effects. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-30</p>
+<p class="catalog-meta">期次日期：2026-12-02</p>
+<p>文章在分位数回归框架内研究无条件分位数边际效应，通过对条件分位数索引积分利用更广泛的信息，并推导影响函数、渐近正态性和插入式标准误。它讨论的是在相应正则条件下改进同一估计目标的估计方式，不意味着所有分位数问题都具有相同收敛速度。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%97%A0%E6%9D%A1%E4%BB%B6%E5%88%86%E4%BD%8D%E6%95%B0&amp;show-results=1" title="全站搜索：无条件分位数">无条件分位数</a> · <a class="tag-link" href="?q=%E5%BD%B1%E5%93%8D%E5%87%BD%E6%95%B0&amp;show-results=1" title="全站搜索：影响函数">影响函数</a> · <a class="tag-link" href="?q=%E6%A0%87%E5%87%86%E8%AF%AF&amp;show-results=1" title="全站搜索：标准误">标准误</a></p>
+<p class="catalog-actions"><a href="../issues/20261202/#paper-arxiv-2612-00350">查看本期</a><a href="https://arxiv.org/abs/2612.00350v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>按揭纾困为何难以阻止止赎？</h3>
+<p class="catalog-citation">Kytömaa, L. (2026). The roles of borrower private information and mortgage relief design in foreclosure prevention. REStud.</p><p class="catalog-meta">发表日期：2026-12-01</p>
+<p class="catalog-meta">期次日期：2026-12-02</p>
+<p>住房贷款纾困同时面对借款人的私人信息、办理成本和救助力度的约束。文章建立银行与借款人互动的结构模型，并用于评估美国 HAMP 计划下的贷款减免与止赎。它帮助区分政策工具作用于哪个摩擦；反事实政策比较依赖模型设定及其估计。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8C%89%E6%8F%AD%E7%BA%BE%E5%9B%B0&amp;show-results=1" title="全站搜索：按揭纾困">按揭纾困</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%AF%B9%E7%A7%B0&amp;show-results=1" title="全站搜索：信息不对称">信息不对称</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261202/#paper-10-1093-restud-rdag126">查看本期</a><a href="https://doi.org/10.1093/restud/rdag126" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>招聘广告披露居家办公，会怎样影响招人与留人？</h3>
 <p class="catalog-citation">Ham, C. et al. (2026). Disclosing work-from-home flexibility to compete for talent? Evidence from job postings. Review of Accounting Studies.</p><p class="catalog-meta">发表日期：2026-11-21</p>
@@ -43,56 +91,8 @@ title: "新论文 · 第 3 页"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%AE%A1%E8%AE%A1%E8%BD%AE%E6%8D%A2&amp;show-results=1" title="全站搜索：审计轮换">审计轮换</a> · <a class="tag-link" href="?q=%E5%B8%82%E5%9C%BA%E7%AB%9E%E4%BA%89&amp;show-results=1" title="全站搜索：市场竞争">市场竞争</a> · <a class="tag-link" href="?q=%E5%AE%9A%E4%BB%B7%E6%BF%80%E5%8A%B1&amp;show-results=1" title="全站搜索：定价激励">定价激励</a></p>
 <p class="catalog-actions"><a href="../issues/20261130/#paper-10-1111-1911-3846-70102">查看本期</a><a href="https://doi.org/10.1111/1911-3846.70102" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>过度自信指标，是否混入了真实能力？</h3>
-<p class="catalog-citation">Spiller, S. A. (2026). Widely used measures of overconfidence are confounded with ability. Management Science.</p><p class="catalog-meta">发表日期：2026-11-24</p>
-<p class="catalog-meta">期次日期：2026-11-29</p>
-<p>用自我评价减去实际表现来测量过度自信时，表现并不是能力的无误差观测。文章从分析模型与既有研究的重新分析出发，说明常用指标为何可能同时反映能力，并影响与其他行为的相关性解释。它质疑特定测量和推断方式，并不意味着所有信念偏差都可归因于能力。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BF%87%E5%BA%A6%E8%87%AA%E4%BF%A1&amp;show-results=1" title="全站搜索：过度自信">过度自信</a> · <a class="tag-link" href="?q=%E6%B5%8B%E9%87%8F%E8%AF%AF%E5%B7%AE&amp;show-results=1" title="全站搜索：测量误差">测量误差</a> · <a class="tag-link" href="?q=%E8%83%BD%E5%8A%9B%E5%B7%AE%E5%BC%82&amp;show-results=1" title="全站搜索：能力差异">能力差异</a></p>
-<p class="catalog-actions"><a href="../issues/20261129/#paper-10-1287-mnsc-2024-05184">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.05184" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>短期实验应测量什么，才能研究长期处理效应？</h3>
-<p class="catalog-citation">Kawato, K. (2026). What should an experiment measure? Combining a short-term experiment with confounded observational data to identify long-term treatment effects. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-23</p>
-<p class="catalog-meta">期次日期：2026-11-29</p>
-<p>长期观察数据可能有未观测混杂，随机实验又缺少长期随访。工作论文研究短期实验该收集哪些粗细程度的处理后测量，才能与观察数据结合识别长期平均处理效应，并提出基于有效影响函数的估计方法。识别依赖排除限制、完备性及测量设计等条件，并非把两类数据合并就能自动消除混杂。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%95%BF%E6%9C%9F%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：长期处理效应">长期处理效应</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E8%9E%8D%E5%90%88&amp;show-results=1" title="全站搜索：数据融合">数据融合</a> · <a class="tag-link" href="?q=%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：实验设计">实验设计</a></p>
-<p class="catalog-actions"><a href="../issues/20261129/#paper-arxiv-2611-30599">查看本期</a><a href="https://arxiv.org/abs/2611.30599" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>企业心中的资本成本，为什么不同于市场预期回报？</h3>
-<p class="catalog-citation">Gormsen, N. J.; Huber, K. (2026). Firms’ perceived cost of capital. QJE.</p><p class="catalog-meta">发表日期：2026-11-26</p>
-<p class="catalog-meta">期次日期：2026-11-29</p>
-<p>企业作投资决策时采用的资本成本，是否等于债权人和股东要求的预期回报？文章以人工收集的数据比较企业的资本成本认知与不同定价基准，并用模型讨论这种认知差异如何影响资本配置。它把企业决策中的主观判断与资产定价连接起来；所用基准和资源配置含义依赖模型设定。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B5%84%E6%9C%AC%E6%88%90%E6%9C%AC&amp;show-results=1" title="全站搜索：资本成本">资本成本</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：企业投资">企业投资</a> · <a class="tag-link" href="?q=%E4%B8%BB%E8%A7%82%E4%BF%A1%E5%BF%B5&amp;show-results=1" title="全站搜索：主观信念">主观信念</a></p>
-<p class="catalog-actions"><a href="../issues/20261129/#paper-10-1093-qje-qjag056">查看本期</a><a href="https://doi.org/10.1093/qje/qjag056" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>机器学习选出的投资组合，夏普比率怎样推断？</h3>
-<p class="catalog-citation">Barendse, S.; Cheng, M. (2026). Sharpe ratio inference after machine learning. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-22</p>
-<p class="catalog-meta">期次日期：2026-11-28</p>
-<p>收益信号由机器学习估计时，夏普比率的不确定性也包含信号估计误差。工作论文用正交组合矩与时间序列交叉拟合构造去偏估计、区间和检验，允许资产数量较多及截面依赖。点估计变化不大并不意味着区间与检验也相同；保证依赖预测误差界和论文设定的组合规则。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%A4%8F%E6%99%AE%E6%AF%94%E7%8E%87&amp;show-results=1" title="全站搜索：夏普比率">夏普比率</a> · <a class="tag-link" href="?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：机器学习">机器学习</a> · <a class="tag-link" href="?q=%E4%BA%A4%E5%8F%89%E6%8B%9F%E5%90%88&amp;show-results=1" title="全站搜索：交叉拟合">交叉拟合</a></p>
-<p class="catalog-actions"><a href="../issues/20261128/#paper-arxiv-2611-29747">查看本期</a><a href="https://arxiv.org/abs/2611.29747" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>DML 的二阶偏误，何时值得继续修正？</h3>
-<p class="catalog-citation">Chernozhukov, V.; Shi, C. (2026). Pragmatic deeply debiased ML. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-24</p>
-<p class="catalog-meta">期次日期：2026-11-28</p>
-<p>DML 消除一阶正则化偏误后，回归误差与加权误差的配合仍可能留下二阶偏误。工作论文提出用残差学习和独立样本估计相关修正，并把若干深度去偏构造解释为事后回归更新。作者也强调，初始学习器较强时，修正可能小于抽样不确定性，可作为诊断与敏感性分析的一部分；这不是所有 DML 应用都必须加一层修正的结论。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：双重机器学习">双重机器学习</a> · <a class="tag-link" href="?q=%E5%8E%BB%E5%81%8F&amp;show-results=1" title="全站搜索：去偏">去偏</a> · <a class="tag-link" href="?q=%E6%95%8F%E6%84%9F%E6%80%A7%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：敏感性分析">敏感性分析</a></p>
-<p class="catalog-actions"><a href="../issues/20261128/#paper-arxiv-2611-33069">查看本期</a><a href="https://arxiv.org/abs/2611.33069" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>金融科技如何从未被银行覆盖的市场扩张？</h3>
-<p class="catalog-citation">Huang, J. (2026). Fintech expansion. RFS.</p><p class="catalog-meta">发表日期：2026-11-24</p>
-<p class="catalog-meta">期次日期：2026-11-27</p>
-<p>文章比较依赖数据学习与平台销售执行的金融科技贷款人，以及依赖实物抵押的银行部门。模型讨论信息获取和执行技术的改进如何影响竞争，并分析早期经营数据怎样支持向其他市场扩张。结论取决于借贷技术及学习机制的设定。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80&amp;show-results=1" title="全站搜索：金融科技">金融科技</a> · <a class="tag-link" href="?q=%E4%BF%A1%E8%B4%B7%E6%8A%80%E6%9C%AF&amp;show-results=1" title="全站搜索：信贷技术">信贷技术</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：信息学习">信息学习</a></p>
-<p class="catalog-actions"><a href="../issues/20261127/#paper-10-1093-rfs-hhag101">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag101" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-2.html">上一页</a><span aria-current="page">第 3 / 69 页 · 共 684 条</span><a rel="next" href="research-frontier-4.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-2.html">上一页</a><span aria-current="page">第 3 / 69 页 · 共 690 条</span><a rel="next" href="research-frontier-4.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

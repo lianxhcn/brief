@@ -12,20 +12,20 @@ title: "新推文 · 第 4 页"
 
 <div class="catalog-grid">
 <article class="catalog-card">
-<h3>边际效应（二）：协变量固定、预测边际与 probit、Poisson 模型</h3>
+<h3>三重差分 (DDD) 之三：Stata 实现与结果呈现</h3>
 
-<p class="catalog-meta">期次日期：2026-11-23</p>
-<p>延续边际效应系列，区分固定协变量取值与对观察样本求平均，说明预测边际的计算，并把思路扩展到 Probit 和 Poisson。不同计算方式回答的问题不同，结果解释应同时说明协变量如何取值及对应的人群。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
-<p class="catalog-actions"><a href="../issues/20261123/#post-1999">查看本期</a><a href="https://www.lianxh.cn/details/1999.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-25</p>
+<p>在同一份 2×2×2 教学数据上，对照手工三重交互、两份 DiD 相减和相对结果 DiD 三种写法，解释点估计的等价条件与两步法标准误的差异，并讨论少簇推断和表图呈现。等价性需要结合无协变量、格子平衡及统一处理时点理解。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261125/#post-2003">查看本期</a><a href="https://www.lianxh.cn/details/2003.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
-<h3>边际效应（一）：为什么 logit 系数不能直接解释？</h3>
+<h3>三重差分 (DDD) 之一：到底在估什么</h3>
 
-<p class="catalog-meta">期次日期：2026-11-23</p>
-<p>从 Logit 系数、胜算比和概率变化的区别出发，用数据示例及 margins 解释平均边际效应。适合先弄清研究需要解释哪一种效应，再选择报告方式；系数的方向和大小不能直接当作概率变化。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
-<p class="catalog-actions"><a href="../issues/20261123/#post-1998">查看本期</a><a href="https://www.lianxh.cn/details/1998.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+<p class="catalog-meta">期次日期：2026-11-24</p>
+<p>以政策评估场景把三重差分拆为八格均值和两份双重差分之差，区分常见的三类 DDD 设计。重点是先说明第三个差分维度消除了什么偏差，再确定目标参数和比较对象，为后续识别讨论与 Stata 实现做准备。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261124/#post-2001">查看本期</a><a href="https://www.lianxh.cn/details/2001.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
 <h3>LLM 生成的标签，能直接放进回归吗？</h3>

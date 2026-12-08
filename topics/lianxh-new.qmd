@@ -12,6 +12,30 @@ title: "新推文"
 
 <div class="catalog-grid">
 <article class="catalog-card">
+<h3>边际效应（二）：协变量固定、预测边际与 probit、Poisson 模型</h3>
+
+<p class="catalog-meta">期次日期：2026-12-09</p>
+<p>延续边际效应系列，区分固定协变量取值与对观察样本求平均，说明预测边际的计算，并把思路扩展到 Probit 和 Poisson。不同计算方式回答的问题不同，结果解释应同时说明协变量如何取值及对应的人群。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261209/#post-1999">查看本期</a><a href="https://www.lianxh.cn/details/1999.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>边际效应（三）：交互项的边际效应与标准误</h3>
+
+<p class="catalog-meta">期次日期：2026-12-09</p>
+<p>讨论非线性模型中交互项系数与概率尺度交互效应的区别，并解释隐含交互、Delta 方法及标准误的计算。适合在 Logit 等模型中报告调节关系时，明确比较的概率差及不确定性，避免只依据乘积项系数判断交互效果。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261209/#post-2000">查看本期</a><a href="https://www.lianxh.cn/details/2000.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>边际效应（一）：为什么 logit 系数不能直接解释？</h3>
+
+<p class="catalog-meta">期次日期：2026-12-09</p>
+<p>从 Logit 系数、胜算比和概率变化的区别出发，用数据示例及 margins 解释平均边际效应。适合先弄清研究需要解释哪一种效应，再选择报告方式；系数的方向和大小不能直接当作概率变化。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261209/#post-1998">查看本期</a><a href="https://www.lianxh.cn/details/1998.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
 <h3>理解内生性：遗漏变量与选择偏差</h3>
 
 <p class="catalog-meta">期次日期：2026-12-08</p>
@@ -66,30 +90,6 @@ title: "新推文"
 <p>围绕集中管理、检索、模板复用和持续维护介绍团队提示词库，给出权限、文件夹、标签、命名和模板示例。文章编译自实践指南，适合研究团队把常见任务的要求与质量审查留在可维护资料中，并按实际任务持续调整。</p>
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8F%90%E7%A4%BA%E8%AF%8D%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：提示词管理">提示词管理</a> · <a class="tag-link" href="?q=%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C&amp;show-results=1" title="全站搜索：团队协作">团队协作</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
 <p class="catalog-actions"><a href="../issues/20261205/#post-2024">查看本期</a><a href="https://www.lianxh.cn/details/2024.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>StatsClaw：AI 协作的统计软件开发工作流</h3>
-
-<p class="catalog-meta">期次日期：2026-12-05</p>
-<p>介绍 StatsClaw 将统计软件开发拆为职责和信息受限的多 Agent 流程，用理解检查、代码生成和独立验证组织工作。文章以 Probit 案例、角色提示词和 Python 模拟代码说明实施方式；其案例结果对应特定任务，应用到新方法时仍须设计独立的数值核验依据。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BB%9F%E8%AE%A1%E8%BD%AF%E4%BB%B6&amp;show-results=1" title="全站搜索：统计软件">统计软件</a> · <a class="tag-link" href="?q=%E7%8B%AC%E7%AB%8B%E9%AA%8C%E8%AF%81&amp;show-results=1" title="全站搜索：独立验证">独立验证</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a></p>
-<p class="catalog-actions"><a href="../issues/20261205/#post-2023">查看本期</a><a href="https://www.lianxh.cn/details/2023.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>pariv：工具变量高度共线性时的 IV 估计</h3>
-
-<p class="catalog-meta">期次日期：2026-12-04</p>
-<p>介绍工具变量近似共线性可能引起的数值不稳定，以及 pariv 的分块回归与随机置换检查，结合 2SLS 公式和作者的 Stata 示例讨论变量顺序与软件版本差异。数值稳定性与工具变量的识别有效性须分别判断，计算改进不能解决工具变量本身不外生的问题。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E6%95%B0%E5%80%BC%E7%A8%B3%E5%AE%9A%E6%80%A7&amp;show-results=1" title="全站搜索：数值稳定性">数值稳定性</a></p>
-<p class="catalog-actions"><a href="../issues/20261204/#post-2021">查看本期</a><a href="https://www.lianxh.cn/details/2021.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>AI 访谈（二）：从零跑通你的第一场 AI 访谈</h3>
-
-<p class="catalog-meta">期次日期：2026-12-04</p>
-<p>按实施顺序介绍 AI 访谈的技术路线、成本估算、Colab 与本地部署、系统提示词、语音轮次和招募对接，附中文模板。还包括试点检查、资料编码、知情同意及数据责任；部署步骤和作者示例应结合具体研究与平台要求核查。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E8%AE%BF%E8%B0%88&amp;show-results=1" title="全站搜索：AI访谈">AI访谈</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E6%96%BD&amp;show-results=1" title="全站搜索：研究实施">研究实施</a> · <a class="tag-link" href="?q=%E6%8F%90%E7%A4%BA%E8%AF%8D&amp;show-results=1" title="全站搜索：提示词">提示词</a></p>
-<p class="catalog-actions"><a href="../issues/20261204/#post-2020">查看本期</a><a href="https://www.lianxh.cn/details/2020.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 
