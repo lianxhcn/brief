@@ -8,9 +8,65 @@ title: "新论文 · 第 2 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier.html">上一页</a><span aria-current="page">第 2 / 69 页 · 共 690 条</span><a rel="next" href="research-frontier-3.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier.html">上一页</a><span aria-current="page">第 2 / 70 页 · 共 697 条</span><a rel="next" href="research-frontier-3.html">下一页</a><a href="research-frontier-70.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>标签稀缺时，怎样用 AI 预测改进设计型推断？</h3>
+<p class="catalog-citation">Chernozhukov, V. et al. (2026). Design-based inference with AI predictions. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-29</p>
+<p class="catalog-meta">期次日期：2026-12-09</p>
+<p>研究结果标签稀少时，预测值可以提供信息，但仍需校正预测误差。文章利用研究设计给出的已知 Riesz 权重修正线性泛函，并以加权残差方差为目标拟合或组合预测器。无偏性和效率论证依赖已知设计权重与抽样条件，不能把 AI 标签直接替代真实结果。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A2%84%E6%B5%8B%E8%BE%85%E5%8A%A9%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：预测辅助推断">预测辅助推断</a> · <a class="tag-link" href="?q=AI%E9%A2%84%E6%B5%8B&amp;show-results=1" title="全站搜索：AI预测">AI预测</a> · <a class="tag-link" href="?q=%E7%A8%80%E7%BC%BA%E6%A0%87%E7%AD%BE&amp;show-results=1" title="全站搜索：稀缺标签">稀缺标签</a></p>
+<p class="catalog-actions"><a href="../issues/20261209/#paper-arxiv-2611-39336">查看本期</a><a href="https://arxiv.org/abs/2611.39336v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>尾部风险一定在经济低迷时更高吗？</h3>
+<p class="catalog-citation">Gormsen, N. J.; Jensen, C. S. (2026). Higher‐moment risk. JF.</p><p class="catalog-meta">发表日期：2026-12-04</p>
+<p class="catalog-meta">期次日期：2026-12-09</p>
+<p>描述股票风险不能只看波动率，还要区分收益分布的偏度、厚尾与经过波动率调整后的尾部风险。文章利用跨国股票收益资料研究这些形状特征随经济状态的变化，指出以条件标准差衡量的极端损失风险可能呈现顺周期性。这里的条件尾部风险与绝对损失规模不同，对灾难风险模型的含义也须按相同口径比较。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%AB%98%E9%98%B6%E7%9F%A9&amp;show-results=1" title="全站搜索：高阶矩">高阶矩</a> · <a class="tag-link" href="?q=%E5%B0%BE%E9%83%A8%E9%A3%8E%E9%99%A9&amp;show-results=1" title="全站搜索：尾部风险">尾部风险</a> · <a class="tag-link" href="?q=%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：资产定价">资产定价</a></p>
+<p class="catalog-actions"><a href="../issues/20261209/#paper-10-1111-jofi-70107">查看本期</a><a href="https://doi.org/10.1111/jofi.70107" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>初创企业的 A/B 测试，何时难以提供可靠反馈？</h3>
+<p class="catalog-citation">Howell, T. et al. (2026). Controlled experiments in uncontrolled environments: The limits of A/B testing in startups. Organization Science.</p><p class="catalog-meta">发表日期：2026-12-08</p>
+<p class="catalog-meta">期次日期：2026-12-09</p>
+<p>初创企业用 A/B 测试学习，但快速变化的环境可能使数据生成过程、其他条件相同和足够样本量等要求难以满足。文章结合理论与电商初创企业面板资料，研究这些条件与实验反馈、企业表现之间的关系。它讨论实验在组织中的使用条件，面板中的表现关联不能视为随机采用 A/B 测试的因果效应。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=A%2FB%E6%B5%8B%E8%AF%95&amp;show-results=1" title="全站搜索：A/B测试">A/B测试</a> · <a class="tag-link" href="?q=%E5%88%9D%E5%88%9B%E4%BC%81%E4%B8%9A&amp;show-results=1" title="全站搜索：初创企业">初创企业</a> · <a class="tag-link" href="?q=%E6%96%B9%E6%B3%95%E6%9D%A1%E4%BB%B6&amp;show-results=1" title="全站搜索：方法条件">方法条件</a></p>
+<p class="catalog-actions"><a href="../issues/20261209/#paper-10-1287-orsc-2025-21384">查看本期</a><a href="https://doi.org/10.1287/orsc.2025.21384" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>计量方法如何演变？一项 AI 辅助主题测量</h3>
+<p class="catalog-citation">Chen, M. et al. (2026). The evolution of econometric methods: AI-augmented topic modeling. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-05</p>
+<p class="catalog-meta">期次日期：2026-12-08</p>
+<p>文章把文献中的概念构造与主题估计分开：先用语言模型识别同义表达和上下文定义，再用可追溯规则跨文献对齐概念，最后估计主题。作者据此研究经济学期刊方法论文的长期变化。它提供文献测量框架，主题含义与趋势仍依赖语料、概念对齐和识别条件。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%BB%E9%A2%98%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：主题模型">主题模型</a> · <a class="tag-link" href="?q=%E8%AE%A1%E9%87%8F%E6%96%B9%E6%B3%95&amp;show-results=1" title="全站搜索：计量方法">计量方法</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a></p>
+<p class="catalog-actions"><a href="../issues/20261208/#paper-arxiv-2612-08511">查看本期</a><a href="https://arxiv.org/abs/2612.08511v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>现金转移扩大规模后，局部乘数还能代表全国效果吗？</h3>
+<p class="catalog-citation">Mendes, A. et al. (2026). Cash transfers in developing countries: Local multipliers, aggregate effects, and external adjustment. World Bank (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-07</p>
+<p class="catalog-meta">期次日期：2026-12-08</p>
+<p>文章以马拉维现金转移实验的前期资料校准两地区开放经济模型，比较局部与全国效果，并讨论项目扩张时的变化。局部需求收益与汇率、出口和跨地区溢出可能共同作用。这里的规模与政策反事实来自模型，取决于资本流动、汇率制度及家庭约束。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%8E%B0%E9%87%91%E8%BD%AC%E7%A7%BB&amp;show-results=1" title="全站搜索：现金转移">现金转移</a> · <a class="tag-link" href="?q=%E5%A4%96%E9%83%A8%E6%95%88%E5%BA%A6&amp;show-results=1" title="全站搜索：外部效度">外部效度</a> · <a class="tag-link" href="?q=%E5%BC%80%E6%94%BE%E7%BB%8F%E6%B5%8E&amp;show-results=1" title="全站搜索：开放经济">开放经济</a></p>
+<p class="catalog-actions"><a href="../issues/20261208/#paper-wb-wps11515">查看本期</a><a href="https://documents.worldbank.org/curated/en/099100312072645942" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>一封提醒信，能否打通货币政策的家庭传导？</h3>
+<p class="catalog-citation">Byrne, S. et al. (2026). The last mile of monetary policy: Inattention, reminders, and the refinancing channel. JF.</p><p class="catalog-meta">发表日期：2026-11-30</p>
+<p class="catalog-meta">期次日期：2026-12-08</p>
+<p>借款人可能因注意力不足而错过再融资机会。文章利用爱尔兰家庭的现场实验，区分提醒与披露设计的作用，并把实验结果纳入金融决策模型。它把政策传导中的信息可得性与实际注意力区别开来；效果来自相应借款人群体和沟通方式。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%91%A9%E6%93%A6&amp;show-results=1" title="全站搜索：注意力摩擦">注意力摩擦</a> · <a class="tag-link" href="?q=%E7%8E%B0%E5%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：现场实验">现场实验</a> · <a class="tag-link" href="?q=%E5%86%8D%E8%9E%8D%E8%B5%84&amp;show-results=1" title="全站搜索：再融资">再融资</a></p>
+<p class="catalog-actions"><a href="../issues/20261208/#paper-10-1111-jofi-70102">查看本期</a><a href="https://doi.org/10.1111/jofi.70102" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>预测评分先求比值再平均，会带来什么问题？</h3>
+<p class="catalog-citation">Pohle, M. O. et al. (2026). Average first, then normalise: Pitfalls of relative scores in forecast evaluation. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-04</p>
+<p class="catalog-meta">期次日期：2026-12-07</p>
+<p>把每次预测损失除以基准损失后再平均，看似直观，却可能偏向基准并扭曲诚实报告预测的激励。文章比较算术、几何平均以及先平均损失再取比值的规则，并讨论点预测与概率预测。评分规则的选择需要结合任务和损失函数，不能只凭某个相对分数排序模型。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A2%84%E6%B5%8B%E8%AF%84%E4%BB%B7&amp;show-results=1" title="全站搜索：预测评价">预测评价</a> · <a class="tag-link" href="?q=%E7%9B%B8%E5%AF%B9%E8%AF%84%E5%88%86&amp;show-results=1" title="全站搜索：相对评分">相对评分</a> · <a class="tag-link" href="?q=%E5%9F%BA%E5%87%86%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：基准模型">基准模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261207/#paper-arxiv-2612-07524">查看本期</a><a href="https://arxiv.org/abs/2612.07524v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>深随机森林不一致，会怎样影响 DML 的置信区间？</h3>
 <p class="catalog-citation">Chetverikov, D.; Shaikh, A.; Wilhelm, D. (2026). Inconsistency of deep random forests. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-03</p>
@@ -35,64 +91,8 @@ title: "新论文 · 第 2 页"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%9E%E8%B4%AD%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：回购市场">回购市场</a> · <a class="tag-link" href="?q=%E6%8A%B5%E6%8A%BC%E5%93%81%E9%9C%80%E6%B1%82&amp;show-results=1" title="全站搜索：抵押品需求">抵押品需求</a> · <a class="tag-link" href="?q=%E8%B4%A7%E5%B8%81%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：货币政策">货币政策</a></p>
 <p class="catalog-actions"><a href="../issues/20261206/#paper-10-1093-rfs-hhag099">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag099" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>CHILE：市场集中度怎样同时改变流动性和信息效率？</h3>
-<p class="catalog-citation">Avdis, E.; Glebkin, S. (2026). CHILE. RFS.</p><p class="catalog-meta">发表日期：2026-11-23</p>
-<p class="catalog-meta">期次日期：2026-12-06</p>
-<p>CHILE 是一个允许不对称信息、一般效用与任意支付的资产定价框架，随着市场规模扩张，总信息量仍保持有限。文章用它研究不同规模参与者带来的集中度变化，区分流动性和信息效率两个维度。两者可能方向不同，这是模型结论而非通用监管阈值。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%AF%B9%E7%A7%B0&amp;show-results=1" title="全站搜索：信息不对称">信息不对称</a> · <a class="tag-link" href="?q=%E6%B5%81%E5%8A%A8%E6%80%A7&amp;show-results=1" title="全站搜索：流动性">流动性</a> · <a class="tag-link" href="?q=%E5%B8%82%E5%9C%BA%E9%9B%86%E4%B8%AD%E5%BA%A6&amp;show-results=1" title="全站搜索：市场集中度">市场集中度</a></p>
-<p class="catalog-actions"><a href="../issues/20261206/#paper-10-1093-rfs-hhag100">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag100" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>资产定价中的少数因子假设，怎样检验？</h3>
-<p class="catalog-citation">He, J.; Zhao, L.; Zhou, G. (2026). A sparsity test of the factor loading matrix: A diagnostic tool in asset pricing. RFS.</p><p class="catalog-meta">发表日期：2026-11-30</p>
-<p class="catalog-meta">期次日期：2026-12-05</p>
-<p>少数因子是否足以解释收益的共同变动，是特征型资产定价模型的关键问题。文章提出因子载荷矩阵的稀疏性检验，用于判断数据需要较低维还是较丰富的因子结构。它提供模型诊断工具，具体因子数量与结论仍依赖所检验的模型、资产集合与样本。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%A0%E5%AD%90%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：因子模型">因子模型</a> · <a class="tag-link" href="?q=%E7%A8%80%E7%96%8F%E6%80%A7%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：稀疏性检验">稀疏性检验</a> · <a class="tag-link" href="?q=%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：资产定价">资产定价</a></p>
-<p class="catalog-actions"><a href="../issues/20261205/#paper-10-1093-rfs-hhag102">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag102" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>竞争更激烈，企业就会披露更多信息吗？</h3>
-<p class="catalog-citation">Boleslavsky, R.; Krasteva, S. (2026). Limits of disclosure in search markets. REStud.</p><p class="catalog-meta">发表日期：2026-11-23</p>
-<p class="catalog-meta">期次日期：2026-12-05</p>
-<p>文章研究搜索成本不同的消费者共同参与市场时，企业会披露多少信息。模型中，容易比较产品的消费者鼓励真实披露，搜索成本较高的消费者则可能形成隐瞒激励，因此激烈竞争也可能伴随部分披露。消费者福利的变化并不一致，结论取决于搜索成本与市场结构。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%90%9C%E7%B4%A2%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：搜索市场">搜索市场</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：信息披露">信息披露</a> · <a class="tag-link" href="?q=%E6%B6%88%E8%B4%B9%E8%80%85%E5%BC%82%E8%B4%A8%E6%80%A7&amp;show-results=1" title="全站搜索：消费者异质性">消费者异质性</a></p>
-<p class="catalog-actions"><a href="../issues/20261205/#paper-10-1093-restud-rdag129">查看本期</a><a href="https://doi.org/10.1093/restud/rdag129" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>房价上涨带来的房产税，如何影响不愿借款的业主？</h3>
-<p class="catalog-citation">Wong, F. (2026). Taxing homeowners who can&#x27;t or won&#x27;t borrow. REStud.</p><p class="catalog-meta">发表日期：2026-11-23</p>
-<p class="catalog-meta">期次日期：2026-12-05</p>
-<p>房产升值并不自动变成可用于缴税的现金。文章利用美国业主行政资料研究房产税上涨后的消费、财务困境与迁居，并区分流动性约束和不愿负债的行为。它提示分析住房税负时需要同时考虑资产价值与现金流；福利比较依赖作者的分析框架。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%88%BF%E4%BA%A7%E7%A8%8E&amp;show-results=1" title="全站搜索：房产税">房产税</a> · <a class="tag-link" href="?q=%E5%AE%B6%E5%BA%AD%E6%B5%81%E5%8A%A8%E6%80%A7&amp;show-results=1" title="全站搜索：家庭流动性">家庭流动性</a> · <a class="tag-link" href="?q=%E4%BD%8F%E6%88%BF&amp;show-results=1" title="全站搜索：住房">住房</a></p>
-<p class="catalog-actions"><a href="../issues/20261205/#paper-10-1093-restud-rdag127">查看本期</a><a href="https://doi.org/10.1093/restud/rdag127" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>银行是否高估了绿色中小企业的信用风险？</h3>
-<p class="catalog-citation">Zeitinger, P. et al. (2026). Do banks overestimate green credit risk? Evidence from SME lending. World Bank (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-03</p>
-<p class="catalog-meta">期次日期：2026-12-04</p>
-<p>文章比较同一风险评级模型下绿色与非绿色中小企业的违约表现，并进一步区分绿色投资用途。研究强调能源相关投资与风险差异的联系，而非把所有绿色项目视为同质。这里的关联及机制解释来自特定信贷面板和经验设计，不能直接用于单笔贷款定价。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BB%BF%E8%89%B2%E4%BF%A1%E8%B4%B7&amp;show-results=1" title="全站搜索：绿色信贷">绿色信贷</a> · <a class="tag-link" href="?q=%E4%BF%A1%E7%94%A8%E9%A3%8E%E9%99%A9&amp;show-results=1" title="全站搜索：信用风险">信用风险</a> · <a class="tag-link" href="?q=%E4%B8%AD%E5%B0%8F%E4%BC%81%E4%B8%9A&amp;show-results=1" title="全站搜索：中小企业">中小企业</a></p>
-<p class="catalog-actions"><a href="../issues/20261204/#paper-wb-wps11512">查看本期</a><a href="https://documents.worldbank.org/curated/en/099230512032625389" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>连接更多，信息环境为何反而可能更极化？</h3>
-<p class="catalog-citation">Campbell, A. et al. (2026). The polarization paradox: Why more connections can divide us. QJE.</p><p class="catalog-meta">发表日期：2026-11-30</p>
-<p class="catalog-meta">期次日期：2026-12-04</p>
-<p>即使个人原有立场不变，选择性转发与更密集的网络也可能改变人们看到的内容。文章建立左、中、右三类个体和内容的网络模型，说明重复筛选与网络密度如何共同决定温和或极端内容的传播。这是信息环境的理论机制，不能直接当作某个平台极化程度的实证估计。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E7%BD%91%E7%BB%9C&amp;show-results=1" title="全站搜索：信息网络">信息网络</a> · <a class="tag-link" href="?q=%E9%80%89%E6%8B%A9%E6%80%A7%E8%BD%AC%E5%8F%91&amp;show-results=1" title="全站搜索：选择性转发">选择性转发</a> · <a class="tag-link" href="?q=%E6%9E%81%E5%8C%96&amp;show-results=1" title="全站搜索：极化">极化</a></p>
-<p class="catalog-actions"><a href="../issues/20261204/#paper-10-1093-qje-qjag062">查看本期</a><a href="https://doi.org/10.1093/qje/qjag062" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>用 LLM 研究历史金融数据，怎样检查前视偏差？</h3>
-<p class="catalog-citation">Engelberg, J. et al. (2026). Lookahead bias in large language models: Measurement and mitigation. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-03</p>
-<p class="catalog-meta">期次日期：2026-12-04</p>
-<p>用近期训练的语言模型处理历史材料，可能让未来信息进入研究。文章比较两类策略：改写文本以去除可识别信息，以及使用仅接触对应历史时点之前资料的模型，并以新闻预测股票收益说明取舍。是否存在实质偏差需要任务匹配的基准，任何单一去标识方式都不能自动保证无泄漏。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：大语言模型">大语言模型</a> · <a class="tag-link" href="?q=%E5%89%8D%E8%A7%86%E5%81%8F%E5%B7%AE&amp;show-results=1" title="全站搜索：前视偏差">前视偏差</a> · <a class="tag-link" href="?q=%E9%87%91%E8%9E%8D%E6%96%87%E6%9C%AC&amp;show-results=1" title="全站搜索：金融文本">金融文本</a></p>
-<p class="catalog-actions"><a href="../issues/20261204/#paper-arxiv-2612-05165">查看本期</a><a href="https://arxiv.org/abs/2612.05165v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier.html">上一页</a><span aria-current="page">第 2 / 69 页 · 共 690 条</span><a rel="next" href="research-frontier-3.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier.html">上一页</a><span aria-current="page">第 2 / 70 页 · 共 697 条</span><a rel="next" href="research-frontier-3.html">下一页</a><a href="research-frontier-70.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

@@ -8,9 +8,33 @@ title: "新推文"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-2.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 13 页 · 共 125 条</span><a rel="next" href="lianxh-new-2.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>面板 VAR、协整与截面相关：xtpvarcoint 命令详解</h3>
+
+<p class="catalog-meta">期次日期：2026-12-10</p>
+<p>以 Grunfeld 数据串联单位根、协整秩与面板 VAR/VECM 分析，解释稳定性和截面相关等判断。作者针对 <code>xtpvarcoint</code> 1.0.1 报告脉冲响应与方差分解子命令的缺陷，提供沿用简化式口径的修复代码，并说明结构识别、自助推断及结构突变选项的限制。使用相关输出时应对照文中版本和计算口径。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%20VAR&amp;show-results=1" title="全站搜索：面板 VAR">面板 VAR</a> · <a class="tag-link" href="?q=%E5%8D%8F%E6%95%B4&amp;show-results=1" title="全站搜索：协整">协整</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261210/#post-2031">查看本期</a><a href="https://www.lianxh.cn/details/2031.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>深度学习中的数据增强技术</h3>
+
+<p class="catalog-meta">期次日期：2026-12-10</p>
+<p>围绕图像、中文文本和不平衡表格数据，介绍规则型、学习型及生成式增强，并给出 torchvision、jieba 与 SMOTE 示例。重点是确认变换是否保持标签和经济含义、先划分数据再处理训练集，并在原始分布上评估；增强样本不能当作新增独立信息，示例表现也不能直接外推。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%A2%9E%E5%BC%BA&amp;show-results=1" title="全站搜索：数据增强">数据增强</a> · <a class="tag-link" href="?q=SMOTE&amp;show-results=1" title="全站搜索：SMOTE">SMOTE</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：模型评估">模型评估</a></p>
+<p class="catalog-actions"><a href="../issues/20261210/#post-2032">查看本期</a><a href="https://www.lianxh.cn/details/2032.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>想学贝叶斯，先读哪本书？</h3>
+
+<p class="catalog-meta">期次日期：2026-12-10</p>
+<p>把贝叶斯学习分为建立直觉、掌握计算、应用建模和理论进阶四个台阶，比较代表性书目的基础要求、内容侧重与适用读者，再按不同背景组合阅读路线。适合先辨认自己缺的是概念、计算、软件还是理论；通俗阅读不能替代建模训练，领域研究还需补充专门资料。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B4%9D%E5%8F%B6%E6%96%AF%E7%BB%9F%E8%AE%A1&amp;show-results=1" title="全站搜索：贝叶斯统计">贝叶斯统计</a> · <a class="tag-link" href="?q=%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF&amp;show-results=1" title="全站搜索：学习路线">学习路线</a> · <a class="tag-link" href="?q=%E4%B9%A6%E5%8D%95&amp;show-results=1" title="全站搜索：书单">书单</a></p>
+<p class="catalog-actions"><a href="../issues/20261210/#post-2033">查看本期</a><a href="https://www.lianxh.cn/details/2033.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>边际效应（二）：协变量固定、预测边际与 probit、Poisson 模型</h3>
 
@@ -67,32 +91,8 @@ title: "新推文"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%AD%98%E5%82%A8&amp;show-results=1" title="全站搜索：数据存储">数据存储</a> · <a class="tag-link" href="?q=DuckDB&amp;show-results=1" title="全站搜索：DuckDB">DuckDB</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
 <p class="catalog-actions"><a href="../issues/20261207/#post-2027">查看本期</a><a href="https://www.lianxh.cn/details/2027.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>Stata：连续处理强度下的线性设定检验——`yatchew_test`</h3>
-
-<p class="catalog-meta">期次日期：2026-12-06</p>
-<p>介绍 yatchew_test 的排序差分思想，用于检验连续处理变量条件期望函数的线性设定，并讨论异方差稳健版本。文章用含二次项的模拟数据说明图形、线性和多项式检验的关系，提醒检验力与未拒绝结果的解释边界，不能把未拒绝直接当作线性设定正确的证明。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E5%87%BD%E6%95%B0%E5%BD%A2%E5%BC%8F%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：函数形式检验">函数形式检验</a> · <a class="tag-link" href="?q=%E8%BF%9E%E7%BB%AD%E5%A4%84%E7%90%86&amp;show-results=1" title="全站搜索：连续处理">连续处理</a></p>
-<p class="catalog-actions"><a href="../issues/20261206/#post-2026">查看本期</a><a href="https://www.lianxh.cn/details/2026.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>Stata：从 do-file 自动精简数据集——onlyuseful</h3>
-
-<p class="catalog-meta">期次日期：2026-12-06</p>
-<p>介绍 onlyuseful 通过 PowerShell 文本匹配分析 do-file，生成变量保留脚本，并可在批处理模式导出精简数据集。文章演示 dry run 与 newdta()，说明通配符、变量缩写、注释和衍生变量的识别限制；自动匹配后仍需核对实际分析所需变量。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E6%95%B4%E7%90%86&amp;show-results=1" title="全站搜索：数据整理">数据整理</a> · <a class="tag-link" href="?q=%E5%8F%98%E9%87%8F%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：变量管理">变量管理</a></p>
-<p class="catalog-actions"><a href="../issues/20261206/#post-2025">查看本期</a><a href="https://www.lianxh.cn/details/2025.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>如何搭建团队的 AI 提示词库：集中管理、模板复用与持续维护</h3>
-
-<p class="catalog-meta">期次日期：2026-12-05</p>
-<p>围绕集中管理、检索、模板复用和持续维护介绍团队提示词库，给出权限、文件夹、标签、命名和模板示例。文章编译自实践指南，适合研究团队把常见任务的要求与质量审查留在可维护资料中，并按实际任务持续调整。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8F%90%E7%A4%BA%E8%AF%8D%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：提示词管理">提示词管理</a> · <a class="tag-link" href="?q=%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C&amp;show-results=1" title="全站搜索：团队协作">团队协作</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
-<p class="catalog-actions"><a href="../issues/20261205/#post-2024">查看本期</a><a href="https://www.lianxh.cn/details/2024.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-2.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 13 页 · 共 125 条</span><a rel="next" href="lianxh-new-2.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

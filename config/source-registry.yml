@@ -176,6 +176,20 @@
       ],
       "editorial_source_id": "conference:industrial-econ-association",
       "original_official_entry": "https://www5.zzu.edu.cn/sxy/info/1269/9243.htm"
+    },
+    {
+      "id": "evolutionary-econ-annual",
+      "kind": "conference",
+      "tier": "core",
+      "name": "中国演化经济学年会",
+      "official_entry": "https://gsjm.gdufe.edu.cn/3596/list1.htm",
+      "scan_days": [
+        "mon",
+        "thu"
+      ],
+      "editorial_source_id": "conference:gdufe-economics-conferences",
+      "current_official_notice": "https://gsjm.gdufe.edu.cn/2026/1103/c3596a245004/page.htm",
+      "note": "当前第十八届由广东财经大学经济学院主办，长期学院通知栏目用于发现；未来承办方变化须另核，不将当前单届通知冒充长期目录。"
     }
   ],
   "journal_sources": [
@@ -1271,6 +1285,26 @@
       "entry_scope": "中国工业经济学会自有长期站，含通知和跨年年会栏目；替换郑大2026年会单页，原11月7日会期已过。",
       "next_action": "周一、四核年会与专业委员会通知；普通活动仍按相关性/性质筛选，不自动全部采用。",
       "original_official_entry": "https://www5.zzu.edu.cn/sxy/info/1269/9243.htm"
+    },
+    {
+      "id": "conference:gdufe-economics-conferences",
+      "name": "广东财经大学经济学院通知公告与会议征文",
+      "category": "conferences",
+      "url": "https://gsjm.gdufe.edu.cn/3596/list1.htm",
+      "interval_days": 7,
+      "entry_type": "discovery",
+      "entry_status": "needs-screening",
+      "conference_role": "discovery",
+      "review_weekdays": [
+        "mon",
+        "thu"
+      ],
+      "daily_incremental": false,
+      "entry_checked_at": "2026-12-10T07:25:23.484212+08:00",
+      "entry_access_status": "response-received",
+      "entry_scope": "经济学院通知公告长期栏目，首屏14条含第十八届中国演化经济学年会征文；置顶11月4日项先于12月1日项，不按首屏日期推定完整覆盖；当前仅首屏和当届原通知定向核验。",
+      "current_official_notice": "https://gsjm.gdufe.edu.cn/2026/1103/c3596a245004/page.htm",
+      "next_action": "周一、四核真实栏目和有线索的当届原文；开放或待核候选每日增量；未来年会承办变化时另核，不把本承办方栏目当全部历届统一入口。"
     }
   ],
   "editorial_registry_note": "连续编辑器使用editorial_sources作为检查身份；原分组保留发现线索与兼容，不作为另一份动态状态。期刊排名不由入口配置修改。"

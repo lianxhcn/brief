@@ -52,6 +52,16 @@ class WindowTests(unittest.TestCase):
         item=conference(deadline='2026-11-10', deadline_at='2026-11-10T23:59:00-05:00')
         self.assertTrue(conference_window(item,ASOF)['actionable'])
 
+    def test_exact_foreign_deadline_precedes_local_event_date_expiration(self):
+        for kind in ('submission','registration'):
+            with self.subTest(kind=kind):
+                item=conference(deadline_kind=kind,deadline='2026-11-10',event_date='2026-11-10',event_end_date='2026-11-10',
+                                deadline_at='2026-11-10T23:59:00-05:00')
+                self.assertTrue(conference_window(item,'2026-11-11T10:00:00+08:00')['actionable'])
+                self.assertFalse(conference_window(item,'2026-11-11T13:00:00+08:00')['actionable'])
+                item.pop('deadline_at')
+                self.assertFalse(conference_window(item,'2026-11-11T10:00:00+08:00')['actionable'])
+
     def test_same_day_official_current_open_evidence(self):
         item=conference(deadline='2026-11-11',deadline_open_verified_at='2026-11-11T09:59:00+08:00',
                         deadline_open_evidence_url='https://example.org/current-open')
@@ -82,8 +92,109 @@ class WindowTests(unittest.TestCase):
         self.assertEqual(conference_errors(item,ASOF),[])
         self.assertNotIn('published_date',item)
 
+    def test_partial_event_date_before_earliest_day_preserves_original(self):
+        for precision, deadline in [('month', '2027-03-31'), ('early-month', '2027-03-31'),
+                                    ('mid-month', '2027-04-10'), ('late-month', '2027-04-20')]:
+            with self.subTest(precision=precision):
+                item=conference(event_date='2027-04', event_date_precision=precision, deadline=deadline)
+                item.pop('event_end_date')
+                before=copy.deepcopy(item)
+                self.assertTrue(conference_window(item,'2026-12-10')['actionable'])
+                self.assertEqual(conference_errors(item,'2026-12-10'),[])
+                self.assertEqual(item,before)  # No guessed April day is written back.
+
+    def test_partial_event_date_uncertain_and_definitely_late_deadlines(self):
+        item=conference(event_date='2027-04',event_date_precision='late-month')
+        item.pop('event_end_date')
+        for day in ('2027-04-21','2027-04-25','2027-04-30'):
+            item['deadline']=day
+            self.assertIsNone(conference_window(item,'2026-12-10')['actionable'])
+        item['deadline']='2027-05-01'
+        self.assertFalse(conference_window(item,'2026-12-10')['actionable'])
+
+    def test_month_last_day_respects_calendar_and_expired_event(self):
+        item=conference(event_date='2028-02',event_date_precision='late-month',deadline='2028-02-29')
+        item.pop('event_end_date')
+        self.assertIsNone(conference_window(item,'2028-02-01')['actionable'])
+        item['deadline']='2028-03-01'
+        self.assertFalse(conference_window(item,'2028-02-01')['actionable'])
+        item['deadline']='2028-02-20'
+        self.assertFalse(conference_window(item,'2028-03-01')['actionable'])
+
+    def test_unknown_or_incompatible_partial_precision_is_not_actionable(self):
+        for value, precision in [('2027-04',None), ('2027-04','unknown'), ('2027-04','day'),
+                                 ('2027-04-25','late-month'), ('2027-13','month'),
+                                 ('2027-4','month'), ('unknown','month')]:
+            with self.subTest(value=value,precision=precision):
+                item=conference(event_date=value,event_date_precision=precision)
+                item.pop('event_end_date')
+                self.assertIsNone(conference_window(item,'2026-12-10')['actionable'])
+
+    def test_partial_event_registration_end_and_uncertain_order(self):
+        item=conference(event_date='2027-04-01',event_end_date='2027-04',
+                        event_end_date_precision='late-month',deadline_kind='registration',deadline='2027-04-20')
+        self.assertTrue(conference_window(item,'2026-12-10')['actionable'])
+        item['deadline']='2027-04-21'
+        self.assertIsNone(conference_window(item,'2026-12-10')['actionable'])
+        item['deadline']='2027-05-01'
+        self.assertFalse(conference_window(item,'2026-12-10')['actionable'])
+        item.update(event_date='2027-04',event_date_precision='late-month',event_end_date='2027-04-25',
+                    event_end_date_precision='day',deadline='2027-03-15')
+        self.assertIsNone(conference_window(item,'2026-12-10')['actionable'])
+        item.update(event_end_date='2027-04',event_end_date_precision='month')
+        self.assertIsNone(conference_window(item,'2026-12-10')['actionable'])
+
+    def test_partial_end_precision_alias_conflict_cannot_choose_later_bound(self):
+        item=conference(event_date='2027-04-01',event_end_date='2027-04',event_end_date_precision='late-month',
+                        deadline_kind='registration',deadline='2027-04-20')
+        self.assertTrue(conference_window(item,'2026-12-10')['actionable'])
+        item['event_end_precision']='late-month'
+        self.assertTrue(conference_window(item,'2026-12-10')['actionable'])
+        item['event_end_precision']='early-month'
+        self.assertIsNone(conference_window(item,'2026-12-10')['actionable'])
+        item['event_end_date_precision']=''
+        self.assertFalse(conference_window(item,'2026-12-10')['actionable'])
+
+    def test_partial_event_does_not_bypass_same_day_or_duplicate_guards(self):
+        item=conference(event_date='2027-04',event_date_precision='late-month',deadline='2026-12-10')
+        item.pop('event_end_date')
+        self.assertIsNone(conference_window(item,'2026-12-10T07:20:00+08:00')['actionable'])
+        item['deadline_at']='2026-12-10T18:00:00+08:00'
+        self.assertTrue(conference_window(item,'2026-12-10T07:20:00+08:00')['actionable'])
+        self.assertTrue(conference_publication_errors(item,[published(item,'2026-12-09')],'2026-12-10'))
+
 
 class RepeatTests(unittest.TestCase):
+    def test_precision_only_venue_change_requires_bound_actual_transition(self):
+        initial=conference(event_date='2027-04',event_date_precision='late-month')
+        initial.pop('event_end_date')
+        first=published(initial,'2026-11-01')
+        item=dict(initial,id='precision-change',previous_id=first['id'],event_date_precision='mid-month')
+        item['review']=dict(change_type='venue-change',announcement_url='https://example.org/notice',impact='会期改至4月中旬，需调整行程',
+                            change_evidence={'before':{'event_date_precision':'late-month'},'after':{'event_date_precision':'mid-month'}})
+        self.assertEqual(conference_publication_errors(item,[first],ASOF),[])
+        for changed in [dict(item,event_date_precision='late-month'),dict(item,previous_id='missing')]:
+            self.assertTrue(conference_publication_errors(changed,[first],ASOF))
+        wrong=copy.deepcopy(item);wrong['review']['change_evidence']['before']['event_date_precision']='early-month'
+        self.assertTrue(conference_publication_errors(wrong,[first],ASOF))
+        replay=dict(item,id='another-precision-id')
+        self.assertTrue(conference_publication_errors(replay,[first,published(item,'2026-11-10')],ASOF))
+
+    def test_precision_only_postponement_requires_exact_before_after(self):
+        initial=conference(event_date='2027-04',event_date_precision='mid-month',status='postponed')
+        initial.pop('event_end_date')
+        first=published(initial,'2026-11-01')
+        item=dict(initial,id='precision-postponement',previous_id=first['id'],event_date_precision='late-month')
+        item['review']=dict(change_type='postponement',announcement_url='https://example.org/delay',impact='4月中旬改至下旬，需调整行程',
+                            change_evidence={'before':{'event_date_precision':'mid-month'},'after':{'event_date_precision':'late-month'}})
+        self.assertEqual(conference_publication_errors(item,[first],ASOF),[])
+        for evidence in ['仅改写一段说明',{'before':{'event_date_precision':'early-month'},'after':{'event_date_precision':'late-month'}},
+                         {'before':{'event_date_precision':'mid-month'},'after':{'event_date_precision':'month'}}]:
+            bad=copy.deepcopy(item);bad['review']['change_evidence']=evidence
+            self.assertTrue(conference_publication_errors(bad,[first],ASOF))
+        same=dict(item,event_date_precision='mid-month')
+        self.assertTrue(conference_publication_errors(same,[first],ASOF))
+
     def test_real_oct4_to_oct16_reminders(self):
         first=json.loads((ROOT/'content/issues/2026-10-04.json').read_text(encoding='utf-8'))
         later=json.loads((ROOT/'content/issues/2026-10-16.json').read_text(encoding='utf-8'))

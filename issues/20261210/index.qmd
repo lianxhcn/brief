@@ -1,0 +1,185 @@
+---
+title: "连享会 · 快讯 | 2026.12.10"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### 面板 VAR、协整与截面相关：xtpvarcoint 命令详解 {#post-2031}
+
+以 Grunfeld 数据串联单位根、协整秩与面板 VAR/VECM 分析，解释稳定性和截面相关等判断。作者针对 <code>xtpvarcoint</code> 1.0.1 报告脉冲响应与方差分解子命令的缺陷，提供沿用简化式口径的修复代码，并说明结构识别、自助推断及结构突变选项的限制。使用相关输出时应对照文中版本和计算口径。
+
+标签：<a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%20VAR&amp;show-results=1" title="全站搜索：面板 VAR">面板 VAR</a> · <a class="tag-link" href="?q=%E5%8D%8F%E6%95%B4&amp;show-results=1" title="全站搜索：协整">协整</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>
+
+<a href="https://www.lianxh.cn/details/2031.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### 深度学习中的数据增强技术 {#post-2032}
+
+围绕图像、中文文本和不平衡表格数据，介绍规则型、学习型及生成式增强，并给出 torchvision、jieba 与 SMOTE 示例。重点是确认变换是否保持标签和经济含义、先划分数据再处理训练集，并在原始分布上评估；增强样本不能当作新增独立信息，示例表现也不能直接外推。
+
+标签：<a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%A2%9E%E5%BC%BA&amp;show-results=1" title="全站搜索：数据增强">数据增强</a> · <a class="tag-link" href="?q=SMOTE&amp;show-results=1" title="全站搜索：SMOTE">SMOTE</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：模型评估">模型评估</a>
+
+<a href="https://www.lianxh.cn/details/2032.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### 想学贝叶斯，先读哪本书？ {#post-2033}
+
+把贝叶斯学习分为建立直觉、掌握计算、应用建模和理论进阶四个台阶，比较代表性书目的基础要求、内容侧重与适用读者，再按不同背景组合阅读路线。适合先辨认自己缺的是概念、计算、软件还是理论；通俗阅读不能替代建模训练，领域研究还需补充专门资料。
+
+标签：<a class="tag-link" href="?q=%E8%B4%9D%E5%8F%B6%E6%96%AF%E7%BB%9F%E8%AE%A1&amp;show-results=1" title="全站搜索：贝叶斯统计">贝叶斯统计</a> · <a class="tag-link" href="?q=%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF&amp;show-results=1" title="全站搜索：学习路线">学习路线</a> · <a class="tag-link" href="?q=%E4%B9%A6%E5%8D%95&amp;show-results=1" title="全站搜索：书单">书单</a>
+
+<a href="https://www.lianxh.cn/details/2033.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 企业披露的变化，怎样区分经营事件与披露选择？ {#paper-10-1287-mnsc-2024-06088}
+
+<p class="myapa">Bochkay, K., Chychyla, R., Joffre, A., &amp; Krupa, J. (2026). Capturing firm economic events. Management Science. <a href="https://doi.org/10.1287/mnsc.2024.06088" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Capturing%20firm%20economic%20events" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+企业披露的变化既可能来自披露决策，也可能反映经营与治理事件。文章以事件驱动型 8-K 条目的出现频率构造动态企业事件指标，并研究其与未来经营表现、市场不确定性及披露变化的关系。它提供区分企业变化与披露选择的度量；加入这一指标不能自动消除内生性或保证因果识别。
+
+标签：<a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E4%BA%8B%E4%BB%B6&amp;show-results=1" title="全站搜索：企业事件">企业事件</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：信息披露">信息披露</a> · <a class="tag-link" href="?q=8-K&amp;show-results=1" title="全站搜索：8-K">8-K</a>
+
+<small>来源日期：2026-12-07</small>
+
+
+
+:::
+
+### 会议征稿
+
+::: {.brief-entry}
+
+#### 第十八届中国演化经济学年会：人工智能时代经济学的范式转变 {#conference-china-evolutionary-economics-18-2027}
+
+**投稿截止：2027-03-15**
+
+会议：2027-04 至 2027-04 · 中国广州；具体会场未列
+
+费用：通知未列投稿费、注册费及食宿安排。
+
+第十八届中国演化经济学年会拟于 2027 年 4 月下旬在广州举行，由年会秘书处发起、广东财经大学经济学院主办，面向全国高校和研究机构的专家学者及师生征文。议题包括生成式 AI 时代的知识演化与企业惯例、数字创新生态、产业演化及演化宏观经济学等。论文不少于 1 万字，附中英文摘要 (500 字左右) 和关键词；请于 2027 年 3 月 15 日前将全文发送至 yhjjxnh@sina.com，邮件标题注明“演化经济学年会+姓名+学校+手机号”。入选论文作者将获邀参会。通知未列具体会日、会场、费用及食宿安排。
+
+标签：<a class="tag-link" href="?q=%E6%BC%94%E5%8C%96%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：演化经济学">演化经济学</a> · <a class="tag-link" href="?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&amp;show-results=1" title="全站搜索：人工智能">人工智能</a> · <a class="tag-link" href="?q=%E4%BC%9A%E8%AE%AE%E5%BE%81%E7%A8%BF&amp;show-results=1" title="全站搜索：会议征稿">会议征稿</a>
+
+<a href="https://gsjm.gdufe.edu.cn/2026/1103/c3596a245004/page.htm" target="_blank" rel="noopener noreferrer">官方通知</a>
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 金融投机怎样影响实体投资？ {#paper-10-1093-restud-rdag133}
+
+<p class="myapa">Li, T. &amp; Loewenstein, M. (2026). Does speculation in financial markets have real effects? Review of Economic Studies (forthcoming). <a href="https://doi.org/10.1093/restud/rdag133" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Does%20speculation%20in%20financial%20markets%20have%20real%20effects%3F" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+投资者即使对与生产率无关的风险存在分歧，也可能通过金融交易影响实体投资。文章在递归偏好和分段线性凸调整成本的生产经济中研究这种传导，区分投资调整较平滑与较粘滞的均衡阶段。影响方向依赖跨期替代弹性等条件，不能概括成投机必然增加或减少投资。
+
+标签：<a class="tag-link" href="?q=%E5%BC%82%E8%B4%A8%E4%BF%A1%E5%BF%B5&amp;show-results=1" title="全站搜索：异质信念">异质信念</a> · <a class="tag-link" href="?q=%E5%AE%9E%E4%BD%93%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：实体投资">实体投资</a> · <a class="tag-link" href="?q=%E8%B0%83%E6%95%B4%E6%88%90%E6%9C%AC&amp;show-results=1" title="全站搜索：调整成本">调整成本</a>
+
+<small>来源日期：2026-12-08</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 数字货币怎样影响家庭的银行选择？ {#paper-10-1287-mnsc-2025-02581}
+
+<p class="myapa">Li, J., Usher, A., &amp; Zhu, Y. (2026). Central bank digital currency and banking choices. Management Science. <a href="https://doi.org/10.1287/mnsc.2025.02581" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Central%20bank%20digital%20currency%20and%20banking%20choices" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+央行数字货币会在多大程度上替代银行存款，不只取决于利率。文章建立并估计家庭银行选择的结构模型，研究与银行金融产品的互操作性、线下服务网点和持有上限如何影响采用、存款替代及不同家庭的福利。政策比较来自特定模型及其估计，不能直接当作任一地区推出数字货币后的实际效果。
+
+标签：<a class="tag-link" href="?q=%E5%A4%AE%E8%A1%8C%E6%95%B0%E5%AD%97%E8%B4%A7%E5%B8%81&amp;show-results=1" title="全站搜索：央行数字货币">央行数字货币</a> · <a class="tag-link" href="?q=%E9%93%B6%E8%A1%8C%E5%AD%98%E6%AC%BE&amp;show-results=1" title="全站搜索：银行存款">银行存款</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a>
+
+<small>来源日期：2026-12-03</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 跨团队交流工作难题，怎样促进经验学习？ {#paper-10-1287-orsc-2024-19962}
+
+<p class="myapa">Sting, F. J., Heinz, M., Schleef, J., &amp; Schlickel, M. (2026). How experiential variety fuels coactive vicarious learning: An RCT with across-unit practice exchanges among kitchen planning employees. Organization Science. <a href="https://doi.org/10.1287/orsc.2024.19962" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=How%20experiential%20variety%20fuels%20coactive%20vicarious%20learning%3A%20An%20RCT%20with%20across-unit%20practice%20exchanges%20among%20kitchen%20planning%20employees" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+不同团队经常遇到的难题并不相同，交流具体处理做法可能带来新的学习机会。文章在一家定制厨房生产企业开展随机实验，组织员工定期与其他单元的同事交流设计问题，并考察工作质量及交流双方经验差异的作用。随机安排支持评估这项交流干预；经验差异的调节关系和对其他组织的适用性仍需分别判断。
+
+标签：<a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：随机实验">随机实验</a> · <a class="tag-link" href="?q=%E8%B7%A8%E5%9B%A2%E9%98%9F%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：跨团队学习">跨团队学习</a> · <a class="tag-link" href="?q=%E7%BB%8F%E9%AA%8C%E5%B7%AE%E5%BC%82&amp;show-results=1" title="全站搜索：经验差异">经验差异</a>
+
+<small>来源日期：2026-12-08</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 二元响应面板模型，怎样检验设定是否合理？ {#paper-arxiv-2612-12378}
+
+<p class="myapa">Bei, X., Chesher, A., &amp; Rosen, A. M. (2026). Specification tests for binary response panel models. arXiv. <a href="https://arxiv.org/abs/2612.12378v1" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2612.12378.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=Specification%20tests%20for%20binary%20response%20panel%20models" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+二元响应面板中的固定效应可以与解释变量相关，但模型仍有可检验的限制。文章将线性概率模型和固定效应 logit 模型的可观测含义写成条件矩不等式，在原假设下一致的点估计处汇总违反限制的程度，并用 bootstrap 处理不等式映射可能不可微的问题。方法的渐近检验性质依赖模型和正则条件，不能据此排除所有设定错误。
+
+标签：<a class="tag-link" href="?q=%E4%BA%8C%E5%85%83%E5%93%8D%E5%BA%94%E9%9D%A2%E6%9D%BF&amp;show-results=1" title="全站搜索：二元响应面板">二元响应面板</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E8%AE%BE%E5%AE%9A%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：模型设定检验">模型设定检验</a> · <a class="tag-link" href="?q=%E6%9D%A1%E4%BB%B6%E7%9F%A9%E4%B8%8D%E7%AD%89%E5%BC%8F&amp;show-results=1" title="全站搜索：条件矩不等式">条件矩不等式</a>
+
+<small>来源日期：2026-12-08</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 双向固定效应分位数回归，怎样校正偶然参数偏误？ {#paper-arxiv-2611-35144}
+
+<p class="myapa">Chiang, H. D., Galvao, A. F., Wei, C. M., &amp; Wu, W. B. (2026). Two-way fixed-effects panel quantile regression. arXiv. <a href="https://arxiv.org/abs/2611.35144v1" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2611.35144.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=Two-way%20fixed-effects%20panel%20quantile%20regression" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+文章研究同时含个体和时间效应的面板分位数回归，推导两个维度带来的偶然参数偏误，并提出解析校正、随机拆分面板 jackknife 和方差估计。其推断建立在个体独立、样本维度增长及相应正则条件下，不能直接推广到任意横截面相关面板。
+
+标签：<a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E5%88%86%E4%BD%8D%E6%95%B0&amp;show-results=1" title="全站搜索：面板分位数">面板分位数</a> · <a class="tag-link" href="?q=%E5%9B%BA%E5%AE%9A%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：固定效应">固定效应</a> · <a class="tag-link" href="?q=%E5%81%8F%E8%AF%AF%E6%A0%A1%E6%AD%A3&amp;show-results=1" title="全站搜索：偏误校正">偏误校正</a>
+
+<small>来源日期：2026-11-25</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 机器学习生成的条件变量，怎样保留原有识别？ {#paper-arxiv-2611-38545}
+
+<p class="myapa">Yang, T. &amp; Kimoto, R. (2026). Identification preserving estimation with nonparametric/machine learning generated conditioning variables. arXiv. <a href="https://arxiv.org/abs/2611.38545v1" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2611.38545.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=Identification%20preserving%20estimation%20with%20nonparametric%2Fmachine%20learning%20generated%20conditioning%20variables" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+在一些条件矩模型中，第一阶段生成的变量会同时进入残差和条件集合。文章用核准则与正交得分处理两处第一阶段误差，提出交叉拟合估计、带宽选择和 Hausman 检验。它关注保留条件矩识别这一问题，推断仍须满足核、第一阶段误差和正则条件。
+
+标签：<a class="tag-link" href="?q=%E6%9D%A1%E4%BB%B6%E7%9F%A9&amp;show-results=1" title="全站搜索：条件矩">条件矩</a> · <a class="tag-link" href="?q=%E7%94%9F%E6%88%90%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：生成变量">生成变量</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：双重机器学习">双重机器学习</a>
+
+<small>来源日期：2026-11-28</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

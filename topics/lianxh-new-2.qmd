@@ -8,9 +8,33 @@ title: "新推文 · 第 2 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new.html">上一页</a><span aria-current="page">第 2 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-3.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new.html">上一页</a><span aria-current="page">第 2 / 13 页 · 共 125 条</span><a rel="next" href="lianxh-new-3.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>Stata：连续处理强度下的线性设定检验——`yatchew_test`</h3>
+
+<p class="catalog-meta">期次日期：2026-12-06</p>
+<p>介绍 yatchew_test 的排序差分思想，用于检验连续处理变量条件期望函数的线性设定，并讨论异方差稳健版本。文章用含二次项的模拟数据说明图形、线性和多项式检验的关系，提醒检验力与未拒绝结果的解释边界，不能把未拒绝直接当作线性设定正确的证明。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E5%87%BD%E6%95%B0%E5%BD%A2%E5%BC%8F%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：函数形式检验">函数形式检验</a> · <a class="tag-link" href="?q=%E8%BF%9E%E7%BB%AD%E5%A4%84%E7%90%86&amp;show-results=1" title="全站搜索：连续处理">连续处理</a></p>
+<p class="catalog-actions"><a href="../issues/20261206/#post-2026">查看本期</a><a href="https://www.lianxh.cn/details/2026.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>Stata：从 do-file 自动精简数据集——onlyuseful</h3>
+
+<p class="catalog-meta">期次日期：2026-12-06</p>
+<p>介绍 onlyuseful 通过 PowerShell 文本匹配分析 do-file，生成变量保留脚本，并可在批处理模式导出精简数据集。文章演示 dry run 与 newdta()，说明通配符、变量缩写、注释和衍生变量的识别限制；自动匹配后仍需核对实际分析所需变量。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E6%95%B4%E7%90%86&amp;show-results=1" title="全站搜索：数据整理">数据整理</a> · <a class="tag-link" href="?q=%E5%8F%98%E9%87%8F%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：变量管理">变量管理</a></p>
+<p class="catalog-actions"><a href="../issues/20261206/#post-2025">查看本期</a><a href="https://www.lianxh.cn/details/2025.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>如何搭建团队的 AI 提示词库：集中管理、模板复用与持续维护</h3>
+
+<p class="catalog-meta">期次日期：2026-12-05</p>
+<p>围绕集中管理、检索、模板复用和持续维护介绍团队提示词库，给出权限、文件夹、标签、命名和模板示例。文章编译自实践指南，适合研究团队把常见任务的要求与质量审查留在可维护资料中，并按实际任务持续调整。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8F%90%E7%A4%BA%E8%AF%8D%E7%AE%A1%E7%90%86&amp;show-results=1" title="全站搜索：提示词管理">提示词管理</a> · <a class="tag-link" href="?q=%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C&amp;show-results=1" title="全站搜索：团队协作">团队协作</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
+<p class="catalog-actions"><a href="../issues/20261205/#post-2024">查看本期</a><a href="https://www.lianxh.cn/details/2024.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>StatsClaw：AI 协作的统计软件开发工作流</h3>
 
@@ -67,32 +91,8 @@ title: "新推文 · 第 2 页"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E7%BB%BC%E8%BF%B0&amp;show-results=1" title="全站搜索：文献综述">文献综述</a> · <a class="tag-link" href="?q=PDF%E9%98%85%E8%AF%BB&amp;show-results=1" title="全站搜索：PDF阅读">PDF阅读</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a></p>
 <p class="catalog-actions"><a href="../issues/20261202/#post-2017">查看本期</a><a href="https://www.lianxh.cn/details/2017.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>从双胞胎到天气冲击(2)：360 篇顶刊论文都用了哪些工具变量 (参考文献篇)</h3>
-
-<p class="catalog-meta">期次日期：2026-12-01</p>
-<p>提供工具变量设定清单的配套参考文献，分为近年方法论进展、六类新增文献及原有研究，方便沿工具变量类型追溯原始论文。可结合第一篇的设计清单，核对具体论文中工具变量的构造和排他性约束论证。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E6%A3%80%E7%B4%A2&amp;show-results=1" title="全站搜索：文献检索">文献检索</a> · <a class="tag-link" href="?q=%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE&amp;show-results=1" title="全站搜索：参考文献">参考文献</a></p>
-<p class="catalog-actions"><a href="../issues/20261201/#post-2015">查看本期</a><a href="https://www.lianxh.cn/details/2015.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>从双胞胎到天气冲击(1)：360 篇顶刊论文都用了哪些工具变量</h3>
-
-<p class="catalog-meta">期次日期：2026-12-01</p>
-<p>按海拔与水体、兄弟姐妹、民族语言、宗教、天气和移民聚居区六类梳理常见工具变量设定，列出内生变量、结果变量和出处，并讨论排他性约束可能被违反的渠道。该清单适合寻找设计线索和反例，不能把既有论文使用过的变量直接当作合格工具。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E6%8E%92%E4%BB%96%E6%80%A7%E7%BA%A6%E6%9D%9F&amp;show-results=1" title="全站搜索：排他性约束">排他性约束</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：研究设计">研究设计</a></p>
-<p class="catalog-actions"><a href="../issues/20261201/#post-2014">查看本期</a><a href="https://www.lianxh.cn/details/2014.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>让豆包帮你配置运行环境：从照抄教程到对话驱动</h3>
-
-<p class="catalog-meta">期次日期：2026-11-30</p>
-<p>以 Python、Stata、TinyTeX 与 Quarto 环境为例，讲解对话驱动的本机核查、方案选择、安装验证和操作留痕，附可改写提示词。重点是先确认真实解释器和项目需求，再依据具体权限处理覆盖、删除及环境变量修改；文中操作结果属于作者机器。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE&amp;show-results=1" title="全站搜索：环境配置">环境配置</a> · <a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a></p>
-<p class="catalog-actions"><a href="../issues/20261130/#post-2013">查看本期</a><a href="https://www.lianxh.cn/details/2013.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new.html">上一页</a><span aria-current="page">第 2 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-3.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new.html">上一页</a><span aria-current="page">第 2 / 13 页 · 共 125 条</span><a rel="next" href="lianxh-new-3.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

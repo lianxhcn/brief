@@ -8,9 +8,33 @@ title: "新推文 · 第 3 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-2.html">上一页</a><span aria-current="page">第 3 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-4.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-2.html">上一页</a><span aria-current="page">第 3 / 13 页 · 共 125 条</span><a rel="next" href="lianxh-new-4.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>从双胞胎到天气冲击(2)：360 篇顶刊论文都用了哪些工具变量 (参考文献篇)</h3>
+
+<p class="catalog-meta">期次日期：2026-12-01</p>
+<p>提供工具变量设定清单的配套参考文献，分为近年方法论进展、六类新增文献及原有研究，方便沿工具变量类型追溯原始论文。可结合第一篇的设计清单，核对具体论文中工具变量的构造和排他性约束论证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E6%A3%80%E7%B4%A2&amp;show-results=1" title="全站搜索：文献检索">文献检索</a> · <a class="tag-link" href="?q=%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE&amp;show-results=1" title="全站搜索：参考文献">参考文献</a></p>
+<p class="catalog-actions"><a href="../issues/20261201/#post-2015">查看本期</a><a href="https://www.lianxh.cn/details/2015.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>从双胞胎到天气冲击(1)：360 篇顶刊论文都用了哪些工具变量</h3>
+
+<p class="catalog-meta">期次日期：2026-12-01</p>
+<p>按海拔与水体、兄弟姐妹、民族语言、宗教、天气和移民聚居区六类梳理常见工具变量设定，列出内生变量、结果变量和出处，并讨论排他性约束可能被违反的渠道。该清单适合寻找设计线索和反例，不能把既有论文使用过的变量直接当作合格工具。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E6%8E%92%E4%BB%96%E6%80%A7%E7%BA%A6%E6%9D%9F&amp;show-results=1" title="全站搜索：排他性约束">排他性约束</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：研究设计">研究设计</a></p>
+<p class="catalog-actions"><a href="../issues/20261201/#post-2014">查看本期</a><a href="https://www.lianxh.cn/details/2014.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>让豆包帮你配置运行环境：从照抄教程到对话驱动</h3>
+
+<p class="catalog-meta">期次日期：2026-11-30</p>
+<p>以 Python、Stata、TinyTeX 与 Quarto 环境为例，讲解对话驱动的本机核查、方案选择、安装验证和操作留痕，附可改写提示词。重点是先确认真实解释器和项目需求，再依据具体权限处理覆盖、删除及环境变量修改；文中操作结果属于作者机器。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE&amp;show-results=1" title="全站搜索：环境配置">环境配置</a> · <a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a></p>
+<p class="catalog-actions"><a href="../issues/20261130/#post-2013">查看本期</a><a href="https://www.lianxh.cn/details/2013.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>你需要囤那么多 skill 吗？</h3>
 
@@ -67,32 +91,8 @@ title: "新推文 · 第 3 页"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
 <p class="catalog-actions"><a href="../issues/20261127/#post-2006">查看本期</a><a href="https://www.lianxh.cn/details/2006.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>三重差分 (DDD) 之四：交错处理下的估计</h3>
-
-<p class="catalog-meta">期次日期：2026-11-26</p>
-<p>介绍交错处理下 DDD 可能混入的错误比较，梳理 clean placebo、插补、回归调整、逆概率加权、双重稳健及堆叠方案。读者可据具体处理时点和可用对照选择方法，同时保持对目标参数与比较组的说明。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
-<p class="catalog-actions"><a href="../issues/20261126/#post-2004">查看本期</a><a href="https://www.lianxh.cn/details/2004.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>Handoff：如何让 AI Agent 写好交接记录？</h3>
-
-<p class="catalog-meta">期次日期：2026-11-26</p>
-<p>以跨会话和跨设备接续研究项目为场景，说明何时写 Handoff、怎样记录目标、已确认决定、实际进度、证据与下一步，并附提示词。适合在数据分析项目中保护版本关系和未完成事项，接续时仍需核对现有文件与真实运行状态。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
-<p class="catalog-actions"><a href="../issues/20261126/#post-2005">查看本期</a><a href="https://www.lianxh.cn/details/2005.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>三重差分 (DDD) 之二：什么时候会失效</h3>
-
-<p class="catalog-meta">期次日期：2026-11-25</p>
-<p>围绕差分平行趋势、分组污染和交错处理，解释 DDD 何时不能消除研究中的偏差，并给出相应诊断思路。增加一个差分维度并不会自动加强识别，必须结合政策实施、人群定义和比较组的实际变化论证。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
-<p class="catalog-actions"><a href="../issues/20261125/#post-2002">查看本期</a><a href="https://www.lianxh.cn/details/2002.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-2.html">上一页</a><span aria-current="page">第 3 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-4.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-2.html">上一页</a><span aria-current="page">第 3 / 13 页 · 共 125 条</span><a rel="next" href="lianxh-new-4.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

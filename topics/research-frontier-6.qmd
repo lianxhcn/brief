@@ -8,9 +8,65 @@ title: "新论文 · 第 6 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-5.html">上一页</a><span aria-current="page">第 6 / 69 页 · 共 690 条</span><a rel="next" href="research-frontier-7.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-5.html">上一页</a><span aria-current="page">第 6 / 70 页 · 共 697 条</span><a rel="next" href="research-frontier-7.html">下一页</a><a href="research-frontier-70.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>生成式 AI 扩大创意市场，也会挤出原有创作者吗？</h3>
+<p class="catalog-citation">Goldberg, S. G.; Lam, H. T. (2026). Generative AI and creative goods: Market expansion, crowd-out, and copyright. QJE.</p><p class="catalog-meta">发表日期：2026-11-24</p>
+<p class="catalog-meta">期次日期：2026-11-24</p>
+<p>图片交易平台允许带标签的 AI 生成图片进入部分市场，为研究技术进入后的供需变化提供了情境。文章利用这一政策差异作双重差分分析，并用图像嵌入考察质量与产品特征。研究把市场扩张、非 AI 创作者受到的挤出以及差异化反应放在一起讨论；结果来自特定平台，质量指标也是模型构造的销售概率。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%94%9F%E6%88%90%E5%BC%8FAI&amp;show-results=1" title="全站搜索：生成式AI">生成式AI</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a> · <a class="tag-link" href="?q=%E5%88%9B%E6%84%8F%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：创意市场">创意市场</a></p>
+<p class="catalog-actions"><a href="../issues/20261124/#paper-10-1093-qje-qjag058">查看本期</a><a href="https://doi.org/10.1093/qje/qjag058" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>深度切点投资组合怎样整合多市场信号？</h3>
+<p class="catalog-citation">Feng, G. et al. (2026). Deep tangency portfolio. Management Science.</p><p class="catalog-meta">发表日期：2026-11-23</p>
+<p class="catalog-meta">期次日期：2026-11-24</p>
+<p>文章以夏普比率最大化为目标，将高维企业与证券特征形成的深度多空因子加入基准因子，直接学习切点投资组合权重。它在美国公司债应用中讨论非线性、多市场信息的增量价值。样本外表现依赖样本划分和投资实施条件，不能据此承诺未来收益。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：深度学习">深度学习</a> · <a class="tag-link" href="?q=%E6%8A%95%E8%B5%84%E7%BB%84%E5%90%88&amp;show-results=1" title="全站搜索：投资组合">投资组合</a> · <a class="tag-link" href="?q=%E5%85%AC%E5%8F%B8%E5%80%BA&amp;show-results=1" title="全站搜索：公司债">公司债</a></p>
+<p class="catalog-actions"><a href="../issues/20261124/#paper-10-1287-mnsc-2023-03136">查看本期</a><a href="https://doi.org/10.1287/mnsc.2023.03136" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>挑选预测评分后，还能控制错误发现率吗？</h3>
+<p class="catalog-citation">Bai, T.; Jin, Y. (2026). Optimized conformal selection: Powerful selective inference after data-dependent score construction. Journal of the Royal Statistical Society Series B: Statistical Methodology.</p><p class="catalog-meta">发表日期：2026-11-24</p>
+<p class="catalog-meta">期次日期：2026-11-24</p>
+<p>利用预测评分筛选尚无标签的对象时，先用数据挑模型、再用同一数据检验，可能破坏原有误差控制。文章提出 OptCS，在明确的置换对称条件下，允许评分选择或训练与后续共形筛选结合，并提供几类不同数据复用方案。读者可据此思考模型优化与选择后推断的关系；有限样本保证依赖论文给定的条件和构造。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%85%B1%E5%BD%A2%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：共形推断">共形推断</a> · <a class="tag-link" href="?q=%E5%A4%9A%E9%87%8D%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：多重检验">多重检验</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E9%80%89%E6%8B%A9&amp;show-results=1" title="全站搜索：模型选择">模型选择</a></p>
+<p class="catalog-actions"><a href="../issues/20261124/#paper-10-1093-jrsssb-qkag139">查看本期</a><a href="https://doi.org/10.1093/jrsssb/qkag139" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>问卷选项顺序，会改变营商环境约束的排序吗？</h3>
+<p class="catalog-citation">Aga, G. A.; Jolevski, F. (2026). First impressions matter: Measuring and correcting position bias in business environment estimates. World Bank (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-20</p>
+<p class="catalog-meta">期次日期：2026-11-23</p>
+<p>企业最关心哪种营商障碍，可能受选项摆放顺序影响。工作论文利用企业调查中的随机选项顺序研究首位效应，并用经验贝叶斯稳定化的逆概率权重作修正，比较修正前后的障碍排序。它说明问卷展示方式也会影响政策诊断；修正是否适用仍需核对本地问卷随机化与回答机制。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B0%83%E6%9F%A5%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：调查设计">调查设计</a> · <a class="tag-link" href="?q=%E4%BD%8D%E7%BD%AE%E5%81%8F%E8%AF%AF&amp;show-results=1" title="全站搜索：位置偏误">位置偏误</a> · <a class="tag-link" href="?q=%E7%BB%8F%E9%AA%8C%E8%B4%9D%E5%8F%B6%E6%96%AF&amp;show-results=1" title="全站搜索：经验贝叶斯">经验贝叶斯</a></p>
+<p class="catalog-actions"><a href="../issues/20261123/#paper-wb-wps11506">查看本期</a><a href="https://documents.worldbank.org/curated/en/099117111202610172" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>训练样本有选择偏差，怎样学习决策规则？</h3>
+<p class="catalog-citation">Sahoo, R.; Lei, L.; Wager, S. (2026). Learning from a biased sample. Management Science.</p><p class="catalog-meta">发表日期：2026-11-23</p>
+<p class="catalog-meta">期次日期：2026-11-23</p>
+<p>训练样本与实际部署人群不一致时，最小化样本内损失未必得到稳健的规则。文章为可观测与不可观测因素共同影响的样本选择建立有界模型，用分布稳健优化最小化一组可能目标分布下的最坏风险。保证依赖所设定的偏差范围，不能消除对目标人群和敏感性参数的判断。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%A0%B7%E6%9C%AC%E9%80%89%E6%8B%A9&amp;show-results=1" title="全站搜索：样本选择">样本选择</a> · <a class="tag-link" href="?q=%E7%A8%B3%E5%81%A5%E4%BC%98%E5%8C%96&amp;show-results=1" title="全站搜索：稳健优化">稳健优化</a> · <a class="tag-link" href="?q=%E5%86%B3%E7%AD%96%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：决策学习">决策学习</a></p>
+<p class="catalog-actions"><a href="../issues/20261123/#paper-10-1287-mnsc-2024-08073">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.08073" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>网络数据怎样划分训练集和测试集？</h3>
+<p class="catalog-citation">Chakrabarty, S.; Sengupta, S.; Chen, Y. (2026). Network cross-validation and model selection via subsampling. Journal of the Royal Statistical Society Series B: Statistical Methodology.</p><p class="catalog-meta">发表日期：2026-11-20</p>
+<p class="catalog-meta">期次日期：2026-11-23</p>
+<p>网络中的节点与连边相互关联，普通随机划分未必适合验证网络模型。NETCROP 将网络分成带共享重叠部分的子网络，把子网络用于训练、跨子网络的节点对用于测试，为模型选择和参数调优提供划分方式。文章给出若干任务下的理论依据与数值例子；具体表现仍须结合网络结构和所选模型判断。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BD%91%E7%BB%9C%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：网络数据">网络数据</a> · <a class="tag-link" href="?q=%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81&amp;show-results=1" title="全站搜索：交叉验证">交叉验证</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E9%80%89%E6%8B%A9&amp;show-results=1" title="全站搜索：模型选择">模型选择</a></p>
+<p class="catalog-actions"><a href="../issues/20261123/#paper-10-1093-jrsssb-qkag142">查看本期</a><a href="https://doi.org/10.1093/jrsssb/qkag142" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>风险偏好与主观信念，如何一起影响选择？</h3>
+<p class="catalog-citation">Delavande, A.; Ganguli, J.; Mengel, F. (2026). Uncertainty Attitudes, Subjective Beliefs, and Decisions Under Uncertainty. Management Science.</p><p class="catalog-meta">发表日期：2026-11-10</p>
+<p class="catalog-meta">期次日期：2026-11-22</p>
+<p>同样面对不确定性，不同选择究竟来自偏好差异，还是对事件概率的判断不同？文章在面向一般人群的健康与金融决策调查实验中，同时收集风险与模糊态度、概率加权、损失厌恶及主观概率信念，用这些信息比较不确定性决策的结构模型。作者发现偏好与信念均有明显异质性；在部分情境中，结合来源相关概率加权的前景理论比主观期望效用更贴合数据。这里的比较依赖具体决策、信念分布与拟合标准，不能据此把某一模型视为普遍优胜者。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%BB%E8%A7%82%E4%BF%A1%E5%BF%B5&amp;show-results=1" title="全站搜索：主观信念">主观信念</a> · <a class="tag-link" href="?q=%E9%A3%8E%E9%99%A9%E5%81%8F%E5%A5%BD&amp;show-results=1" title="全站搜索：风险偏好">风险偏好</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261122/#paper-10-1287-mnsc-2024-06232">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.06232" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>长期分位处理效应：结合短期实验与长期观察数据</h3>
 <p class="catalog-citation">Liu, N. et al. (2026). Long-term quantile treatment effects with combined experimental and observational data. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-17</p>
@@ -35,64 +91,8 @@ title: "新论文 · 第 6 页"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BD%91%E7%BB%9C%E5%B9%B2%E6%89%B0&amp;show-results=1" title="全站搜索：网络干扰">网络干扰</a> · <a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E7%A9%BA%E9%97%B4%E8%87%AA%E5%9B%9E%E5%BD%92&amp;show-results=1" title="全站搜索：空间自回归">空间自回归</a></p>
 <p class="catalog-actions"><a href="../issues/20261122/#paper-arxiv-2611-25222">查看本期</a><a href="https://arxiv.org/abs/2611.25222v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>税务机关查看企业年报，会怎样关联跨国利润转移？</h3>
-<p class="catalog-citation">Chi, S. et al. (2026). The Effect of Non‐US Tax Authority Monitoring on Income Shifting by Affiliates of US Multinationals: Evidence From EDGAR Search Activity. CAR.</p><p class="catalog-meta">发表日期：2026-11-10</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>公开年报的访问记录，能否帮助研究跨国税务监管？文章利用外国税务机关下载美国跨国企业 SEC 年报的记录作为监控代理指标，区分子公司属地监控与整个企业集团面对的跨国监控。作者发现，单一属地监控与利润转移的关系并不稳定，而集团层面的合计监控与其他子公司的行为也有关联；这种关联随信息交换安排、披露细节与执法能力而不同。研究提供了利用公开信息访问痕迹研究监管的思路，但下载记录不等同于完整审计强度，相关关系也不能直接解释为普遍因果效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%88%A9%E6%B6%A6%E8%BD%AC%E7%A7%BB&amp;show-results=1" title="全站搜索：利润转移">利润转移</a> · <a class="tag-link" href="?q=%E7%A8%8E%E5%8A%A1%E7%9B%91%E6%8E%A7&amp;show-results=1" title="全站搜索：税务监控">税务监控</a> · <a class="tag-link" href="?q=%E5%85%AC%E5%BC%80%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：公开披露">公开披露</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-10-1111-1911-3846-70101">查看本期</a><a href="https://doi.org/10.1111/1911-3846.70101" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>相同企业放在不同国家，投资者为何给出不同评价？</h3>
-<p class="catalog-citation">Colonnelli, E. et al. (2026). How does capital flow to poor countries? Evidence from venture capital and private equity. NBER (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-16</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>文章用带有激励的调查实验，随机改变假设企业的特征、所在国与投资条款，研究风险投资和私募股权投资者如何评价贫穷国家的企业。作者报告，其他条件相近时，贫穷国家的机会得到的兴趣较少，而专注新兴市场的投资者这一差距较小；问卷还考察信息获取、国家风险管理和退出方式。实验对象是假设投资机会的评价，不能把问卷中的差异直接当作实际资本流量的变化或国家风险管理的因果效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B7%A8%E5%9B%BD%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：跨国投资">跨国投资</a> · <a class="tag-link" href="?q=%E5%9B%BD%E5%AE%B6%E9%A3%8E%E9%99%A9&amp;show-results=1" title="全站搜索：国家风险">国家风险</a> · <a class="tag-link" href="?q=%E8%B0%83%E6%9F%A5%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：调查实验">调查实验</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-nber-w36036">查看本期</a><a href="https://www.nber.org/papers/w36036" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>共同缩放概率，会怎样改变人们的风险选择？</h3>
-<p class="catalog-citation">McGranaghan, C. et al. (2026). Connecting Common Ratio and Common Consequence Preferences. JPE.</p><p class="catalog-meta">发表日期：2026-11-10</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>把两种彩票的获奖概率按同一比例缩小，或者给它们加入相同结果，人们是否还会保持原来的选择？共同比率效应与共同结果效应是偏离期望效用的两类经典现象。文章不把二者分开处理，而是在不同参数组合下考察它们如何共同出现，发现若干现有非期望效用模型难以解释的规律，并据此提出强调上行潜力的模型。它为比较风险选择模型提供了新的实验角度，但这些参数范围内的选择规律不等于对所有情境的统一解释。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%9C%9F%E6%9C%9B%E6%95%88%E7%94%A8&amp;show-results=1" title="全站搜索：期望效用">期望效用</a> · <a class="tag-link" href="?q=%E9%A3%8E%E9%99%A9%E5%81%8F%E5%A5%BD&amp;show-results=1" title="全站搜索：风险偏好">风险偏好</a> · <a class="tag-link" href="?q=%E8%A1%8C%E4%B8%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：行为实验">行为实验</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-10-1086-743896">查看本期</a><a href="https://doi.org/10.1086/743896" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>企业共用高管，会增加劳动力市场串谋吗？</h3>
-<p class="catalog-citation">Herrera-Caicedo, A.; Jeffers, J.; Prager, E. (2026). Collusion through Common Leadership. JPE.</p><p class="catalog-meta">发表日期：2026-11-11</p>
-<p class="catalog-meta">期次日期：2026-11-22</p>
-<p>两家企业共享董事或高管，除了影响治理，还可能怎样改变企业之间的竞争？文章把这种共同领导关系与解封的法院证据结合，观察劳动力市场中的串谋。作者报告，共同领导关系出现后，两家企业发生串谋的可能性上升，这一关系不能简单归结为产品市场或劳动力市场竞争距离更近。研究提示，共享领导人员也可能成为竞争政策需要关注的联系；证据来自特定法院材料和经验设计，不能据此认定所有交叉任职都会引发串谋。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%85%B1%E5%90%8C%E9%AB%98%E7%AE%A1&amp;show-results=1" title="全站搜索：共同高管">共同高管</a> · <a class="tag-link" href="?q=%E5%8A%B3%E5%8A%A8%E5%8A%9B%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：劳动力市场">劳动力市场</a> · <a class="tag-link" href="?q=%E5%8F%8D%E5%9E%84%E6%96%AD&amp;show-results=1" title="全站搜索：反垄断">反垄断</a></p>
-<p class="catalog-actions"><a href="../issues/20261122/#paper-10-1086-743900">查看本期</a><a href="https://doi.org/10.1086/743900" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>责任投资承诺，能否改善市场上的信息？</h3>
-<p class="catalog-citation">Agarwal, S. et al. (2026). Do Fund Managers’ Commitments to Responsible Investing Affect Private Information Acquisition, Information Environment, and Corporate Sustainability? Management Science.</p><p class="catalog-meta">发表日期：2026-11-16</p>
-<p class="catalog-meta">期次日期：2026-11-21</p>
-<p>基金承诺责任投资之后，除了调整持仓，还会怎样收集信息？文章考察基金经理的企业实地访问，发现作出联合国责任投资原则承诺之后，环境与社会议题相关调研增加，随后股票层面的分析师一致预测误差下降，受访企业的可持续实践也有改善。作者同时指出，这些访问给基金自身带来的投资价值有限。研究有助于区分私人收益与信息外部性；结论须结合承诺与访问的选择机制理解，不能直接外推为普遍政策效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B4%A3%E4%BB%BB%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：责任投资">责任投资</a> · <a class="tag-link" href="?q=%E5%AE%9E%E5%9C%B0%E8%B0%83%E7%A0%94&amp;show-results=1" title="全站搜索：实地调研">实地调研</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E7%8E%AF%E5%A2%83&amp;show-results=1" title="全站搜索：信息环境">信息环境</a></p>
-<p class="catalog-actions"><a href="../issues/20261121/#paper-10-1287-mnsc-2024-08443">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.08443" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>比较不同人群的 LATE，是否混入了服从者构成变化？</h3>
-<p class="catalog-citation">Huber, M.; Lee, Y.-Y. (2026). Informative local average treatment effects using propensity scores. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-18</p>
-<p class="catalog-meta">期次日期：2026-11-21</p>
-<p>不同协变量人群的局部平均处理效应出现差异，既可能来自效应异质性，也可能来自服从者构成变化。文章对感兴趣的协变量及二元工具变量两种取值下的处理倾向得分作条件化，固定驱动处理选择与服从的未观测区间；未被条件化的协变量构成仍可变化。估计结合交叉拟合、双重稳健得分与局部线性回归，并以 Job Corps 培训作说明。识别和点态推断仍需要条件 IV、支持域、欠平滑及正则条件，不能把它理解为对任意人群都可外推的平均效应。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E5%B1%80%E9%83%A8%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：局部处理效应">局部处理效应</a> · <a class="tag-link" href="?q=%E5%80%BE%E5%90%91%E5%BE%97%E5%88%86&amp;show-results=1" title="全站搜索：倾向得分">倾向得分</a></p>
-<p class="catalog-actions"><a href="../issues/20261121/#paper-arxiv-2611-25253">查看本期</a><a href="https://arxiv.org/abs/2611.25253v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>样本看得更多，为何反而觉得风险更大？</h3>
-<p class="catalog-citation">Liu, T.; Scheibehenne, B. (2026). Sample Range as Subjective Variability and Implications for Experience-Based Decision Making. Management Science.</p><p class="catalog-meta">发表日期：2026-11-19</p>
-<p class="catalog-meta">期次日期：2026-11-21</p>
-<p>描述一组数的波动时，人们主要依赖方差，还是最小值与最大值之间的距离？文章通过四项行为实验，考察样本极差如何影响主观波动判断。总体分布相同、观察更多样本时，极差通常会增大，方差并没有同样的机械关系；参与者仍可能把更大的极差理解为更高风险，进而改变对不确定收益的评价。研究为经验学习、过度自信和风险沟通提供解释，但实验中的心理机制不能直接套用于所有金融或管理决策。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%A0%B7%E6%9C%AC%E6%9E%81%E5%B7%AE&amp;show-results=1" title="全站搜索：样本极差">样本极差</a> · <a class="tag-link" href="?q=%E9%A3%8E%E9%99%A9%E6%84%9F%E7%9F%A5&amp;show-results=1" title="全站搜索：风险感知">风险感知</a> · <a class="tag-link" href="?q=%E7%BB%8F%E9%AA%8C%E5%86%B3%E7%AD%96&amp;show-results=1" title="全站搜索：经验决策">经验决策</a></p>
-<p class="catalog-actions"><a href="../issues/20261121/#paper-10-1287-mnsc-2024-05050">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.05050" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-5.html">上一页</a><span aria-current="page">第 6 / 69 页 · 共 690 条</span><a rel="next" href="research-frontier-7.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-5.html">上一页</a><span aria-current="page">第 6 / 70 页 · 共 697 条</span><a rel="next" href="research-frontier-7.html">下一页</a><a href="research-frontier-70.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

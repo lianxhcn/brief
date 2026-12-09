@@ -8,9 +8,33 @@ title: "新推文 · 第 4 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-3.html">上一页</a><span aria-current="page">第 4 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-5.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-3.html">上一页</a><span aria-current="page">第 4 / 13 页 · 共 125 条</span><a rel="next" href="lianxh-new-5.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>三重差分 (DDD) 之四：交错处理下的估计</h3>
+
+<p class="catalog-meta">期次日期：2026-11-26</p>
+<p>介绍交错处理下 DDD 可能混入的错误比较，梳理 clean placebo、插补、回归调整、逆概率加权、双重稳健及堆叠方案。读者可据具体处理时点和可用对照选择方法，同时保持对目标参数与比较组的说明。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261126/#post-2004">查看本期</a><a href="https://www.lianxh.cn/details/2004.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>Handoff：如何让 AI Agent 写好交接记录？</h3>
+
+<p class="catalog-meta">期次日期：2026-11-26</p>
+<p>以跨会话和跨设备接续研究项目为场景，说明何时写 Handoff、怎样记录目标、已确认决定、实际进度、证据与下一步，并附提示词。适合在数据分析项目中保护版本关系和未完成事项，接续时仍需核对现有文件与真实运行状态。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
+<p class="catalog-actions"><a href="../issues/20261126/#post-2005">查看本期</a><a href="https://www.lianxh.cn/details/2005.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>三重差分 (DDD) 之二：什么时候会失效</h3>
+
+<p class="catalog-meta">期次日期：2026-11-25</p>
+<p>围绕差分平行趋势、分组污染和交错处理，解释 DDD 何时不能消除研究中的偏差，并给出相应诊断思路。增加一个差分维度并不会自动加强识别，必须结合政策实施、人群定义和比较组的实际变化论证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261125/#post-2002">查看本期</a><a href="https://www.lianxh.cn/details/2002.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>三重差分 (DDD) 之三：Stata 实现与结果呈现</h3>
 
@@ -67,32 +91,8 @@ title: "新推文 · 第 4 页"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8B%9B%E8%81%98%E6%96%87%E6%9C%AC&amp;show-results=1" title="全站搜索：招聘文本">招聘文本</a> · <a class="tag-link" href="?q=%E4%BB%BB%E5%8A%A1%E8%AF%8D%E8%A1%A8&amp;show-results=1" title="全站搜索：任务词表">任务词表</a> · <a class="tag-link" href="?q=AI%E6%9A%B4%E9%9C%B2%E5%BA%A6&amp;show-results=1" title="全站搜索：AI暴露度">AI暴露度</a></p>
 <p class="catalog-actions"><a href="../issues/20261116/#lianxh-1993">查看本期</a><a href="https://www.lianxh.cn/details/1993.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>机器学习中的距离：从几何直觉到常见模型</h3>
-
-<p class="catalog-meta">期次日期：2026-11-14</p>
-<p>文章从同一组二维教学点出发，比较欧氏、曼哈顿与切比雪夫距离，再用范数把距离、残差损失和系数惩罚联系起来。它区分特征缩放与向量归一化，并解释 KNN 的邻居选择、KMeans 的平方距离目标及线性 SVM 的间隔。选择距离要联系变量单位、特征表示和任务；训练数据的缩放参数应在训练折内拟合，不能把几何直觉直接当作模型效果保证。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E8%B7%9D%E7%A6%BB%E4%B8%8E%E8%8C%83%E6%95%B0&amp;show-results=1" title="全站搜索：距离与范数">距离与范数</a> · <a class="tag-link" href="?q=%E7%89%B9%E5%BE%81%E7%BC%A9%E6%94%BE&amp;show-results=1" title="全站搜索：特征缩放">特征缩放</a> · <a class="tag-link" href="?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：机器学习">机器学习</a></p>
-<p class="catalog-actions"><a href="../issues/20261114/#lianxh-1991">查看本期</a><a href="https://www.lianxh.cn/details/1991.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>文本分类与标注：Laya 与 Jev 两类决策模型怎么选？</h3>
-
-<p class="catalog-meta">期次日期：2026-11-14</p>
-<p>文章围绕年报与财经新闻的文本分类，比较本地部署的 Laya 与通过 API 使用的 Jev，讨论类别设定、概率校准、长文切分、微调和独立测试。读者可据此安排人工标注、训练与检验的分工，再比较本地算力维护和 API 数据传输的成本。作者的演示结果不能直接迁移为自己中文任务的准确率；标注质量、样本划分与部署条件仍须另行评估。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E6%A0%87%E6%B3%A8&amp;show-results=1" title="全站搜索：文本标注">文本标注</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E5%BE%AE%E8%B0%83&amp;show-results=1" title="全站搜索：模型微调">模型微调</a> · <a class="tag-link" href="?q=%E6%A6%82%E7%8E%87%E6%A0%A1%E5%87%86&amp;show-results=1" title="全站搜索：概率校准">概率校准</a></p>
-<p class="catalog-actions"><a href="../issues/20261114/#lianxh-1992">查看本期</a><a href="https://www.lianxh.cn/details/1992.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>用 Astra 建一条产线：一句话要求怎样变成每分钟 12 个红瓶</h3>
-
-<p class="catalog-meta">期次日期：2026-11-11</p>
-<p>文章以 Astra 在《异星工厂》中建设产线的协作记录，说明怎样把目标拆成配比与资源约束、安排脚本执行、根据物流故障修改方案，再把错误加入验收断言，并提供科研小任务的说明卡。案例有预置资料、操作接口、模组及人持续参与，结果仅支持作者所述短时测试；模型版本、起始库存与各工具贡献未分离，不能由此推断长期稳定性、通用智能层级或科研任务效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%20Agent&amp;show-results=1" title="全站搜索：AI Agent">AI Agent</a> · <a class="tag-link" href="?q=%E4%BB%BB%E5%8A%A1%E5%88%86%E8%A7%A3&amp;show-results=1" title="全站搜索：任务分解">任务分解</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%9C%E9%AA%8C%E6%94%B6&amp;show-results=1" title="全站搜索：结果验收">结果验收</a></p>
-<p class="catalog-actions"><a href="../issues/20261111/#lianxh-1990">查看本期</a><a href="https://www.lianxh.cn/details/1990.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-3.html">上一页</a><span aria-current="page">第 4 / 13 页 · 共 122 条</span><a rel="next" href="lianxh-new-5.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="lianxh-new.html">首页</a><a rel="prev" href="lianxh-new-3.html">上一页</a><span aria-current="page">第 4 / 13 页 · 共 125 条</span><a rel="next" href="lianxh-new-5.html">下一页</a><a href="lianxh-new-13.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

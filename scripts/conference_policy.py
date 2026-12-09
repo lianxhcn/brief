@@ -1,5 +1,6 @@
 """Pure conference windows and publication occurrence checks; no I/O or proof creation."""
 from datetime import date, datetime, timedelta, timezone
+from calendar import monthrange
 from urllib.parse import urlsplit
 import json
 import unicodedata
@@ -20,6 +21,22 @@ def _moment(value):
     if moment.tzinfo is None:
         raise ValueError('timezone missing')
     return moment.astimezone(CST)
+
+
+def _event_bounds(value, precision=None):
+    """Calendar bounds for ordering only; never substitute a guessed event day."""
+    if precision in (None, 'day'):
+        day = _day(value)
+        return day, day
+    if precision not in {'month', 'early-month', 'mid-month', 'late-month'}:
+        raise ValueError('unknown event date precision')
+    if not isinstance(value, str) or len(value) != 7:
+        raise ValueError('month precision requires YYYY-MM')
+    first = date.fromisoformat(value + '-01')
+    last = monthrange(first.year, first.month)[1]
+    low, high = {'month': (1, last), 'early-month': (1, 10),
+                 'mid-month': (11, 20), 'late-month': (21, last)}[precision]
+    return first.replace(day=low), first.replace(day=high)
 
 
 def _url(value):
@@ -66,10 +83,25 @@ def conference_window(item, as_of):
         if item.get('status') != 'open':
             result['status'] = 'unknown-open-status'
             return result
-        event = _day(item['event_date'])
-        last_event = _day(item.get('event_end_date') or item.get('event_end') or item['event_date'])
-        if last_event < event or deadline > (last_event if kind == 'registration' else event):
+        event_low, event_high = _event_bounds(item['event_date'], item.get('event_date_precision'))
+        end = item.get('event_end_date') or item.get('event_end')
+        if end:
+            if (item.get('event_end_date_precision') and item.get('event_end_precision')
+                    and item['event_end_date_precision'] != item['event_end_precision']):
+                raise ValueError('conflicting event end precision aliases')
+            end_precision = item.get('event_end_date_precision') or item.get('event_end_precision')
+            if end == item['event_date'] and end_precision is None:
+                end_precision = item.get('event_date_precision')
+            end_low, end_high = _event_bounds(end, end_precision)
+        else:
+            end_low, end_high = event_low, event_high
+        limit_low, limit_high = (end_low, end_high) if kind == 'registration' else (event_low, event_high)
+        if end_high < event_low or deadline > limit_high:
             result.update(actionable=False, status='invalid-date-order', next_action='核对截止日与会期')
+            return result
+        if ((end and end_low < event_high)
+                or (limit_low != limit_high and deadline >= limit_low)):
+            result.update(status='uncertain-event-date-order', next_action='截止日或会期先后落在公告未明确的日期范围内，核对准确会期')
             return result
         exact = item.get(kind + '_deadline_at') or item.get('deadline_at')
         if exact:
@@ -88,7 +120,7 @@ def conference_window(item, as_of):
             result.update(actionable=now < limit, status='open' if now < limit else 'expired',
                           next_action='审核后比较安排' if now < limit else '参与窗口已结束')
             return result
-        if deadline < today or last_event < today:
+        if deadline < today or end_high < today:
             result.update(actionable=False, status='expired', next_action='核对是否另有有效报名窗口或正式延期')
             return result
         if deadline == today:
@@ -102,7 +134,7 @@ def conference_window(item, as_of):
                 return result
         result.update(actionable=True, status='open', next_action='优先核验并比较安排' if result['days_remaining'] <= 5 else '审核后尽早比较安排')
     except (KeyError, ValueError, TypeError):
-        result.update(status='unknown-date', next_action='核对明确到日的期限和会期；保留未知')
+        result.update(status='unknown-date', next_action='核对明确到日的期限及有原文依据的会期精度；保留未知')
     return result
 
 
@@ -129,10 +161,11 @@ def _published_events(row):
 
 
 CHANGE_FIELDS = {
-    'venue-change': {'location', 'event_date', 'event_end_date'},
+    'venue-change': {'location', 'event_date', 'event_end_date', 'event_date_precision', 'event_end_date_precision'},
     'participation-change': {'deadline', 'deadline_kind', 'submission_deadline', 'registration_deadline',
                              'fee_note', 'eligibility', 'participation_requirements'},
-    'postponement': {'status', 'deadline', 'submission_deadline', 'registration_deadline', 'event_date', 'event_end_date'},
+    'postponement': {'status', 'deadline', 'submission_deadline', 'registration_deadline', 'event_date', 'event_end_date',
+                     'event_date_precision', 'event_end_date_precision'},
     'cancellation': {'status'},
 }
 
@@ -262,6 +295,15 @@ def conference_publication_errors(item, history, as_of):
             differences = [field for field, value in actual.items()
                            if _latest_values(previous, field)
                            and json.dumps(value, sort_keys=True, ensure_ascii=False) not in _latest_values(previous, field)]
+            for field in set(differences) & {'event_date_precision', 'event_end_date_precision'}:
+                proof = review.get('change_evidence', {})
+                before = proof.get('before', {}) if isinstance(proof, dict) else {}
+                after = proof.get('after', {}) if isinstance(proof, dict) else {}
+                if (not isinstance(before, dict) or not isinstance(after, dict)
+                        or field not in before or field not in after
+                        or _normalized(after[field]) != actual[field]
+                        or _latest_values(previous, field) != {json.dumps(_normalized(before[field]), sort_keys=True, ensure_ascii=False)}):
+                    errors.append('会期精度变更须有与最新已刊及本次字段一致的 before/after 证据：' + field)
             if not differences:
                 errors.append('延期或取消没有相对最新已刊事实的实际新增状态或日期')
     return sorted(set(errors))

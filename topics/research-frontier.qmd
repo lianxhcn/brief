@@ -8,9 +8,65 @@ title: "新论文"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 69 页 · 共 690 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 70 页 · 共 697 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-70.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>金融投机怎样影响实体投资？</h3>
+<p class="catalog-citation">Li, T.; Loewenstein, M. (2026). Does speculation in financial markets have real effects? REStud.</p><p class="catalog-meta">发表日期：2026-12-08</p>
+<p class="catalog-meta">期次日期：2026-12-10</p>
+<p>投资者即使对与生产率无关的风险存在分歧，也可能通过金融交易影响实体投资。文章在递归偏好和分段线性凸调整成本的生产经济中研究这种传导，区分投资调整较平滑与较粘滞的均衡阶段。影响方向依赖跨期替代弹性等条件，不能概括成投机必然增加或减少投资。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%BC%82%E8%B4%A8%E4%BF%A1%E5%BF%B5&amp;show-results=1" title="全站搜索：异质信念">异质信念</a> · <a class="tag-link" href="?q=%E5%AE%9E%E4%BD%93%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：实体投资">实体投资</a> · <a class="tag-link" href="?q=%E8%B0%83%E6%95%B4%E6%88%90%E6%9C%AC&amp;show-results=1" title="全站搜索：调整成本">调整成本</a></p>
+<p class="catalog-actions"><a href="../issues/20261210/#paper-10-1093-restud-rdag133">查看本期</a><a href="https://doi.org/10.1093/restud/rdag133" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>跨团队交流工作难题，怎样促进经验学习？</h3>
+<p class="catalog-citation">Sting, F. J. et al. (2026). How experiential variety fuels coactive vicarious learning: An RCT with across-unit practice exchanges among kitchen planning employees. Organization Science.</p><p class="catalog-meta">发表日期：2026-12-08</p>
+<p class="catalog-meta">期次日期：2026-12-10</p>
+<p>不同团队经常遇到的难题并不相同，交流具体处理做法可能带来新的学习机会。文章在一家定制厨房生产企业开展随机实验，组织员工定期与其他单元的同事交流设计问题，并考察工作质量及交流双方经验差异的作用。随机安排支持评估这项交流干预；经验差异的调节关系和对其他组织的适用性仍需分别判断。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：随机实验">随机实验</a> · <a class="tag-link" href="?q=%E8%B7%A8%E5%9B%A2%E9%98%9F%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：跨团队学习">跨团队学习</a> · <a class="tag-link" href="?q=%E7%BB%8F%E9%AA%8C%E5%B7%AE%E5%BC%82&amp;show-results=1" title="全站搜索：经验差异">经验差异</a></p>
+<p class="catalog-actions"><a href="../issues/20261210/#paper-10-1287-orsc-2024-19962">查看本期</a><a href="https://doi.org/10.1287/orsc.2024.19962" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>机器学习生成的条件变量，怎样保留原有识别？</h3>
+<p class="catalog-citation">Yang, T.; Kimoto, R. (2026). Identification preserving estimation with nonparametric/machine learning generated conditioning variables. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-28</p>
+<p class="catalog-meta">期次日期：2026-12-10</p>
+<p>在一些条件矩模型中，第一阶段生成的变量会同时进入残差和条件集合。文章用核准则与正交得分处理两处第一阶段误差，提出交叉拟合估计、带宽选择和 Hausman 检验。它关注保留条件矩识别这一问题，推断仍须满足核、第一阶段误差和正则条件。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%9D%A1%E4%BB%B6%E7%9F%A9&amp;show-results=1" title="全站搜索：条件矩">条件矩</a> · <a class="tag-link" href="?q=%E7%94%9F%E6%88%90%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：生成变量">生成变量</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：双重机器学习">双重机器学习</a></p>
+<p class="catalog-actions"><a href="../issues/20261210/#paper-arxiv-2611-38545">查看本期</a><a href="https://arxiv.org/abs/2611.38545v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>数字货币怎样影响家庭的银行选择？</h3>
+<p class="catalog-citation">Li, J.; Usher, A.; Zhu, Y. (2026). Central bank digital currency and banking choices. Management Science.</p><p class="catalog-meta">发表日期：2026-12-03</p>
+<p class="catalog-meta">期次日期：2026-12-10</p>
+<p>央行数字货币会在多大程度上替代银行存款，不只取决于利率。文章建立并估计家庭银行选择的结构模型，研究与银行金融产品的互操作性、线下服务网点和持有上限如何影响采用、存款替代及不同家庭的福利。政策比较来自特定模型及其估计，不能直接当作任一地区推出数字货币后的实际效果。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%A4%AE%E8%A1%8C%E6%95%B0%E5%AD%97%E8%B4%A7%E5%B8%81&amp;show-results=1" title="全站搜索：央行数字货币">央行数字货币</a> · <a class="tag-link" href="?q=%E9%93%B6%E8%A1%8C%E5%AD%98%E6%AC%BE&amp;show-results=1" title="全站搜索：银行存款">银行存款</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261210/#paper-10-1287-mnsc-2025-02581">查看本期</a><a href="https://doi.org/10.1287/mnsc.2025.02581" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>双向固定效应分位数回归，怎样校正偶然参数偏误？</h3>
+<p class="catalog-citation">Chiang, H. D. et al. (2026). Two-way fixed-effects panel quantile regression. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-25</p>
+<p class="catalog-meta">期次日期：2026-12-10</p>
+<p>文章研究同时含个体和时间效应的面板分位数回归，推导两个维度带来的偶然参数偏误，并提出解析校正、随机拆分面板 jackknife 和方差估计。其推断建立在个体独立、样本维度增长及相应正则条件下，不能直接推广到任意横截面相关面板。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E5%88%86%E4%BD%8D%E6%95%B0&amp;show-results=1" title="全站搜索：面板分位数">面板分位数</a> · <a class="tag-link" href="?q=%E5%9B%BA%E5%AE%9A%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：固定效应">固定效应</a> · <a class="tag-link" href="?q=%E5%81%8F%E8%AF%AF%E6%A0%A1%E6%AD%A3&amp;show-results=1" title="全站搜索：偏误校正">偏误校正</a></p>
+<p class="catalog-actions"><a href="../issues/20261210/#paper-arxiv-2611-35144">查看本期</a><a href="https://arxiv.org/abs/2611.35144v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>企业披露的变化，怎样区分经营事件与披露选择？</h3>
+<p class="catalog-citation">Bochkay, K. et al. (2026). Capturing firm economic events. Management Science.</p><p class="catalog-meta">发表日期：2026-12-07</p>
+<p class="catalog-meta">期次日期：2026-12-10</p>
+<p>企业披露的变化既可能来自披露决策，也可能反映经营与治理事件。文章以事件驱动型 8-K 条目的出现频率构造动态企业事件指标，并研究其与未来经营表现、市场不确定性及披露变化的关系。它提供区分企业变化与披露选择的度量；加入这一指标不能自动消除内生性或保证因果识别。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E4%BA%8B%E4%BB%B6&amp;show-results=1" title="全站搜索：企业事件">企业事件</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：信息披露">信息披露</a> · <a class="tag-link" href="?q=8-K&amp;show-results=1" title="全站搜索：8-K">8-K</a></p>
+<p class="catalog-actions"><a href="../issues/20261210/#paper-10-1287-mnsc-2024-06088">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.06088" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>二元响应面板模型，怎样检验设定是否合理？</h3>
+<p class="catalog-citation">Bei, X.; Chesher, A.; Rosen, A. M. (2026). Specification tests for binary response panel models. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-08</p>
+<p class="catalog-meta">期次日期：2026-12-10</p>
+<p>二元响应面板中的固定效应可以与解释变量相关，但模型仍有可检验的限制。文章将线性概率模型和固定效应 logit 模型的可观测含义写成条件矩不等式，在原假设下一致的点估计处汇总违反限制的程度，并用 bootstrap 处理不等式映射可能不可微的问题。方法的渐近检验性质依赖模型和正则条件，不能据此排除所有设定错误。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BA%8C%E5%85%83%E5%93%8D%E5%BA%94%E9%9D%A2%E6%9D%BF&amp;show-results=1" title="全站搜索：二元响应面板">二元响应面板</a> · <a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E8%AE%BE%E5%AE%9A%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：模型设定检验">模型设定检验</a> · <a class="tag-link" href="?q=%E6%9D%A1%E4%BB%B6%E7%9F%A9%E4%B8%8D%E7%AD%89%E5%BC%8F&amp;show-results=1" title="全站搜索：条件矩不等式">条件矩不等式</a></p>
+<p class="catalog-actions"><a href="../issues/20261210/#paper-arxiv-2612-12378">查看本期</a><a href="https://arxiv.org/abs/2612.12378v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>职位层级怎样帮助解释工资差异？</h3>
 <p class="catalog-citation">Bayer, C.; Kuhn, M. (2026). Job levels and wages. REStud.</p><p class="catalog-meta">发表日期：2026-12-07</p>
@@ -35,64 +91,8 @@ title: "新论文"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%A8%B3%E5%AE%9A%E5%B8%81&amp;show-results=1" title="全站搜索：稳定币">稳定币</a> · <a class="tag-link" href="?q=%E4%BE%BF%E5%88%A9%E6%94%B6%E7%9B%8A&amp;show-results=1" title="全站搜索：便利收益">便利收益</a> · <a class="tag-link" href="?q=%E8%B4%A7%E5%B8%81%E9%9C%80%E6%B1%82&amp;show-results=1" title="全站搜索：货币需求">货币需求</a></p>
 <p class="catalog-actions"><a href="../issues/20261209/#paper-10-1111-jofi-70105">查看本期</a><a href="https://doi.org/10.1111/jofi.70105" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>标签稀缺时，怎样用 AI 预测改进设计型推断？</h3>
-<p class="catalog-citation">Chernozhukov, V. et al. (2026). Design-based inference with AI predictions. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-29</p>
-<p class="catalog-meta">期次日期：2026-12-09</p>
-<p>研究结果标签稀少时，预测值可以提供信息，但仍需校正预测误差。文章利用研究设计给出的已知 Riesz 权重修正线性泛函，并以加权残差方差为目标拟合或组合预测器。无偏性和效率论证依赖已知设计权重与抽样条件，不能把 AI 标签直接替代真实结果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A2%84%E6%B5%8B%E8%BE%85%E5%8A%A9%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：预测辅助推断">预测辅助推断</a> · <a class="tag-link" href="?q=AI%E9%A2%84%E6%B5%8B&amp;show-results=1" title="全站搜索：AI预测">AI预测</a> · <a class="tag-link" href="?q=%E7%A8%80%E7%BC%BA%E6%A0%87%E7%AD%BE&amp;show-results=1" title="全站搜索：稀缺标签">稀缺标签</a></p>
-<p class="catalog-actions"><a href="../issues/20261209/#paper-arxiv-2611-39336">查看本期</a><a href="https://arxiv.org/abs/2611.39336v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>尾部风险一定在经济低迷时更高吗？</h3>
-<p class="catalog-citation">Gormsen, N. J.; Jensen, C. S. (2026). Higher‐moment risk. JF.</p><p class="catalog-meta">发表日期：2026-12-04</p>
-<p class="catalog-meta">期次日期：2026-12-09</p>
-<p>描述股票风险不能只看波动率，还要区分收益分布的偏度、厚尾与经过波动率调整后的尾部风险。文章利用跨国股票收益资料研究这些形状特征随经济状态的变化，指出以条件标准差衡量的极端损失风险可能呈现顺周期性。这里的条件尾部风险与绝对损失规模不同，对灾难风险模型的含义也须按相同口径比较。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%AB%98%E9%98%B6%E7%9F%A9&amp;show-results=1" title="全站搜索：高阶矩">高阶矩</a> · <a class="tag-link" href="?q=%E5%B0%BE%E9%83%A8%E9%A3%8E%E9%99%A9&amp;show-results=1" title="全站搜索：尾部风险">尾部风险</a> · <a class="tag-link" href="?q=%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：资产定价">资产定价</a></p>
-<p class="catalog-actions"><a href="../issues/20261209/#paper-10-1111-jofi-70107">查看本期</a><a href="https://doi.org/10.1111/jofi.70107" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>初创企业的 A/B 测试，何时难以提供可靠反馈？</h3>
-<p class="catalog-citation">Howell, T. et al. (2026). Controlled experiments in uncontrolled environments: The limits of A/B testing in startups. Organization Science.</p><p class="catalog-meta">发表日期：2026-12-08</p>
-<p class="catalog-meta">期次日期：2026-12-09</p>
-<p>初创企业用 A/B 测试学习，但快速变化的环境可能使数据生成过程、其他条件相同和足够样本量等要求难以满足。文章结合理论与电商初创企业面板资料，研究这些条件与实验反馈、企业表现之间的关系。它讨论实验在组织中的使用条件，面板中的表现关联不能视为随机采用 A/B 测试的因果效应。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=A%2FB%E6%B5%8B%E8%AF%95&amp;show-results=1" title="全站搜索：A/B测试">A/B测试</a> · <a class="tag-link" href="?q=%E5%88%9D%E5%88%9B%E4%BC%81%E4%B8%9A&amp;show-results=1" title="全站搜索：初创企业">初创企业</a> · <a class="tag-link" href="?q=%E6%96%B9%E6%B3%95%E6%9D%A1%E4%BB%B6&amp;show-results=1" title="全站搜索：方法条件">方法条件</a></p>
-<p class="catalog-actions"><a href="../issues/20261209/#paper-10-1287-orsc-2025-21384">查看本期</a><a href="https://doi.org/10.1287/orsc.2025.21384" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>计量方法如何演变？一项 AI 辅助主题测量</h3>
-<p class="catalog-citation">Chen, M. et al. (2026). The evolution of econometric methods: AI-augmented topic modeling. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-05</p>
-<p class="catalog-meta">期次日期：2026-12-08</p>
-<p>文章把文献中的概念构造与主题估计分开：先用语言模型识别同义表达和上下文定义，再用可追溯规则跨文献对齐概念，最后估计主题。作者据此研究经济学期刊方法论文的长期变化。它提供文献测量框架，主题含义与趋势仍依赖语料、概念对齐和识别条件。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%BB%E9%A2%98%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：主题模型">主题模型</a> · <a class="tag-link" href="?q=%E8%AE%A1%E9%87%8F%E6%96%B9%E6%B3%95&amp;show-results=1" title="全站搜索：计量方法">计量方法</a> · <a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a></p>
-<p class="catalog-actions"><a href="../issues/20261208/#paper-arxiv-2612-08511">查看本期</a><a href="https://arxiv.org/abs/2612.08511v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>现金转移扩大规模后，局部乘数还能代表全国效果吗？</h3>
-<p class="catalog-citation">Mendes, A. et al. (2026). Cash transfers in developing countries: Local multipliers, aggregate effects, and external adjustment. World Bank (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-07</p>
-<p class="catalog-meta">期次日期：2026-12-08</p>
-<p>文章以马拉维现金转移实验的前期资料校准两地区开放经济模型，比较局部与全国效果，并讨论项目扩张时的变化。局部需求收益与汇率、出口和跨地区溢出可能共同作用。这里的规模与政策反事实来自模型，取决于资本流动、汇率制度及家庭约束。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%8E%B0%E9%87%91%E8%BD%AC%E7%A7%BB&amp;show-results=1" title="全站搜索：现金转移">现金转移</a> · <a class="tag-link" href="?q=%E5%A4%96%E9%83%A8%E6%95%88%E5%BA%A6&amp;show-results=1" title="全站搜索：外部效度">外部效度</a> · <a class="tag-link" href="?q=%E5%BC%80%E6%94%BE%E7%BB%8F%E6%B5%8E&amp;show-results=1" title="全站搜索：开放经济">开放经济</a></p>
-<p class="catalog-actions"><a href="../issues/20261208/#paper-wb-wps11515">查看本期</a><a href="https://documents.worldbank.org/curated/en/099100312072645942" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>一封提醒信，能否打通货币政策的家庭传导？</h3>
-<p class="catalog-citation">Byrne, S. et al. (2026). The last mile of monetary policy: Inattention, reminders, and the refinancing channel. JF.</p><p class="catalog-meta">发表日期：2026-11-30</p>
-<p class="catalog-meta">期次日期：2026-12-08</p>
-<p>借款人可能因注意力不足而错过再融资机会。文章利用爱尔兰家庭的现场实验，区分提醒与披露设计的作用，并把实验结果纳入金融决策模型。它把政策传导中的信息可得性与实际注意力区别开来；效果来自相应借款人群体和沟通方式。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%91%A9%E6%93%A6&amp;show-results=1" title="全站搜索：注意力摩擦">注意力摩擦</a> · <a class="tag-link" href="?q=%E7%8E%B0%E5%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：现场实验">现场实验</a> · <a class="tag-link" href="?q=%E5%86%8D%E8%9E%8D%E8%B5%84&amp;show-results=1" title="全站搜索：再融资">再融资</a></p>
-<p class="catalog-actions"><a href="../issues/20261208/#paper-10-1111-jofi-70102">查看本期</a><a href="https://doi.org/10.1111/jofi.70102" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>预测评分先求比值再平均，会带来什么问题？</h3>
-<p class="catalog-citation">Pohle, M. O. et al. (2026). Average first, then normalise: Pitfalls of relative scores in forecast evaluation. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-04</p>
-<p class="catalog-meta">期次日期：2026-12-07</p>
-<p>把每次预测损失除以基准损失后再平均，看似直观，却可能偏向基准并扭曲诚实报告预测的激励。文章比较算术、几何平均以及先平均损失再取比值的规则，并讨论点预测与概率预测。评分规则的选择需要结合任务和损失函数，不能只凭某个相对分数排序模型。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A2%84%E6%B5%8B%E8%AF%84%E4%BB%B7&amp;show-results=1" title="全站搜索：预测评价">预测评价</a> · <a class="tag-link" href="?q=%E7%9B%B8%E5%AF%B9%E8%AF%84%E5%88%86&amp;show-results=1" title="全站搜索：相对评分">相对评分</a> · <a class="tag-link" href="?q=%E5%9F%BA%E5%87%86%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：基准模型">基准模型</a></p>
-<p class="catalog-actions"><a href="../issues/20261207/#paper-arxiv-2612-07524">查看本期</a><a href="https://arxiv.org/abs/2612.07524v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 69 页 · 共 690 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-69.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 70 页 · 共 697 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-70.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
