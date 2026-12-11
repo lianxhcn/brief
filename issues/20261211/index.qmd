@@ -1,0 +1,185 @@
+---
+title: "连享会 · 快讯 | 2026.12.11"
+body-classes: issue-page
+toc-depth: 3
+---
+
+## 本期重点
+
+### 新推文
+
+::: {.brief-entry}
+
+#### 三重差分 (DDD) 之一：到底在估什么 {#post-2001}
+
+以政策评估场景把三重差分拆为八格均值和两份双重差分之差，区分常见的三类 DDD 设计。重点是先说明第三个差分维度消除了什么偏差，再确定目标参数和比较对象，为后续识别讨论与 Stata 实现做准备。
+
+标签：<a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a>
+
+<a href="https://www.lianxh.cn/details/2001.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### 三重差分 (DDD) 之二：什么时候会失效 {#post-2002}
+
+围绕差分平行趋势、分组污染和交错处理，解释 DDD 何时不能消除研究中的偏差，并给出相应诊断思路。增加一个差分维度并不会自动加强识别，必须结合政策实施、人群定义和比较组的实际变化论证。
+
+标签：<a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a>
+
+<a href="https://www.lianxh.cn/details/2002.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+::: {.brief-entry}
+
+#### 三重差分 (DDD) 之三：Stata 实现与结果呈现 {#post-2003}
+
+在同一份 2×2×2 教学数据上，对照手工三重交互、两份 DiD 相减和相对结果 DiD 三种写法，解释点估计的等价条件与两步法标准误的差异，并讨论少簇推断和表图呈现。等价性需要结合无协变量、格子平衡及统一处理时点理解。
+
+标签：<a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a>
+
+<a href="https://www.lianxh.cn/details/2003.html" target="_blank" rel="noopener noreferrer">阅读全文</a>
+
+:::
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 董事会监督与高管股权激励，应当一起设计吗？ {#paper-10-1111-1475-679x-70099}
+
+<p class="myapa">Chen, K. D., Guay, W. R., &amp; Lambert, R. A. (2026). Multidimensional corporate governance: The joint design of board structure and executive compensation. Journal of Accounting Research. <a href="https://doi.org/10.1111/1475-679x.70099" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Multidimensional%20corporate%20governance%3A%20The%20joint%20design%20of%20board%20structure%20and%20executive%20compensation" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+董事会监督、提供建议和高管股权激励可能互相补充，也可能互相替代。文章将三者放进同一个理论框架，强调有效监督需要经理提供信息，而披露意愿又受薪酬激励影响；不同安排之间的关系取决于激励冲突和董事会建议的性质，不能用单一治理指标直接判断治理好坏。
+
+标签：<a class="tag-link" href="?q=%E8%91%A3%E4%BA%8B%E4%BC%9A&amp;show-results=1" title="全站搜索：董事会">董事会</a> · <a class="tag-link" href="?q=%E9%AB%98%E7%AE%A1%E8%96%AA%E9%85%AC&amp;show-results=1" title="全站搜索：高管薪酬">高管薪酬</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：信息披露">信息披露</a>
+
+<small>来源日期：2026-12-08</small>
+
+
+
+:::
+
+### 会议征稿
+
+::: {.brief-entry}
+
+#### 第四届 JEEM 环境与资源经济学双年会征稿 {#conference-jeem-environment-resource-biennial-4-2027}
+
+**投稿截止：2027-01-15**
+
+会议：2027-05-15 至 2027-05-16 · 中国北京，北京大学；具体会场未列
+
+费用：不收取投稿费；每篇入选论文仅一位报告人可报销往返差旅及最多三晚住宿，注册费及其他参会者费用未列。
+
+第四届 JEEM 环境与资源经济学双年会将于 2027 年 5 月 15–16 日在北京大学举行，面向全球征集符合期刊研究范围的实证与理论论文。请于 2027 年 1 月 15 日前提交完整 PDF，作者和机构信息仅出现在首页，且稿件目前不能在其他期刊审稿。会议不收投稿费，并为每篇入选论文的一位报告人报销往返差旅及最多三晚住宿；这项资助不覆盖所有参会者。录用结果拟于 3 月 1 日前通知。投稿链接请向会务确认，北大通知与转载所列地址不同；可联系原通知所列会议委员会成员核实。
+
+标签：<a class="tag-link" href="?q=%E7%8E%AF%E5%A2%83%E4%B8%8E%E8%B5%84%E6%BA%90%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：环境与资源经济学">环境与资源经济学</a> · <a class="tag-link" href="?q=%E4%BC%9A%E8%AE%AE%E5%BE%81%E7%A8%BF&amp;show-results=1" title="全站搜索：会议征稿">会议征稿</a> · <a class="tag-link" href="?q=JEEM&amp;show-results=1" title="全站搜索：JEEM">JEEM</a>
+
+<a href="https://cicsg.pku.edu.cn/zxxw/54a6b100d0ed4036a27d4c4996ca27ce.htm" target="_blank" rel="noopener noreferrer">官方通知</a>
+
+:::
+
+## 延伸阅读
+
+### 新论文
+
+::: {.brief-entry}
+
+#### 审计委员会越独立，解决审计分歧的效果就越好吗？ {#paper-10-1111-1475-679x-70100}
+
+<p class="myapa">Kronenberger, S. K., Kronenberger, S., &amp; Ye, M. (2026). Audit committee independence and auditor‐manager disputes. Journal of Accounting Research. <a href="https://doi.org/10.1111/1475-679x.70100" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Audit%20committee%20independence%20and%20auditor%E2%80%90manager%20disputes" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+管理层和审计师对财务报告有分歧时，审计委员会如何作决定，会反过来影响双方事前的行动。文章通过理论模型研究独立性、审计努力和投资效率之间的相互作用，讨论部分依赖管理层在何种条件下可能改善结果；这不是对降低独立性的一般性政策建议。
+
+标签：<a class="tag-link" href="?q=%E5%AE%A1%E8%AE%A1%E5%A7%94%E5%91%98%E4%BC%9A&amp;show-results=1" title="全站搜索：审计委员会">审计委员会</a> · <a class="tag-link" href="?q=%E7%8B%AC%E7%AB%8B%E6%80%A7&amp;show-results=1" title="全站搜索：独立性">独立性</a> · <a class="tag-link" href="?q=%E7%AD%96%E7%95%A5%E4%BA%92%E5%8A%A8&amp;show-results=1" title="全站搜索：策略互动">策略互动</a>
+
+<small>来源日期：2026-11-30</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 新收入准则怎样改变应计质量的衡量？ {#paper-10-1111-1475-679x-70094}
+
+<p class="myapa">He, H. (2026). The impact of the new revenue standard on accruals quality: An analysis of ASC 606 and ASC 340‐40. Journal of Accounting Research. <a href="https://doi.org/10.1111/1475-679x.70094" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=The%20impact%20of%20the%20new%20revenue%20standard%20on%20accruals%20quality%3A%20An%20analysis%20of%20ASC%20606%20and%20ASC%20340%E2%80%9040" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+收入确认与合同成本规则改变后，如何评价相关应计项目的质量？文章利用企业实际披露的数据构造销售相关应计项目，围绕未来现金流可预测性、收入费用匹配和应计误差展开分析，并区分收入与成本指引。结论针对这些会计度量，不宜直接扩展为企业所有信息质量都同等改善。
+
+标签：<a class="tag-link" href="?q=%E6%94%B6%E5%85%A5%E5%87%86%E5%88%99&amp;show-results=1" title="全站搜索：收入准则">收入准则</a> · <a class="tag-link" href="?q=%E5%BA%94%E8%AE%A1%E8%B4%A8%E9%87%8F&amp;show-results=1" title="全站搜索：应计质量">应计质量</a> · <a class="tag-link" href="?q=%E7%8E%B0%E9%87%91%E6%B5%81%E9%A2%84%E6%B5%8B&amp;show-results=1" title="全站搜索：现金流预测">现金流预测</a>
+
+<small>来源日期：2026-11-30</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 企业在冲突中，是促进和平还是放大冲突？ {#paper-10-1177-01492063261503495}
+
+<p class="myapa">Uribe-Jaramillo, M. T., Joseph, J., Maon, F., &amp; Zapata-Tamayo, P. (2026). Driving violence or building peace: A dynamic role framework of business in conflict settings. Journal of Management. <a href="https://doi.org/10.1177/01492063261503495" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://scholar.google.com/scholar?q=Driving%20violence%20or%20building%20peace%3A%20A%20dynamic%20role%20framework%20of%20business%20in%20conflict%20settings" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+企业在冲突环境中可能支持和平、缓和伤害，也可能适应或利用冲突秩序。文章综合管理学、政治学及发展研究的相关文献，从条件、立场、结果取向和变化基础整理企业角色，讨论不同角色为何共存或随时间改变。它提供分析框架，不能作为某项企业干预已经产生因果效果的证据。
+
+标签：<a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E8%A7%92%E8%89%B2&amp;show-results=1" title="全站搜索：企业角色">企业角色</a> · <a class="tag-link" href="?q=%E5%9C%B0%E7%BC%98%E5%86%B2%E7%AA%81&amp;show-results=1" title="全站搜索：地缘冲突">地缘冲突</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E7%BB%BC%E8%BF%B0&amp;show-results=1" title="全站搜索：文献综述">文献综述</a>
+
+<small>来源日期：2026-12-02</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 热门项目先下架，推荐系统会学出什么偏差？ {#paper-arxiv-2612-13427}
+
+<p class="myapa">Zhou, W., Li, P., &amp; Wu, D. J. (2026). When the best items disappear first: Availability bias in recommender systems. arXiv. <a href="https://arxiv.org/abs/2612.13427v1" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2612.13427.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=When%20the%20best%20items%20disappear%20first%3A%20Availability%20bias%20in%20recommender%20systems" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+在众筹、招聘和住房平台上，受欢迎项目可能更早停止供给。文章研究把已经关闭的项目继续当作未被选择的负样本会如何扭曲推荐模型，并提出只在交互当时仍可用的项目集合中作比较；应用时首先要判断需求是否影响项目何时关闭，不能将这一机制套用于所有推荐场景。
+
+标签：<a class="tag-link" href="?q=%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F&amp;show-results=1" title="全站搜索：推荐系统">推荐系统</a> · <a class="tag-link" href="?q=%E9%80%89%E6%8B%A9%E5%81%8F%E5%B7%AE&amp;show-results=1" title="全站搜索：选择偏差">选择偏差</a> · <a class="tag-link" href="?q=%E5%8F%AF%E7%94%A8%E9%9B%86%E5%90%88&amp;show-results=1" title="全站搜索：可用集合">可用集合</a>
+
+<small>来源日期：2026-12-08</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 比较人群健康状况，怎样处理死亡带来的选择？ {#paper-arxiv-2612-12253}
+
+<p class="myapa">Boussim, O. (2026). Correcting mortality bias in population health comparisons. arXiv. <a href="https://arxiv.org/abs/2612.12253v1" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2612.12253.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=Correcting%20mortality%20bias%20in%20population%20health%20comparisons" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+健康调查只访问存活者，不同死亡率可能使人群健康比较面对不同的选择样本。文章结合调查、生命表和已发表的健康风险比提出校正，把生存选择写成健康排序与人群死亡水平共同决定的结构；校正依赖这一共同结构及外部风险信息，不能理解为不作假设就恢复未观测健康。
+
+标签：<a class="tag-link" href="?q=%E6%AD%BB%E4%BA%A1%E9%80%89%E6%8B%A9&amp;show-results=1" title="全站搜索：死亡选择">死亡选择</a> · <a class="tag-link" href="?q=%E5%81%A5%E5%BA%B7%E6%AF%94%E8%BE%83&amp;show-results=1" title="全站搜索：健康比较">健康比较</a> · <a class="tag-link" href="?q=%E9%80%89%E6%8B%A9%E6%A0%A1%E6%AD%A3&amp;show-results=1" title="全站搜索：选择校正">选择校正</a>
+
+<small>来源日期：2026-12-08</small>
+
+
+
+:::
+
+::: {.brief-entry}
+
+#### 分组由数据决定，回归模型检验还能用卡方分布吗？ {#paper-arxiv-2611-36087}
+
+<p class="myapa">Delgado, M. A. &amp; Raiola, A. (2026). Regression model checks using data-dependent partitions. arXiv. <a href="https://arxiv.org/abs/2611.36087v1" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://arxiv.org/pdf/2611.36087.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://scholar.google.com/scholar?q=Regression%20model%20checks%20using%20data-dependent%20partitions" target="_blank" rel="noopener noreferrer">Google</a></p>
+
+文章把回归设定检验写成单元格内观测矩与模型隐含矩的比较，并将其解释为 GMM 过度识别检验。它允许依赖数据的分组，讨论相应渐近分布、局部功效及一般条件矩扩展；使用时仍需满足固定单元格数量及相关正则条件。
+
+标签：<a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：模型检验">模型检验</a> · <a class="tag-link" href="?q=%E6%9D%A1%E4%BB%B6%E7%9F%A9&amp;show-results=1" title="全站搜索：条件矩">条件矩</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%88%92%E5%88%86&amp;show-results=1" title="全站搜索：数据划分">数据划分</a>
+
+<small>来源日期：2026-11-26</small>
+
+
+
+:::
+
+<div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

@@ -12,6 +12,30 @@ title: "新推文 · 第 2 页"
 
 <div class="catalog-grid">
 <article class="catalog-card">
+<h3>因果推断的三大识别假设</h3>
+
+<p class="catalog-meta">期次日期：2026-12-08</p>
+<p>从自愿参加的就业培训项目出发，解释潜在结果、一致性、强可忽略性中的条件独立与正值性，以及 SUTVA 的无干扰和处理版本要求。文章讨论重叠诊断、修剪及各类方法与假设的关系，也说明假设分类存在重叠；诊断结果不能替代不可检验假设的论证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a> · <a class="tag-link" href="?q=%E8%AF%86%E5%88%AB%E5%81%87%E8%AE%BE&amp;show-results=1" title="全站搜索：识别假设">识别假设</a> · <a class="tag-link" href="?q=%E6%BD%9C%E5%9C%A8%E7%BB%93%E6%9E%9C&amp;show-results=1" title="全站搜索：潜在结果">潜在结果</a></p>
+<p class="catalog-actions"><a href="../issues/20261208/#post-2030">查看本期</a><a href="https://www.lianxh.cn/details/2030.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>代码没报错，结论却已被改写：当 AI Agent 悄悄接管你的研究判断</h3>
+
+<p class="catalog-meta">期次日期：2026-12-07</p>
+<p>介绍一项把 Agent 建议立场随机化的研究，讨论 AI 如何影响专业研究者在估计对象、模型选择和最终建议上的判断，并提出事前写下判断、请 Agent 提出反对理由和保留决策记录等做法。文章中的比例来自原研究，适用范围受任务和参与者样本约束。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E8%BE%85%E5%8A%A9%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：AI辅助研究">AI辅助研究</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E8%80%85%E5%88%A4%E6%96%AD&amp;show-results=1" title="全站搜索：研究者判断">研究者判断</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261207/#post-2028">查看本期</a><a href="https://www.lianxh.cn/details/2028.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>从 CSV 到 Parquet 与数据库：实证研究者的数据存储指南</h3>
+
+<p class="catalog-meta">期次日期：2026-12-07</p>
+<p>比较 CSV、JSON、关系型数据库与 Parquet 的适用场景，介绍 DuckDB 直接查询文件，并演示把筛选和关联后的数据接回 Stata。存储格式、查询引擎与数据库职责不同，选择应依据数据结构、重复查询及协作方式，流程不应无意改变研究样本单位。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%AD%98%E5%82%A8&amp;show-results=1" title="全站搜索：数据存储">数据存储</a> · <a class="tag-link" href="?q=DuckDB&amp;show-results=1" title="全站搜索：DuckDB">DuckDB</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261207/#post-2027">查看本期</a><a href="https://www.lianxh.cn/details/2027.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
 <h3>Stata：连续处理强度下的线性设定检验——`yatchew_test`</h3>
 
 <p class="catalog-meta">期次日期：2026-12-06</p>
@@ -66,30 +90,6 @@ title: "新推文 · 第 2 页"
 <p>围绕 CLI-Anything，介绍在 Windows 上调用专业软件的文档转换、DOI 引注和录音转写三条流程，保留命令、产出及验收标准，也说明不适合使用的场景。文中的耗时和运行记录属于作者测试，实际表现仍取决于软件版本、文件和运行环境。</p>
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%B7%A5%E5%85%B7&amp;show-results=1" title="全站搜索：命令行工具">命令行工具</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E5%BC%95%E6%B3%A8&amp;show-results=1" title="全站搜索：文献引注">文献引注</a> · <a class="tag-link" href="?q=%E5%BD%95%E9%9F%B3%E8%BD%AC%E5%86%99&amp;show-results=1" title="全站搜索：录音转写">录音转写</a></p>
 <p class="catalog-actions"><a href="../issues/20261203/#post-2018">查看本期</a><a href="https://www.lianxh.cn/details/2018.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>AI 访谈（一）：能否媲美人类研究者？五项实证研究给出答案</h3>
-
-<p class="catalog-meta">期次日期：2026-12-03</p>
-<p>解读 AI 主导定性访谈的多项实证研究，区分访谈质量、敏感话题披露和后续编码，并讨论语音交互的作用。文章同时提醒在线样本选择、评分噪声和长时段深度访谈证据不足，适合帮助研究者判断 AI 访谈的用途与限制。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E8%AE%BF%E8%B0%88&amp;show-results=1" title="全站搜索：AI访谈">AI访谈</a> · <a class="tag-link" href="?q=%E5%AE%9A%E6%80%A7%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：定性研究">定性研究</a> · <a class="tag-link" href="?q=%E6%B5%8B%E9%87%8F&amp;show-results=1" title="全站搜索：测量">测量</a></p>
-<p class="catalog-actions"><a href="../issues/20261203/#post-2019">查看本期</a><a href="https://www.lianxh.cn/details/2019.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>SkillsLLM：一个聚合 7,500 个开源 AI 技能的网站，安装之前先看安全报告</h3>
-
-<p class="catalog-meta">期次日期：2026-12-02</p>
-<p>介绍 SkillsLLM 的技能与 MCP 资源分类、搜索和第三方审计报告，演示如何阅读安全徽章及 JSON 报告，并说明商业索引站的局限。适合在研究工具安装前做初筛；目录数量和审计结论是文章记录的来源信息，不能据此保证技能安全或适用。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Agent%20Skills&amp;show-results=1" title="全站搜索：Agent Skills">Agent Skills</a> · <a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E6%A3%80%E7%B4%A2&amp;show-results=1" title="全站搜索：工具检索">工具检索</a> · <a class="tag-link" href="?q=%E5%AE%89%E8%A3%85%E6%A0%B8%E6%9F%A5&amp;show-results=1" title="全站搜索：安装核查">安装核查</a></p>
-<p class="catalog-actions"><a href="../issues/20261202/#post-2016">查看本期</a><a href="https://www.lianxh.cn/details/2016.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>Claude Scholar：从一组 PDF 到文献比较与综述写作</h3>
-
-<p class="catalog-meta">期次日期：2026-12-02</p>
-<p>以一组 PDF 为例，演示从原文定位笔记、按问题比较文献，到起草综述和持续更新已有材料的工作流，附提示词与成果。适合先从单篇阅读笔记做起，再扩展到文献比较；综述中的判断仍须返回论文证据核查。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E7%BB%BC%E8%BF%B0&amp;show-results=1" title="全站搜索：文献综述">文献综述</a> · <a class="tag-link" href="?q=PDF%E9%98%85%E8%AF%BB&amp;show-results=1" title="全站搜索：PDF阅读">PDF阅读</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a></p>
-<p class="catalog-actions"><a href="../issues/20261202/#post-2017">查看本期</a><a href="https://www.lianxh.cn/details/2017.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 

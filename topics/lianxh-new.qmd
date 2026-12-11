@@ -12,6 +12,30 @@ title: "新推文"
 
 <div class="catalog-grid">
 <article class="catalog-card">
+<h3>三重差分 (DDD) 之二：什么时候会失效</h3>
+
+<p class="catalog-meta">期次日期：2026-12-11</p>
+<p>围绕差分平行趋势、分组污染和交错处理，解释 DDD 何时不能消除研究中的偏差，并给出相应诊断思路。增加一个差分维度并不会自动加强识别，必须结合政策实施、人群定义和比较组的实际变化论证。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261211/#post-2002">查看本期</a><a href="https://www.lianxh.cn/details/2002.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>三重差分 (DDD) 之三：Stata 实现与结果呈现</h3>
+
+<p class="catalog-meta">期次日期：2026-12-11</p>
+<p>在同一份 2×2×2 教学数据上，对照手工三重交互、两份 DiD 相减和相对结果 DiD 三种写法，解释点估计的等价条件与两步法标准误的差异，并讨论少簇推断和表图呈现。等价性需要结合无协变量、格子平衡及统一处理时点理解。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261211/#post-2003">查看本期</a><a href="https://www.lianxh.cn/details/2003.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>三重差分 (DDD) 之一：到底在估什么</h3>
+
+<p class="catalog-meta">期次日期：2026-12-11</p>
+<p>以政策评估场景把三重差分拆为八格均值和两份双重差分之差，区分常见的三类 DDD 设计。重点是先说明第三个差分维度消除了什么偏差，再确定目标参数和比较对象，为后续识别讨论与 Stata 实现做准备。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261211/#post-2001">查看本期</a><a href="https://www.lianxh.cn/details/2001.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
 <h3>面板 VAR、协整与截面相关：xtpvarcoint 命令详解</h3>
 
 <p class="catalog-meta">期次日期：2026-12-10</p>
@@ -66,30 +90,6 @@ title: "新推文"
 <p>在回归框架下联系遗漏变量偏误、混淆、内生性和选择偏差，借 DAG 区分后门路径及对撞结构，并用 Stata 模拟说明系数和区间如何变化。文章摘译并扩展 Stata Blog 的概念讲解，适合在选择识别策略前梳理偏误来源。</p>
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%86%85%E7%94%9F%E6%80%A7&amp;show-results=1" title="全站搜索：内生性">内生性</a> · <a class="tag-link" href="?q=DAG&amp;show-results=1" title="全站搜索：DAG">DAG</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
 <p class="catalog-actions"><a href="../issues/20261208/#post-2029">查看本期</a><a href="https://www.lianxh.cn/details/2029.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>因果推断的三大识别假设</h3>
-
-<p class="catalog-meta">期次日期：2026-12-08</p>
-<p>从自愿参加的就业培训项目出发，解释潜在结果、一致性、强可忽略性中的条件独立与正值性，以及 SUTVA 的无干扰和处理版本要求。文章讨论重叠诊断、修剪及各类方法与假设的关系，也说明假设分类存在重叠；诊断结果不能替代不可检验假设的论证。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a> · <a class="tag-link" href="?q=%E8%AF%86%E5%88%AB%E5%81%87%E8%AE%BE&amp;show-results=1" title="全站搜索：识别假设">识别假设</a> · <a class="tag-link" href="?q=%E6%BD%9C%E5%9C%A8%E7%BB%93%E6%9E%9C&amp;show-results=1" title="全站搜索：潜在结果">潜在结果</a></p>
-<p class="catalog-actions"><a href="../issues/20261208/#post-2030">查看本期</a><a href="https://www.lianxh.cn/details/2030.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>代码没报错，结论却已被改写：当 AI Agent 悄悄接管你的研究判断</h3>
-
-<p class="catalog-meta">期次日期：2026-12-07</p>
-<p>介绍一项把 Agent 建议立场随机化的研究，讨论 AI 如何影响专业研究者在估计对象、模型选择和最终建议上的判断，并提出事前写下判断、请 Agent 提出反对理由和保留决策记录等做法。文章中的比例来自原研究，适用范围受任务和参与者样本约束。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E8%BE%85%E5%8A%A9%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：AI辅助研究">AI辅助研究</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E8%80%85%E5%88%A4%E6%96%AD&amp;show-results=1" title="全站搜索：研究者判断">研究者判断</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
-<p class="catalog-actions"><a href="../issues/20261207/#post-2028">查看本期</a><a href="https://www.lianxh.cn/details/2028.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>从 CSV 到 Parquet 与数据库：实证研究者的数据存储指南</h3>
-
-<p class="catalog-meta">期次日期：2026-12-07</p>
-<p>比较 CSV、JSON、关系型数据库与 Parquet 的适用场景，介绍 DuckDB 直接查询文件，并演示把筛选和关联后的数据接回 Stata。存储格式、查询引擎与数据库职责不同，选择应依据数据结构、重复查询及协作方式，流程不应无意改变研究样本单位。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%AD%98%E5%82%A8&amp;show-results=1" title="全站搜索：数据存储">数据存储</a> · <a class="tag-link" href="?q=DuckDB&amp;show-results=1" title="全站搜索：DuckDB">DuckDB</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
-<p class="catalog-actions"><a href="../issues/20261207/#post-2027">查看本期</a><a href="https://www.lianxh.cn/details/2027.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 

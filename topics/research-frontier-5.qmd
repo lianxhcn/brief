@@ -8,9 +8,65 @@ title: "新论文 · 第 5 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-4.html">上一页</a><span aria-current="page">第 5 / 70 页 · 共 697 条</span><a rel="next" href="research-frontier-6.html">下一页</a><a href="research-frontier-70.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-4.html">上一页</a><span aria-current="page">第 5 / 71 页 · 共 704 条</span><a rel="next" href="research-frontier-6.html">下一页</a><a href="research-frontier-71.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>招聘广告披露居家办公，会怎样影响招人与留人？</h3>
+<p class="catalog-citation">Ham, C. et al. (2026). Disclosing work-from-home flexibility to compete for talent? Evidence from job postings. Review of Accounting Studies.</p><p class="catalog-meta">发表日期：2026-11-21</p>
+<p class="catalog-meta">期次日期：2026-12-01</p>
+<p>居家办公弹性也是企业向求职者传递岗位价值的信息。文章用美国招聘广告研究企业何时突出这一待遇，以及它与岗位填补和后续员工流动的关系。研究提示，吸引应聘者与留住员工可能面临不同权衡；文中关联不能脱离样本与经验设计解释为普遍因果效应。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8B%9B%E8%81%98%E4%BF%A1%E6%81%AF&amp;show-results=1" title="全站搜索：招聘信息">招聘信息</a> · <a class="tag-link" href="?q=%E5%B1%85%E5%AE%B6%E5%8A%9E%E5%85%AC&amp;show-results=1" title="全站搜索：居家办公">居家办公</a> · <a class="tag-link" href="?q=%E6%88%98%E7%95%A5%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：战略披露">战略披露</a></p>
+<p class="catalog-actions"><a href="../issues/20261201/#paper-10-1007-s11142-026-10001-4">查看本期</a><a href="https://doi.org/10.1007/s11142-026-10001-4" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>不知道供应商成本分布，采购机制怎样设计？</h3>
+<p class="catalog-citation">Bergemann, D.; Heumann, T.; Morris, S. (2026). Procurement without priors: A simple mechanism and its notable performance. CEPR (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-01</p>
+<p class="catalog-meta">期次日期：2026-12-01</p>
+<p>买方不知道供应商成本，也没有先验分布时，文章研究按固定比例分享买方效用的简单采购机制。模型比较其对不同凸成本函数的剩余保证，并与更复杂的确定性机制作比较。保证依赖已知需求、凸成本和所讨论的机制类别，不是对任意实际采购流程的绩效承诺。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%87%87%E8%B4%AD%E6%9C%BA%E5%88%B6&amp;show-results=1" title="全站搜索：采购机制">采购机制</a> · <a class="tag-link" href="?q=%E7%A8%B3%E5%81%A5%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：稳健设计">稳健设计</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E7%BA%A6%E6%9D%9F&amp;show-results=1" title="全站搜索：信息约束">信息约束</a></p>
+<p class="catalog-actions"><a href="../issues/20261201/#paper-cepr-dp22235">查看本期</a><a href="https://cepr.org/publications/dp22235" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>非平稳面板还有内生缺失，怎样估计反事实？</h3>
+<p class="catalog-citation">Duan, J.; Pelger, M.; Xiong, R. (2026). Factor analysis for large nonstationary panels with endogenous missingness and applications to causal inference. Management Science.</p><p class="catalog-meta">发表日期：2026-11-30</p>
+<p class="catalog-meta">期次日期：2026-11-30</p>
+<p>面板的趋势、异质均值和缺失机制可能同时影响因子估计。wi-PCA 先作组内变换，再估计潜在因子，并为插补值构造逐元素推断，用于包含内生处理和潜在混杂的反事实面板。适用性取决于论文的数据生成、缺失模式和因子结构条件，不能视作任意缺失数据的通用修复。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%9E%E5%B9%B3%E7%A8%B3%E9%9D%A2%E6%9D%BF&amp;show-results=1" title="全站搜索：非平稳面板">非平稳面板</a> · <a class="tag-link" href="?q=%E7%BC%BA%E5%A4%B1%E6%95%B0%E6%8D%AE&amp;show-results=1" title="全站搜索：缺失数据">缺失数据</a> · <a class="tag-link" href="?q=%E5%9B%A0%E5%AD%90%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：因子模型">因子模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261130/#paper-10-1287-mnsc-2024-07616">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.07616" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>强制轮换审计机构，为什么未必带来首年降价？</h3>
+<p class="catalog-citation">Sufaj, D.; Dekeyser, S.; Willekens, M. (2026). The impact of mandatory audit firm rotation on competitive pricing strategies for new audit engagements: Evidence from the European Union. CAR.</p><p class="catalog-meta">发表日期：2026-11-18</p>
+<p class="catalog-meta">期次日期：2026-11-30</p>
+<p>强制轮换让更多审计项目重新进入市场，也缩短了审计机构收回首年折扣的合作期限。文章研究欧盟规则实施前后的新客户定价，并比较不同任期限制下的变化。结果提示，竞争机会增加与首年折扣扩大不能直接画等号；制度影响还取决于合作期限与定价激励，不能用单一市场指标评价监管成效。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%AE%A1%E8%AE%A1%E8%BD%AE%E6%8D%A2&amp;show-results=1" title="全站搜索：审计轮换">审计轮换</a> · <a class="tag-link" href="?q=%E5%B8%82%E5%9C%BA%E7%AB%9E%E4%BA%89&amp;show-results=1" title="全站搜索：市场竞争">市场竞争</a> · <a class="tag-link" href="?q=%E5%AE%9A%E4%BB%B7%E6%BF%80%E5%8A%B1&amp;show-results=1" title="全站搜索：定价激励">定价激励</a></p>
+<p class="catalog-actions"><a href="../issues/20261130/#paper-10-1111-1911-3846-70102">查看本期</a><a href="https://doi.org/10.1111/1911-3846.70102" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>过度自信指标，是否混入了真实能力？</h3>
+<p class="catalog-citation">Spiller, S. A. (2026). Widely used measures of overconfidence are confounded with ability. Management Science.</p><p class="catalog-meta">发表日期：2026-11-24</p>
+<p class="catalog-meta">期次日期：2026-11-29</p>
+<p>用自我评价减去实际表现来测量过度自信时，表现并不是能力的无误差观测。文章从分析模型与既有研究的重新分析出发，说明常用指标为何可能同时反映能力，并影响与其他行为的相关性解释。它质疑特定测量和推断方式，并不意味着所有信念偏差都可归因于能力。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BF%87%E5%BA%A6%E8%87%AA%E4%BF%A1&amp;show-results=1" title="全站搜索：过度自信">过度自信</a> · <a class="tag-link" href="?q=%E6%B5%8B%E9%87%8F%E8%AF%AF%E5%B7%AE&amp;show-results=1" title="全站搜索：测量误差">测量误差</a> · <a class="tag-link" href="?q=%E8%83%BD%E5%8A%9B%E5%B7%AE%E5%BC%82&amp;show-results=1" title="全站搜索：能力差异">能力差异</a></p>
+<p class="catalog-actions"><a href="../issues/20261129/#paper-10-1287-mnsc-2024-05184">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.05184" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>短期实验应测量什么，才能研究长期处理效应？</h3>
+<p class="catalog-citation">Kawato, K. (2026). What should an experiment measure? Combining a short-term experiment with confounded observational data to identify long-term treatment effects. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-23</p>
+<p class="catalog-meta">期次日期：2026-11-29</p>
+<p>长期观察数据可能有未观测混杂，随机实验又缺少长期随访。工作论文研究短期实验该收集哪些粗细程度的处理后测量，才能与观察数据结合识别长期平均处理效应，并提出基于有效影响函数的估计方法。识别依赖排除限制、完备性及测量设计等条件，并非把两类数据合并就能自动消除混杂。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%95%BF%E6%9C%9F%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：长期处理效应">长期处理效应</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E8%9E%8D%E5%90%88&amp;show-results=1" title="全站搜索：数据融合">数据融合</a> · <a class="tag-link" href="?q=%E5%AE%9E%E9%AA%8C%E8%AE%BE%E8%AE%A1&amp;show-results=1" title="全站搜索：实验设计">实验设计</a></p>
+<p class="catalog-actions"><a href="../issues/20261129/#paper-arxiv-2611-30599">查看本期</a><a href="https://arxiv.org/abs/2611.30599" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>企业心中的资本成本，为什么不同于市场预期回报？</h3>
+<p class="catalog-citation">Gormsen, N. J.; Huber, K. (2026). Firms’ perceived cost of capital. QJE.</p><p class="catalog-meta">发表日期：2026-11-26</p>
+<p class="catalog-meta">期次日期：2026-11-29</p>
+<p>企业作投资决策时采用的资本成本，是否等于债权人和股东要求的预期回报？文章以人工收集的数据比较企业的资本成本认知与不同定价基准，并用模型讨论这种认知差异如何影响资本配置。它把企业决策中的主观判断与资产定价连接起来；所用基准和资源配置含义依赖模型设定。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B5%84%E6%9C%AC%E6%88%90%E6%9C%AC&amp;show-results=1" title="全站搜索：资本成本">资本成本</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：企业投资">企业投资</a> · <a class="tag-link" href="?q=%E4%B8%BB%E8%A7%82%E4%BF%A1%E5%BF%B5&amp;show-results=1" title="全站搜索：主观信念">主观信念</a></p>
+<p class="catalog-actions"><a href="../issues/20261129/#paper-10-1093-qje-qjag056">查看本期</a><a href="https://doi.org/10.1093/qje/qjag056" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>机器学习选出的投资组合，夏普比率怎样推断？</h3>
 <p class="catalog-citation">Barendse, S.; Cheng, M. (2026). Sharpe ratio inference after machine learning. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-22</p>
@@ -35,64 +91,8 @@ title: "新论文 · 第 5 页"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80&amp;show-results=1" title="全站搜索：金融科技">金融科技</a> · <a class="tag-link" href="?q=%E4%BF%A1%E8%B4%B7%E6%8A%80%E6%9C%AF&amp;show-results=1" title="全站搜索：信贷技术">信贷技术</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：信息学习">信息学习</a></p>
 <p class="catalog-actions"><a href="../issues/20261127/#paper-10-1093-rfs-hhag101">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag101" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>定价误差能否分成特征以内和以外两部分？</h3>
-<p class="catalog-citation">Choi, J.; Yuan, M. (2026). Inferential theory for pricing errors with latent factors and firm characteristics. Management Science.</p><p class="catalog-meta">发表日期：2026-11-26</p>
-<p class="catalog-meta">期次日期：2026-11-27</p>
-<p>当因子暴露由企业特征解释时，定价误差也需要明确分解。文章把误差区分为可由特征解释、但与因子暴露正交的部分，以及同时正交于因子和特征的部分，并给出去偏估计与推断。它提供解释定价误差结构的框架；经济解释依赖所用特征与因子设定。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：资产定价">资产定价</a> · <a class="tag-link" href="?q=%E5%AE%9A%E4%BB%B7%E8%AF%AF%E5%B7%AE&amp;show-results=1" title="全站搜索：定价误差">定价误差</a> · <a class="tag-link" href="?q=%E5%8E%BB%E5%81%8F%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：去偏推断">去偏推断</a></p>
-<p class="catalog-actions"><a href="../issues/20261127/#paper-10-1287-mnsc-2025-04971">查看本期</a><a href="https://doi.org/10.1287/mnsc.2025.04971" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>文本中的混杂因素，怎样进入回归控制？</h3>
-<p class="catalog-citation">Qiao, M.; Huang, K. W. (2026). Correcting the unobserved textual confounding factors in regression by BERT and partially linear regression. Management Science.</p><p class="catalog-meta">发表日期：2026-11-26</p>
-<p class="catalog-meta">期次日期：2026-11-26</p>
-<p>从文本中提取一个核心变量后，其余文本信息仍可能与研究结果共同变化。文章用 BERT 嵌入构造文本控制变量，在部分线性模型中结合正交损失讨论估计偏误。方法的作用依赖文本承载相关混杂信息及模型条件；文本表示不能自动代替因果识别。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a> · <a class="tag-link" href="?q=BERT&amp;show-results=1" title="全站搜索：BERT">BERT</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：双重机器学习">双重机器学习</a></p>
-<p class="catalog-actions"><a href="../issues/20261126/#paper-10-1287-mnsc-2024-04758">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.04758" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>当统计指标会被操纵，政策评估测到了什么？</h3>
-<p class="catalog-citation">Gibilisco, M.; Horz, C. M. (2026). Juking the stats: Policing, misreporting, and policy evaluation. REStud.</p><p class="catalog-meta">发表日期：2026-11-26</p>
-<p class="catalog-meta">期次日期：2026-11-26</p>
-<p>犯罪统计同时取决于真实行为、执法投入和记录方式。文章建立犯罪与报告的博弈模型，讨论执法者因信号传递动机而少报或多报的条件，并说明提高操纵成本未必改善数据质量。对政策评估而言，报告指标的处理效应可能偏离真实结果的处理效应；这是模型推论，需要结合具体制度判断。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%94%BF%E7%AD%96%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：政策评估">政策评估</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E8%B4%A8%E9%87%8F&amp;show-results=1" title="全站搜索：数据质量">数据质量</a> · <a class="tag-link" href="?q=%E5%8D%9A%E5%BC%88%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：博弈模型">博弈模型</a></p>
-<p class="catalog-actions"><a href="../issues/20261126/#paper-10-1093-restud-rdag130">查看本期</a><a href="https://doi.org/10.1093/restud/rdag130" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>贸易依赖怎样转化为国际权力？</h3>
-<p class="catalog-citation">Liu, E.; Yang, D. Y. (2026). International power. QJE.</p><p class="catalog-meta">发表日期：2026-11-25</p>
-<p class="catalog-meta">期次日期：2026-11-25</p>
-<p>贸易联系在提高效率的同时，也可能让一方获得影响另一方的能力。文章以贸易争端与事后要挟模型构造双边不对称进口依赖指标，并结合双边互动与地缘关系资料研究其变化。它把贸易结构与谈判联系起来；权力的度量及经验解释依赖模型和指标构造。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B4%B8%E6%98%93%E4%BE%9D%E8%B5%96&amp;show-results=1" title="全站搜索：贸易依赖">贸易依赖</a> · <a class="tag-link" href="?q=%E5%9B%BD%E9%99%85%E6%9D%83%E5%8A%9B&amp;show-results=1" title="全站搜索：国际权力">国际权力</a> · <a class="tag-link" href="?q=%E5%9C%B0%E7%BC%98%E6%94%BF%E6%B2%BB&amp;show-results=1" title="全站搜索：地缘政治">地缘政治</a></p>
-<p class="catalog-actions"><a href="../issues/20261125/#paper-10-1093-qje-qjag061">查看本期</a><a href="https://doi.org/10.1093/qje/qjag061" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>货币紧缩还会改变劳动供给吗？</h3>
-<p class="catalog-citation">Graves, S.; Huckfeldt, C.; Swanson, E. T. (2026). The labor demand and labor supply channels of monetary policy. REStud.</p><p class="catalog-meta">发表日期：2026-11-25</p>
-<p class="catalog-meta">期次日期：2026-11-25</p>
-<p>文章把货币政策传导分成劳动需求与劳动供给两个渠道，考察政策公告和美联储主席讲话附近的利率变化与就业状态流动。作者再用异质性家庭和摩擦性劳动市场模型解释求职、退出与就业的联动。政策冲击的经验解释及机制比较依赖相应识别和模型条件。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B4%A7%E5%B8%81%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：货币政策">货币政策</a> · <a class="tag-link" href="?q=%E5%8A%B3%E5%8A%A8%E4%BE%9B%E7%BB%99&amp;show-results=1" title="全站搜索：劳动供给">劳动供给</a> · <a class="tag-link" href="?q=%E5%8A%B3%E5%8A%A8%E5%B8%82%E5%9C%BA%E6%B5%81%E5%8A%A8&amp;show-results=1" title="全站搜索：劳动市场流动">劳动市场流动</a></p>
-<p class="catalog-actions"><a href="../issues/20261125/#paper-10-1093-restud-rdag132">查看本期</a><a href="https://doi.org/10.1093/restud/rdag132" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>实验抽样与处理分配，怎样一起做精细分层？</h3>
-<p class="catalog-citation">Cytrynbaum, M. (2026). Fine stratification of survey experiments. REStud.</p><p class="catalog-meta">发表日期：2026-11-25</p>
-<p class="catalog-meta">期次日期：2026-11-25</p>
-<p>实验先从合格人群抽取参与者，再把入样者分配到处理组或对照组。文章在这两个阶段都采用匹配小组随机化，提供多变量匹配算法，并构造利用两阶段设计的信息进行推断的方法。它把样本代表性与估计精度联系起来；方差收益与可用人群规模、协变量预测能力及设计条件有关。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：随机实验">随机实验</a> · <a class="tag-link" href="?q=%E7%B2%BE%E7%BB%86%E5%88%86%E5%B1%82&amp;show-results=1" title="全站搜索：精细分层">精细分层</a> · <a class="tag-link" href="?q=%E4%BB%A3%E8%A1%A8%E6%80%A7%E6%8A%BD%E6%A0%B7&amp;show-results=1" title="全站搜索：代表性抽样">代表性抽样</a></p>
-<p class="catalog-actions"><a href="../issues/20261125/#paper-10-1093-restud-rdag131">查看本期</a><a href="https://doi.org/10.1093/restud/rdag131" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>低薪工作减少，主要靠企业退出还是内部涨薪？</h3>
-<p class="catalog-citation">Aeppli, C.; Roh, S.; Wilmers, N. (2026). Rising wages and the decline of low-wage work. American Sociological Review.</p><p class="catalog-meta">发表日期：2026-11-19</p>
-<p class="catalog-meta">期次日期：2026-11-25</p>
-<p>文章把低薪工作的减少分成企业进入退出、就业重新配置和存续企业内部变化，结合美国行政记录与工作评价面板研究工资增长。研究强调现有工作场所调整的重要性，并讨论劳动力市场趋紧、最低工资及工作重组的关联。不同渠道的分解不能直接当作单一政策的因果贡献。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BD%8E%E8%96%AA%E5%B7%A5%E4%BD%9C&amp;show-results=1" title="全站搜索：低薪工作">低薪工作</a> · <a class="tag-link" href="?q=%E5%B7%A5%E8%B5%84%E5%A2%9E%E9%95%BF&amp;show-results=1" title="全站搜索：工资增长">工资增长</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E5%BC%82%E8%B4%A8%E6%80%A7&amp;show-results=1" title="全站搜索：企业异质性">企业异质性</a></p>
-<p class="catalog-actions"><a href="../issues/20261125/#paper-10-1177-00031224261500693">查看本期</a><a href="https://doi.org/10.1177/00031224261500693" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-4.html">上一页</a><span aria-current="page">第 5 / 70 页 · 共 697 条</span><a rel="next" href="research-frontier-6.html">下一页</a><a href="research-frontier-70.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-4.html">上一页</a><span aria-current="page">第 5 / 71 页 · 共 704 条</span><a rel="next" href="research-frontier-6.html">下一页</a><a href="research-frontier-71.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
