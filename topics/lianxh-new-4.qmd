@@ -12,6 +12,30 @@ title: "新推文 · 第 4 页"
 
 <div class="catalog-grid">
 <article class="catalog-card">
+<h3>Google LangExtract：从文本到结构化数据</h3>
+
+<p class="catalog-meta">期次日期：2026-11-29</p>
+<p>以教学构造的民事判决书为例，演示 LangExtract 的提取规则、少样本示例、模型调用、原文定位及交互核查，并介绍长文档处理。适合把文本整理为可审查的结构化数据；定位到原文后，仍要核对上下文和研究定义。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%96%87%E6%9C%AC%E5%88%86%E6%9E%90&amp;show-results=1" title="全站搜索：文本分析">文本分析</a> · <a class="tag-link" href="?q=Python&amp;show-results=1" title="全站搜索：Python">Python</a></p>
+<p class="catalog-actions"><a href="../issues/20261129/#post-2010">查看本期</a><a href="https://www.lianxh.cn/details/2010.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>AI 便宜了一千倍，穷国为什么还可能越落越远？</h3>
+
+<p class="catalog-meta">期次日期：2026-11-29</p>
+<p>从两国增长模型解释 AI 成本下降与发展差距之间的关系，梳理技能互补、需求饱和和资源竞争等机制，并讨论补贴、培训及跨国转移的政策取舍。文章解读 NBER 工作论文，模型反事实需要结合其假设理解，不能当作已经发生的国家间效果。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：AI经济学">AI经济学</a> · <a class="tag-link" href="?q=%E5%8F%91%E5%B1%95%E7%BB%8F%E6%B5%8E%E5%AD%A6&amp;show-results=1" title="全站搜索：发展经济学">发展经济学</a> · <a class="tag-link" href="?q=%E7%90%86%E8%AE%BA%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：理论模型">理论模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261129/#post-2011">查看本期</a><a href="https://www.lianxh.cn/details/2011.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>构建记忆管理器：让 AI Agent 拥有记忆</h3>
+
+<p class="catalog-meta">期次日期：2026-11-28</p>
+<p>介绍为 Agent 建立记忆管理器的实现流程，涉及数据库、向量检索与辅助依赖，并说明如何存储和召回跨任务信息。适合了解记忆系统的组成和操作关系，具体部署仍需按自身数据、依赖与权限核对。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
+<p class="catalog-actions"><a href="../issues/20261128/#post-2008">查看本期</a><a href="https://www.lianxh.cn/details/2008.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
 <h3>AI 助力大规模复现：社会科学研究的可复现性新范式</h3>
 
 <p class="catalog-meta">期次日期：2026-11-28</p>
@@ -26,30 +50,6 @@ title: "新推文 · 第 4 页"
 <p>围绕不同研究、写作与代码任务介绍豆包桌面版的模型分工、额度倍率及自动路由，帮助读者按任务复杂度安排调用。文章中的型号、价格与性能说明对应其记录时点，实际选择应结合当前产品信息和具体任务测试。</p>
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
 <p class="catalog-actions"><a href="../issues/20261127/#post-2007">查看本期</a><a href="https://www.lianxh.cn/details/2007.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>给 AI Agent 项目瘦身：文件夹为什么会膨胀？如何整理？</h3>
-
-<p class="catalog-meta">期次日期：2026-11-27</p>
-<p>解释 Agent 数据分析项目为何容易积累环境、缓存、重复导出和临时文件，并讨论 Git 忽略、依赖重建及整理边界。整理前应分清来源数据、维护主本、交付成品与可重建产物，清理决定需要有恢复依据。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
-<p class="catalog-actions"><a href="../issues/20261127/#post-2006">查看本期</a><a href="https://www.lianxh.cn/details/2006.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>三重差分 (DDD) 之四：交错处理下的估计</h3>
-
-<p class="catalog-meta">期次日期：2026-11-26</p>
-<p>介绍交错处理下 DDD 可能混入的错误比较，梳理 clean placebo、插补、回归调整、逆概率加权、双重稳健及堆叠方案。读者可据具体处理时点和可用对照选择方法，同时保持对目标参数与比较组的说明。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
-<p class="catalog-actions"><a href="../issues/20261126/#post-2004">查看本期</a><a href="https://www.lianxh.cn/details/2004.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>Handoff：如何让 AI Agent 写好交接记录？</h3>
-
-<p class="catalog-meta">期次日期：2026-11-26</p>
-<p>以跨会话和跨设备接续研究项目为场景，说明何时写 Handoff、怎样记录目标、已确认决定、实际进度、证据与下一步，并附提示词。适合在数据分析项目中保护版本关系和未完成事项，接续时仍需核对现有文件与真实运行状态。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
-<p class="catalog-actions"><a href="../issues/20261126/#post-2005">查看本期</a><a href="https://www.lianxh.cn/details/2005.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 <article class="catalog-card">
 <h3>LLM 生成的标签，能直接放进回归吗？</h3>

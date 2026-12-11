@@ -8,9 +8,65 @@ title: "新论文 · 第 4 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-3.html">上一页</a><span aria-current="page">第 4 / 71 页 · 共 704 条</span><a rel="next" href="research-frontier-5.html">下一页</a><a href="research-frontier-71.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-3.html">上一页</a><span aria-current="page">第 4 / 72 页 · 共 711 条</span><a rel="next" href="research-frontier-5.html">下一页</a><a href="research-frontier-72.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>预测评分先求比值再平均，会带来什么问题？</h3>
+<p class="catalog-citation">Pohle, M. O. et al. (2026). Average first, then normalise: Pitfalls of relative scores in forecast evaluation. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-04</p>
+<p class="catalog-meta">期次日期：2026-12-07</p>
+<p>把每次预测损失除以基准损失后再平均，看似直观，却可能偏向基准并扭曲诚实报告预测的激励。文章比较算术、几何平均以及先平均损失再取比值的规则，并讨论点预测与概率预测。评分规则的选择需要结合任务和损失函数，不能只凭某个相对分数排序模型。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A2%84%E6%B5%8B%E8%AF%84%E4%BB%B7&amp;show-results=1" title="全站搜索：预测评价">预测评价</a> · <a class="tag-link" href="?q=%E7%9B%B8%E5%AF%B9%E8%AF%84%E5%88%86&amp;show-results=1" title="全站搜索：相对评分">相对评分</a> · <a class="tag-link" href="?q=%E5%9F%BA%E5%87%86%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：基准模型">基准模型</a></p>
+<p class="catalog-actions"><a href="../issues/20261207/#paper-arxiv-2612-07524">查看本期</a><a href="https://arxiv.org/abs/2612.07524v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>深随机森林不一致，会怎样影响 DML 的置信区间？</h3>
+<p class="catalog-citation">Chetverikov, D.; Shaikh, A.; Wilhelm, D. (2026). Inconsistency of deep random forests. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-03</p>
+<p class="catalog-meta">期次日期：2026-12-07</p>
+<p>文章证明，在固定节点规模等条件下，深随机森林的方差可能不会随样本量或树数量消失。作者进一步区分基于这类学习器的 DML 点估计一致性与置信区间覆盖，指出训练不确定性需要单独考虑。结论针对论文所定义的深随机森林和构造条件，不能概括为所有随机森林均无效。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E6%A3%AE%E6%9E%97&amp;show-results=1" title="全站搜索：随机森林">随机森林</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：双重机器学习">双重机器学习</a> · <a class="tag-link" href="?q=%E7%BD%AE%E4%BF%A1%E5%8C%BA%E9%97%B4&amp;show-results=1" title="全站搜索：置信区间">置信区间</a></p>
+<p class="catalog-actions"><a href="../issues/20261207/#paper-arxiv-2612-06569">查看本期</a><a href="https://arxiv.org/abs/2612.06569v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>AI 推荐配上解释，为什么未必改善评审？</h3>
+<p class="catalog-citation">Lane, J. N. et al. (2026). The narrative AI advantage? A field experiment on AI-augmented evaluations of early-stage innovations. Management Science.</p><p class="catalog-meta">发表日期：2026-12-07</p>
+<p class="catalog-meta">期次日期：2026-12-07</p>
+<p>文章在早期创新评审的现场实验中，比较人工评审、黑箱 LLM 推荐，以及相同推荐附带文字解释。作者发现，解释可能改变评审者对不同建议的服从方式，并使人更少独立核查。它把服从建议与判断质量区别开来；结论来自特定任务、推荐系统和专家评价基准。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%94%9F%E6%88%90%E5%BC%8FAI&amp;show-results=1" title="全站搜索：生成式AI">生成式AI</a> · <a class="tag-link" href="?q=%E7%8E%B0%E5%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：现场实验">现场实验</a> · <a class="tag-link" href="?q=%E5%88%9B%E6%96%B0%E8%AF%84%E5%AE%A1&amp;show-results=1" title="全站搜索：创新评审">创新评审</a></p>
+<p class="catalog-actions"><a href="../issues/20261207/#paper-10-1287-mnsc-2024-07984">查看本期</a><a href="https://doi.org/10.1287/mnsc.2024.07984" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>回购市场的抵押品需求，怎样影响货币政策传导？</h3>
+<p class="catalog-citation">Coen, J.; Coen, P.; Hüser, A. C. (2026). Collateral demand in wholesale funding markets. RFS.</p><p class="catalog-meta">发表日期：2026-11-23</p>
+<p class="catalog-meta">期次日期：2026-12-06</p>
+<p>回购交易既能融资，也能取得作为抵押品的资产。文章为英国国债回购市场建立异质性交易者模型并作结构估计，讨论抵押品需求如何改变市场活动及政策传导，再比较央行回购工具的设计。政策含义来自特定市场及模型反事实。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%9E%E8%B4%AD%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：回购市场">回购市场</a> · <a class="tag-link" href="?q=%E6%8A%B5%E6%8A%BC%E5%93%81%E9%9C%80%E6%B1%82&amp;show-results=1" title="全站搜索：抵押品需求">抵押品需求</a> · <a class="tag-link" href="?q=%E8%B4%A7%E5%B8%81%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：货币政策">货币政策</a></p>
+<p class="catalog-actions"><a href="../issues/20261206/#paper-10-1093-rfs-hhag099">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag099" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>CHILE：市场集中度怎样同时改变流动性和信息效率？</h3>
+<p class="catalog-citation">Avdis, E.; Glebkin, S. (2026). CHILE. RFS.</p><p class="catalog-meta">发表日期：2026-11-23</p>
+<p class="catalog-meta">期次日期：2026-12-06</p>
+<p>CHILE 是一个允许不对称信息、一般效用与任意支付的资产定价框架，随着市场规模扩张，总信息量仍保持有限。文章用它研究不同规模参与者带来的集中度变化，区分流动性和信息效率两个维度。两者可能方向不同，这是模型结论而非通用监管阈值。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%AF%B9%E7%A7%B0&amp;show-results=1" title="全站搜索：信息不对称">信息不对称</a> · <a class="tag-link" href="?q=%E6%B5%81%E5%8A%A8%E6%80%A7&amp;show-results=1" title="全站搜索：流动性">流动性</a> · <a class="tag-link" href="?q=%E5%B8%82%E5%9C%BA%E9%9B%86%E4%B8%AD%E5%BA%A6&amp;show-results=1" title="全站搜索：市场集中度">市场集中度</a></p>
+<p class="catalog-actions"><a href="../issues/20261206/#paper-10-1093-rfs-hhag100">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag100" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>资产定价中的少数因子假设，怎样检验？</h3>
+<p class="catalog-citation">He, J.; Zhao, L.; Zhou, G. (2026). A sparsity test of the factor loading matrix: A diagnostic tool in asset pricing. RFS.</p><p class="catalog-meta">发表日期：2026-11-30</p>
+<p class="catalog-meta">期次日期：2026-12-05</p>
+<p>少数因子是否足以解释收益的共同变动，是特征型资产定价模型的关键问题。文章提出因子载荷矩阵的稀疏性检验，用于判断数据需要较低维还是较丰富的因子结构。它提供模型诊断工具，具体因子数量与结论仍依赖所检验的模型、资产集合与样本。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%9B%A0%E5%AD%90%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：因子模型">因子模型</a> · <a class="tag-link" href="?q=%E7%A8%80%E7%96%8F%E6%80%A7%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：稀疏性检验">稀疏性检验</a> · <a class="tag-link" href="?q=%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：资产定价">资产定价</a></p>
+<p class="catalog-actions"><a href="../issues/20261205/#paper-10-1093-rfs-hhag102">查看本期</a><a href="https://doi.org/10.1093/rfs/hhag102" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>竞争更激烈，企业就会披露更多信息吗？</h3>
+<p class="catalog-citation">Boleslavsky, R.; Krasteva, S. (2026). Limits of disclosure in search markets. REStud.</p><p class="catalog-meta">发表日期：2026-11-23</p>
+<p class="catalog-meta">期次日期：2026-12-05</p>
+<p>文章研究搜索成本不同的消费者共同参与市场时，企业会披露多少信息。模型中，容易比较产品的消费者鼓励真实披露，搜索成本较高的消费者则可能形成隐瞒激励，因此激烈竞争也可能伴随部分披露。消费者福利的变化并不一致，结论取决于搜索成本与市场结构。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%90%9C%E7%B4%A2%E5%B8%82%E5%9C%BA&amp;show-results=1" title="全站搜索：搜索市场">搜索市场</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2&amp;show-results=1" title="全站搜索：信息披露">信息披露</a> · <a class="tag-link" href="?q=%E6%B6%88%E8%B4%B9%E8%80%85%E5%BC%82%E8%B4%A8%E6%80%A7&amp;show-results=1" title="全站搜索：消费者异质性">消费者异质性</a></p>
+<p class="catalog-actions"><a href="../issues/20261205/#paper-10-1093-restud-rdag129">查看本期</a><a href="https://doi.org/10.1093/restud/rdag129" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>房价上涨带来的房产税，如何影响不愿借款的业主？</h3>
 <p class="catalog-citation">Wong, F. (2026). Taxing homeowners who can&#x27;t or won&#x27;t borrow. REStud.</p><p class="catalog-meta">发表日期：2026-11-23</p>
@@ -35,64 +91,8 @@ title: "新论文 · 第 4 页"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E7%BD%91%E7%BB%9C&amp;show-results=1" title="全站搜索：信息网络">信息网络</a> · <a class="tag-link" href="?q=%E9%80%89%E6%8B%A9%E6%80%A7%E8%BD%AC%E5%8F%91&amp;show-results=1" title="全站搜索：选择性转发">选择性转发</a> · <a class="tag-link" href="?q=%E6%9E%81%E5%8C%96&amp;show-results=1" title="全站搜索：极化">极化</a></p>
 <p class="catalog-actions"><a href="../issues/20261204/#paper-10-1093-qje-qjag062">查看本期</a><a href="https://doi.org/10.1093/qje/qjag062" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>用 LLM 研究历史金融数据，怎样检查前视偏差？</h3>
-<p class="catalog-citation">Engelberg, J. et al. (2026). Lookahead bias in large language models: Measurement and mitigation. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-03</p>
-<p class="catalog-meta">期次日期：2026-12-04</p>
-<p>用近期训练的语言模型处理历史材料，可能让未来信息进入研究。文章比较两类策略：改写文本以去除可识别信息，以及使用仅接触对应历史时点之前资料的模型，并以新闻预测股票收益说明取舍。是否存在实质偏差需要任务匹配的基准，任何单一去标识方式都不能自动保证无泄漏。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：大语言模型">大语言模型</a> · <a class="tag-link" href="?q=%E5%89%8D%E8%A7%86%E5%81%8F%E5%B7%AE&amp;show-results=1" title="全站搜索：前视偏差">前视偏差</a> · <a class="tag-link" href="?q=%E9%87%91%E8%9E%8D%E6%96%87%E6%9C%AC&amp;show-results=1" title="全站搜索：金融文本">金融文本</a></p>
-<p class="catalog-actions"><a href="../issues/20261204/#paper-arxiv-2612-05165">查看本期</a><a href="https://arxiv.org/abs/2612.05165v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>邻近溢出与横截面相关同时存在，DiD 怎样推断？</h3>
-<p class="catalog-citation">Ciaccio, A.; Tosetti, E. (2026). Difference-in-differences with neighbourhood interference and cross-section dependence. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-02</p>
-<p class="catalog-meta">期次日期：2026-12-03</p>
-<p>文章在分期处理的多期 DiD 中同时考虑邻近干扰与剩余横截面相关，分别定义直接、联合和溢出效应，并提出双重逆概率加权及网络、空间 HAC 推断。它把效应定义与误差依赖区分开来；识别和推断依赖暴露定义、选择调整和弱相关等条件。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：双重差分">双重差分</a> · <a class="tag-link" href="?q=%E7%A9%BA%E9%97%B4%E6%BA%A2%E5%87%BA&amp;show-results=1" title="全站搜索：空间溢出">空间溢出</a> · <a class="tag-link" href="?q=%E7%A8%B3%E5%81%A5%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：稳健推断">稳健推断</a></p>
-<p class="catalog-actions"><a href="../issues/20261203/#paper-arxiv-2612-04003">查看本期</a><a href="https://arxiv.org/abs/2612.04003v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>绿色资本要求，会不会挤出清洁企业贷款？</h3>
-<p class="catalog-citation">Oehmke, M.; Opp, M. M. (2026). Green capital requirements: Prudential regulation, credit allocation, and climate policy. JF.</p><p class="catalog-meta">发表日期：2026-12-03</p>
-<p class="catalog-meta">期次日期：2026-12-03</p>
-<p>银行资本要求既影响风险承担，也改变信贷在企业之间的分配。文章建立模型，说明提高高排放企业贷款的资本要求，可能通过银行资本约束挤出清洁企业融资，并讨论审慎监管与减排目标的权衡。结论并非某项现实政策的直接效果估计，须结合资金约束和替代融资渠道理解。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%B5%84%E6%9C%AC%E7%9B%91%E7%AE%A1&amp;show-results=1" title="全站搜索：资本监管">资本监管</a> · <a class="tag-link" href="?q=%E7%BB%BF%E8%89%B2%E4%BF%A1%E8%B4%B7&amp;show-results=1" title="全站搜索：绿色信贷">绿色信贷</a> · <a class="tag-link" href="?q=%E6%B0%94%E5%80%99%E6%94%BF%E7%AD%96&amp;show-results=1" title="全站搜索：气候政策">气候政策</a></p>
-<p class="catalog-actions"><a href="../issues/20261203/#paper-10-1111-jofi-70104">查看本期</a><a href="https://doi.org/10.1111/jofi.70104" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>AI 预测怎样与 A/B 测试结果结合？</h3>
-<p class="catalog-citation">Kessler, R.; Taubinsky, D. (2026). Forecast information: A practitioner&#x27;s guide to incorporating AI predictions into empirical measurement. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-01</p>
-<p class="catalog-meta">期次日期：2026-12-03</p>
-<p>文章为产品变更评估中的辅助预测建立统计框架，定义预测信息，用来比较预测与真实效应之间的有效联系，再讨论它与实验估计的结合。作者以平台产品实验研究 agentic AI 预测的作用。预测信息的决策含义具有分布条件，应用效果也依赖预测任务和可用示例。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=A%2FB%E6%B5%8B%E8%AF%95&amp;show-results=1" title="全站搜索：A/B测试">A/B测试</a> · <a class="tag-link" href="?q=%E8%BE%85%E5%8A%A9%E9%A2%84%E6%B5%8B&amp;show-results=1" title="全站搜索：辅助预测">辅助预测</a> · <a class="tag-link" href="?q=%E5%86%B3%E7%AD%96%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：决策评估">决策评估</a></p>
-<p class="catalog-actions"><a href="../issues/20261203/#paper-arxiv-2612-02894">查看本期</a><a href="https://arxiv.org/abs/2612.02894v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>未公开的研究结果，只是零结果被压下去了吗？</h3>
-<p class="catalog-citation">Fernando Hoces de la Guardia et al. (2026). Beyond Publication Bias: Characterizing and Understanding Missing Results in Economics. NBER (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-23</p>
-<p class="catalog-meta">期次日期：2026-12-02</p>
-<p>研究结果缺失，不必然等于只隐藏不显著结果。工作论文从预注册假设层面追踪经济学研究结果是否公开，并用随机干预比较直接联系作者、提高关注和提供协助等做法。它把完整报告责任从论文层面推进到假设层面，提醒研究者区别结果缺失与显著性选择；结论针对相应注册队列和干预。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A2%84%E6%B3%A8%E5%86%8C&amp;show-results=1" title="全站搜索：预注册">预注册</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%9C%E7%BC%BA%E5%A4%B1&amp;show-results=1" title="全站搜索：结果缺失">结果缺失</a> · <a class="tag-link" href="?q=%E5%8F%91%E8%A1%A8%E5%81%8F%E8%AF%AF&amp;show-results=1" title="全站搜索：发表偏误">发表偏误</a></p>
-<p class="catalog-actions"><a href="../issues/20261202/#paper-nber-w36044">查看本期</a><a href="https://doi.org/10.3386/w36044" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>无条件分位数边际效应，怎样利用更完整的信息估计？</h3>
-<p class="catalog-citation">Kato, R.; Sasaki, Y. (2026). Root-$n$ asymptotically normal estimation of unconditional quantile partial effects. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-30</p>
-<p class="catalog-meta">期次日期：2026-12-02</p>
-<p>文章在分位数回归框架内研究无条件分位数边际效应，通过对条件分位数索引积分利用更广泛的信息，并推导影响函数、渐近正态性和插入式标准误。它讨论的是在相应正则条件下改进同一估计目标的估计方式，不意味着所有分位数问题都具有相同收敛速度。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%97%A0%E6%9D%A1%E4%BB%B6%E5%88%86%E4%BD%8D%E6%95%B0&amp;show-results=1" title="全站搜索：无条件分位数">无条件分位数</a> · <a class="tag-link" href="?q=%E5%BD%B1%E5%93%8D%E5%87%BD%E6%95%B0&amp;show-results=1" title="全站搜索：影响函数">影响函数</a> · <a class="tag-link" href="?q=%E6%A0%87%E5%87%86%E8%AF%AF&amp;show-results=1" title="全站搜索：标准误">标准误</a></p>
-<p class="catalog-actions"><a href="../issues/20261202/#paper-arxiv-2612-00350">查看本期</a><a href="https://arxiv.org/abs/2612.00350v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>按揭纾困为何难以阻止止赎？</h3>
-<p class="catalog-citation">Kytömaa, L. (2026). The roles of borrower private information and mortgage relief design in foreclosure prevention. REStud.</p><p class="catalog-meta">发表日期：2026-12-01</p>
-<p class="catalog-meta">期次日期：2026-12-02</p>
-<p>住房贷款纾困同时面对借款人的私人信息、办理成本和救助力度的约束。文章建立银行与借款人互动的结构模型，并用于评估美国 HAMP 计划下的贷款减免与止赎。它帮助区分政策工具作用于哪个摩擦；反事实政策比较依赖模型设定及其估计。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%8C%89%E6%8F%AD%E7%BA%BE%E5%9B%B0&amp;show-results=1" title="全站搜索：按揭纾困">按揭纾困</a> · <a class="tag-link" href="?q=%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%AF%B9%E7%A7%B0&amp;show-results=1" title="全站搜索：信息不对称">信息不对称</a> · <a class="tag-link" href="?q=%E7%BB%93%E6%9E%84%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：结构模型">结构模型</a></p>
-<p class="catalog-actions"><a href="../issues/20261202/#paper-10-1093-restud-rdag126">查看本期</a><a href="https://doi.org/10.1093/restud/rdag126" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-3.html">上一页</a><span aria-current="page">第 4 / 71 页 · 共 704 条</span><a rel="next" href="research-frontier-5.html">下一页</a><a href="research-frontier-71.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="research-frontier.html">首页</a><a rel="prev" href="research-frontier-3.html">上一页</a><span aria-current="page">第 4 / 72 页 · 共 711 条</span><a rel="next" href="research-frontier-5.html">下一页</a><a href="research-frontier-72.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

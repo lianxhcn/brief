@@ -12,6 +12,30 @@ title: "新推文"
 
 <div class="catalog-grid">
 <article class="catalog-card">
+<h3>给 AI Agent 项目瘦身：文件夹为什么会膨胀？如何整理？</h3>
+
+<p class="catalog-meta">期次日期：2026-12-12</p>
+<p>解释 Agent 数据分析项目为何容易积累环境、缓存、重复导出和临时文件，并讨论 Git 忽略、依赖重建及整理边界。整理前应分清来源数据、维护主本、交付成品与可重建产物，清理决定需要有恢复依据。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
+<p class="catalog-actions"><a href="../issues/20261212/#post-2006">查看本期</a><a href="https://www.lianxh.cn/details/2006.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>三重差分 (DDD) 之四：交错处理下的估计</h3>
+
+<p class="catalog-meta">期次日期：2026-12-12</p>
+<p>介绍交错处理下 DDD 可能混入的错误比较，梳理 clean placebo、插补、回归调整、逆概率加权、双重稳健及堆叠方案。读者可据具体处理时点和可用对照选择方法，同时保持对目标参数与比较组的说明。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%B8%89%E9%87%8D%E5%B7%AE%E5%88%86&amp;show-results=1" title="全站搜索：三重差分">三重差分</a> · <a class="tag-link" href="?q=%E5%9B%A0%E6%9E%9C%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：因果推断">因果推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261212/#post-2004">查看本期</a><a href="https://www.lianxh.cn/details/2004.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>Handoff：如何让 AI Agent 写好交接记录？</h3>
+
+<p class="catalog-meta">期次日期：2026-12-12</p>
+<p>以跨会话和跨设备接续研究项目为场景，说明何时写 Handoff、怎样记录目标、已确认决定、实际进度、证据与下一步，并附提示词。适合在数据分析项目中保护版本关系和未完成事项，接续时仍需核对现有文件与真实运行状态。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5&amp;show-results=1" title="全站搜索：研究实践">研究实践</a></p>
+<p class="catalog-actions"><a href="../issues/20261212/#post-2005">查看本期</a><a href="https://www.lianxh.cn/details/2005.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
 <h3>三重差分 (DDD) 之二：什么时候会失效</h3>
 
 <p class="catalog-meta">期次日期：2026-12-11</p>
@@ -66,30 +90,6 @@ title: "新推文"
 <p>延续边际效应系列，区分固定协变量取值与对观察样本求平均，说明预测边际的计算，并把思路扩展到 Probit 和 Poisson。不同计算方式回答的问题不同，结果解释应同时说明协变量如何取值及对应的人群。</p>
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
 <p class="catalog-actions"><a href="../issues/20261209/#post-1999">查看本期</a><a href="https://www.lianxh.cn/details/1999.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>边际效应（三）：交互项的边际效应与标准误</h3>
-
-<p class="catalog-meta">期次日期：2026-12-09</p>
-<p>讨论非线性模型中交互项系数与概率尺度交互效应的区别，并解释隐含交互、Delta 方法及标准误的计算。适合在 Logit 等模型中报告调节关系时，明确比较的概率差及不确定性，避免只依据乘积项系数判断交互效果。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
-<p class="catalog-actions"><a href="../issues/20261209/#post-2000">查看本期</a><a href="https://www.lianxh.cn/details/2000.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>边际效应（一）：为什么 logit 系数不能直接解释？</h3>
-
-<p class="catalog-meta">期次日期：2026-12-09</p>
-<p>从 Logit 系数、胜算比和概率变化的区别出发，用数据示例及 margins 解释平均边际效应。适合先弄清研究需要解释哪一种效应，再选择报告方式；系数的方向和大小不能直接当作概率变化。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
-<p class="catalog-actions"><a href="../issues/20261209/#post-1998">查看本期</a><a href="https://www.lianxh.cn/details/1998.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>理解内生性：遗漏变量与选择偏差</h3>
-
-<p class="catalog-meta">期次日期：2026-12-08</p>
-<p>在回归框架下联系遗漏变量偏误、混淆、内生性和选择偏差，借 DAG 区分后门路径及对撞结构，并用 Stata 模拟说明系数和区间如何变化。文章摘译并扩展 Stata Blog 的概念讲解，适合在选择识别策略前梳理偏误来源。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%86%85%E7%94%9F%E6%80%A7&amp;show-results=1" title="全站搜索：内生性">内生性</a> · <a class="tag-link" href="?q=DAG&amp;show-results=1" title="全站搜索：DAG">DAG</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
-<p class="catalog-actions"><a href="../issues/20261208/#post-2029">查看本期</a><a href="https://www.lianxh.cn/details/2029.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 

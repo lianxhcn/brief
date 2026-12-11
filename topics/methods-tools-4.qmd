@@ -8,9 +8,17 @@ title: "新方法 · 第 4 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-3.html">上一页</a><span aria-current="page">第 4 / 18 页 · 共 172 条</span><a rel="next" href="methods-tools-5.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-3.html">上一页</a><span aria-current="page">第 4 / 18 页 · 共 173 条</span><a rel="next" href="methods-tools-5.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>XTURCOINT：把面板共同因子、结构突变与协整检验放在同一入口</h3>
+
+<p class="catalog-meta">期次日期：2026-11-14</p>
+<p>面板数据存在共同冲击或结构突变时，普通单位根检验未必合适。XTURCOINT 将 GAUSS 库中的部分面板检验移植到 Stata，涵盖横截面相关、带共同因子的单位根、断点与协整，并给出已有命令的对应表。工具要求平衡面板；CUSUM 与 ADF 协整检验的原假设方向不同，需先确认研究设定。帮助明确部分默认沿用 GAUSS 实现，与论文公式不同，具体默认及论文公式选项须按子命令说明选择；作者的一致性检验不代替使用者核查。可用 <code>ssc install xturcoint</code> 安装，需 Stata 14。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E9%9D%A2%E6%9D%BF%E5%8D%95%E4%BD%8D%E6%A0%B9&amp;show-results=1" title="全站搜索：面板单位根">面板单位根</a> · <a class="tag-link" href="?q=%E6%A8%AA%E6%88%AA%E9%9D%A2%E7%9B%B8%E5%85%B3&amp;show-results=1" title="全站搜索：横截面相关">横截面相关</a> · <a class="tag-link" href="?q=%E5%8D%8F%E6%95%B4%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：协整检验">协整检验</a></p>
+<p class="catalog-actions"><a href="../issues/20261114/#tool-xturcoint-1-0-0">查看本期</a><a href="https://ideas.repec.org/c/boc/bocode/s460021.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>ModalNet 0.3.1：为正值数据的众数回归补齐空模型比较</h3>
 
@@ -83,16 +91,8 @@ title: "新方法 · 第 4 页"
 <p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E9%AB%98%E7%BB%B4%E5%9B%BA%E5%AE%9A%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：高维固定效应">高维固定效应</a> · <a class="tag-link" href="?q=PPML&amp;show-results=1" title="全站搜索：PPML">PPML</a> · <a class="tag-link" href="?q=%E5%8E%9F%E7%94%9F%E6%8F%92%E4%BB%B6&amp;show-results=1" title="全站搜索：原生插件">原生插件</a></p>
 <p class="catalog-actions"><a href="../issues/20261110/#tool-stata-fereg-0-5-3">查看本期</a><a href="https://github.com/johannes-schmieder/fereg/releases/tag/v0.5.3" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>slidegraph：用透明度生成版面稳定的分步展示图</h3>
-
-<p class="catalog-meta">期次日期：2026-11-09</p>
-<p>slidegraph 1.3.0 按颜色标识控制图层透明度，在每帧保留全部数据系列，减少逐页删去系列造成的坐标轴和图例位置跳动。可用累积出现或聚焦、淡化、隐藏三状态模式，同时输出论文整图、演示帧和 Beamer 叠放代码；PowerPoint 可使用导出的图，并非已验证的原生动画接口。相同颜色字符串的图层不能独立切换，需用不同标识；RGB 格式、导出结果和实际版面仍须逐帧复核。Stata 15 起可用。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%88%86%E6%AD%A5%E5%9B%BE%E5%BD%A2&amp;show-results=1" title="全站搜索：分步图形">分步图形</a> · <a class="tag-link" href="?q=%E9%80%8F%E6%98%8E%E5%BA%A6&amp;show-results=1" title="全站搜索：透明度">透明度</a> · <a class="tag-link" href="?q=%E5%AD%A6%E6%9C%AF%E6%BC%94%E7%A4%BA&amp;show-results=1" title="全站搜索：学术演示">学术演示</a></p>
-<p class="catalog-actions"><a href="../issues/20261109/#tool-slidegraph-1-3-0">查看本期</a><a href="https://ideas.repec.org/c/boc/bocode/s460013.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-3.html">上一页</a><span aria-current="page">第 4 / 18 页 · 共 172 条</span><a rel="next" href="methods-tools-5.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-3.html">上一页</a><span aria-current="page">第 4 / 18 页 · 共 173 条</span><a rel="next" href="methods-tools-5.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

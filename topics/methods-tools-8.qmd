@@ -8,9 +8,17 @@ title: "新方法 · 第 8 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-7.html">上一页</a><span aria-current="page">第 8 / 18 页 · 共 172 条</span><a rel="next" href="methods-tools-9.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-7.html">上一页</a><span aria-current="page">第 8 / 18 页 · 共 173 条</span><a rel="next" href="methods-tools-9.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>LARF：二元处理与二元工具变量的局部响应</h3>
+
+<p class="catalog-meta">期次日期：2026-10-27</p>
+<p>LARF 实现二元内生处理与二元工具变量下的局部平均响应函数估计，结果变量可为二元或连续变量。手册以 401(k) 数据说明工具变量诱导概率、伪权重和第二步响应函数的衔接，并区分最小二乘、最大似然与边际效应输出。当前 CRAN 版本为 1.5，发行日期不等于方法首次提出。使用仍需论证工具变量的相关性、排除限制与单调性等条件。安装为 <code>install.packages(&quot;LARF&quot;)</code>。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：处理效应">处理效应</a></p>
+<p class="catalog-actions"><a href="../issues/20261027/#tool-larf-1-5">查看本期</a><a href="https://cran.r-project.org/package=LARF" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>tightenBlock：在平衡约束下收紧观察研究分块</h3>
 
@@ -83,16 +91,8 @@ title: "新方法 · 第 8 页"
 <p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E9%A2%84%E6%B5%8B%E6%A0%A1%E5%87%86&amp;show-results=1" title="全站搜索：预测校准">预测校准</a> · <a class="tag-link" href="?q=%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7%E5%88%86%E8%A7%A3&amp;show-results=1" title="全站搜索：不确定性分解">不确定性分解</a></p>
 <p class="catalog-actions"><a href="../issues/20261025/#tool-errortracer-1-4-0">查看本期</a><a href="https://cran.r-project.org/package=ErrorTracer" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>DistLagHet：复杂处理路径下的效应估计</h3>
-
-<p class="catalog-meta">期次日期：2026-10-25</p>
-<p>CRAN 新包 DistLagHet 提供平行趋势假设下复杂处理设计的效应估计，包含有限滞后、完整动态和滞后交互三类设定，并提供 bootstrap 实现和模拟数据示例。方法依据为 de Chaisemartin 与 D’Haultfoeuille 的研究；不能因为能运行估计就认定平行趋势成立，实际使用前应检查对应模型与处理路径。可通过 <code>install.packages(&quot;DistLagHet&quot;)</code> 获取；发布时部分平台二进制尚未同步，可能需要编译环境。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%B9%B3%E8%A1%8C%E8%B6%8B%E5%8A%BF&amp;show-results=1" title="全站搜索：平行趋势">平行趋势</a> · <a class="tag-link" href="?q=%E5%8A%A8%E6%80%81%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：动态处理效应">动态处理效应</a></p>
-<p class="catalog-actions"><a href="../issues/20261025/#tool-distlaghet-0-1-0">查看本期</a><a href="https://cran.r-project.org/package=DistLagHet" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-7.html">上一页</a><span aria-current="page">第 8 / 18 页 · 共 172 条</span><a rel="next" href="methods-tools-9.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-7.html">上一页</a><span aria-current="page">第 8 / 18 页 · 共 173 条</span><a rel="next" href="methods-tools-9.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

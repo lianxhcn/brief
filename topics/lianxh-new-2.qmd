@@ -12,6 +12,30 @@ title: "新推文 · 第 2 页"
 
 <div class="catalog-grid">
 <article class="catalog-card">
+<h3>边际效应（三）：交互项的边际效应与标准误</h3>
+
+<p class="catalog-meta">期次日期：2026-12-09</p>
+<p>讨论非线性模型中交互项系数与概率尺度交互效应的区别，并解释隐含交互、Delta 方法及标准误的计算。适合在 Logit 等模型中报告调节关系时，明确比较的概率差及不确定性，避免只依据乘积项系数判断交互效果。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261209/#post-2000">查看本期</a><a href="https://www.lianxh.cn/details/2000.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>边际效应（一）：为什么 logit 系数不能直接解释？</h3>
+
+<p class="catalog-meta">期次日期：2026-12-09</p>
+<p>从 Logit 系数、胜算比和概率变化的区别出发，用数据示例及 margins 解释平均边际效应。适合先弄清研究需要解释哪一种效应，再选择报告方式；系数的方向和大小不能直接当作概率变化。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E9%99%85%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：边际效应">边际效应</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261209/#post-1998">查看本期</a><a href="https://www.lianxh.cn/details/1998.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>理解内生性：遗漏变量与选择偏差</h3>
+
+<p class="catalog-meta">期次日期：2026-12-08</p>
+<p>在回归框架下联系遗漏变量偏误、混淆、内生性和选择偏差，借 DAG 区分后门路径及对撞结构，并用 Stata 模拟说明系数和区间如何变化。文章摘译并扩展 Stata Blog 的概念讲解，适合在选择识别策略前梳理偏误来源。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%86%85%E7%94%9F%E6%80%A7&amp;show-results=1" title="全站搜索：内生性">内生性</a> · <a class="tag-link" href="?q=DAG&amp;show-results=1" title="全站搜索：DAG">DAG</a> · <a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a></p>
+<p class="catalog-actions"><a href="../issues/20261208/#post-2029">查看本期</a><a href="https://www.lianxh.cn/details/2029.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
 <h3>因果推断的三大识别假设</h3>
 
 <p class="catalog-meta">期次日期：2026-12-08</p>
@@ -66,30 +90,6 @@ title: "新推文 · 第 2 页"
 <p>介绍 StatsClaw 将统计软件开发拆为职责和信息受限的多 Agent 流程，用理解检查、代码生成和独立验证组织工作。文章以 Probit 案例、角色提示词和 Python 模拟代码说明实施方式；其案例结果对应特定任务，应用到新方法时仍须设计独立的数值核验依据。</p>
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E7%BB%9F%E8%AE%A1%E8%BD%AF%E4%BB%B6&amp;show-results=1" title="全站搜索：统计软件">统计软件</a> · <a class="tag-link" href="?q=%E7%8B%AC%E7%AB%8B%E9%AA%8C%E8%AF%81&amp;show-results=1" title="全站搜索：独立验证">独立验证</a> · <a class="tag-link" href="?q=AI%E5%B7%A5%E4%BD%9C%E6%B5%81&amp;show-results=1" title="全站搜索：AI工作流">AI工作流</a></p>
 <p class="catalog-actions"><a href="../issues/20261205/#post-2023">查看本期</a><a href="https://www.lianxh.cn/details/2023.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>pariv：工具变量高度共线性时的 IV 估计</h3>
-
-<p class="catalog-meta">期次日期：2026-12-04</p>
-<p>介绍工具变量近似共线性可能引起的数值不稳定，以及 pariv 的分块回归与随机置换检查，结合 2SLS 公式和作者的 Stata 示例讨论变量顺序与软件版本差异。数值稳定性与工具变量的识别有效性须分别判断，计算改进不能解决工具变量本身不外生的问题。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a> · <a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E6%95%B0%E5%80%BC%E7%A8%B3%E5%AE%9A%E6%80%A7&amp;show-results=1" title="全站搜索：数值稳定性">数值稳定性</a></p>
-<p class="catalog-actions"><a href="../issues/20261204/#post-2021">查看本期</a><a href="https://www.lianxh.cn/details/2021.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>AI 访谈（二）：从零跑通你的第一场 AI 访谈</h3>
-
-<p class="catalog-meta">期次日期：2026-12-04</p>
-<p>按实施顺序介绍 AI 访谈的技术路线、成本估算、Colab 与本地部署、系统提示词、语音轮次和招募对接，附中文模板。还包括试点检查、资料编码、知情同意及数据责任；部署步骤和作者示例应结合具体研究与平台要求核查。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=AI%E8%AE%BF%E8%B0%88&amp;show-results=1" title="全站搜索：AI访谈">AI访谈</a> · <a class="tag-link" href="?q=%E7%A0%94%E7%A9%B6%E5%AE%9E%E6%96%BD&amp;show-results=1" title="全站搜索：研究实施">研究实施</a> · <a class="tag-link" href="?q=%E6%8F%90%E7%A4%BA%E8%AF%8D&amp;show-results=1" title="全站搜索：提示词">提示词</a></p>
-<p class="catalog-actions"><a href="../issues/20261204/#post-2020">查看本期</a><a href="https://www.lianxh.cn/details/2020.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>CLI-Anything 上手记：文档转换、文献引注、录音转写</h3>
-
-<p class="catalog-meta">期次日期：2026-12-03</p>
-<p>围绕 CLI-Anything，介绍在 Windows 上调用专业软件的文档转换、DOI 引注和录音转写三条流程，保留命令、产出及验收标准，也说明不适合使用的场景。文中的耗时和运行记录属于作者测试，实际表现仍取决于软件版本、文件和运行环境。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%B7%A5%E5%85%B7&amp;show-results=1" title="全站搜索：命令行工具">命令行工具</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E5%BC%95%E6%B3%A8&amp;show-results=1" title="全站搜索：文献引注">文献引注</a> · <a class="tag-link" href="?q=%E5%BD%95%E9%9F%B3%E8%BD%AC%E5%86%99&amp;show-results=1" title="全站搜索：录音转写">录音转写</a></p>
-<p class="catalog-actions"><a href="../issues/20261203/#post-2018">查看本期</a><a href="https://www.lianxh.cn/details/2018.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
 </div>
 

@@ -8,9 +8,17 @@ title: "新方法 · 第 6 页"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-5.html">上一页</a><span aria-current="page">第 6 / 18 页 · 共 172 条</span><a rel="next" href="methods-tools-7.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-5.html">上一页</a><span aria-current="page">第 6 / 18 页 · 共 173 条</span><a rel="next" href="methods-tools-7.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>tabtools：统一整理与导出 Stata 结果表</h3>
+
+<p class="catalog-meta">期次日期：2026-11-03</p>
+<p>tabtools 把描述统计、交叉表和回归结果整理为样式一致的表格，可导出 Excel、Markdown 与 CSV，并设置会话内的字体、边框和输出位置，适合减少论文表格的重复排版。需要 Stata 17。须注意 Excel 单元格按文本写入，即使显示为数字也不能直接用于数值计算、排序或作图；应另取数值结果并核对样本与标签。安装为 <code>ssc install tabtools</code>。</p>
+<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=Stata&amp;show-results=1" title="全站搜索：Stata">Stata</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E7%BB%93%E6%9E%9C%E8%BE%93%E5%87%BA&amp;show-results=1" title="全站搜索：结果输出">结果输出</a> · <a class="tag-link" href="?q=%E8%AE%BA%E6%96%87%E8%A1%A8%E6%A0%BC&amp;show-results=1" title="全站搜索：论文表格">论文表格</a></p>
+<p class="catalog-actions"><a href="../issues/20261103/#tool-tabtools-1-0-0">查看本期</a><a href="https://ideas.repec.org/c/boc/bocode/s460003.html" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>staggeredGMM：用 GMM 联合估计交错处理效应</h3>
 
@@ -83,16 +91,8 @@ title: "新方法 · 第 6 页"
 <p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E5%BC%82%E8%B4%A8%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94&amp;show-results=1" title="全站搜索：异质处理效应">异质处理效应</a> · <a class="tag-link" href="?q=%E4%BA%A4%E4%BA%92%E6%A0%91&amp;show-results=1" title="全站搜索：交互树">交互树</a></p>
 <p class="catalog-actions"><a href="../issues/20261031/#tool-cerfit-0-2-1">查看本期</a><a href="https://cran.r-project.org/package=CERFIT" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>rd2dnet：按路网距离研究边界两侧的效应</h3>
-
-<p class="catalog-meta">期次日期：2026-10-30</p>
-<p>rd2dnet 将边界断点设计扩展到街道路网，以有符号网络距离和沿边界偏移构造局部比较，支持长度、通行时间及自定义边成本。文档提供局部多项式、稳健偏差校正和一致置信带示例。距离度量会改变邻域和目标，路网建好并不自动保证边界两侧可比，仍须检查支持范围与设计条件。安装为 <code>install.packages(&quot;rd2dnet&quot;)</code>，源码需要编译。</p>
-<p class="catalog-tags"><strong>软件：</strong><a class="tag-link" href="?q=R&amp;show-results=1" title="全站搜索：R">R</a>；<strong>标签：</strong><a class="tag-link" href="?q=%E8%BE%B9%E7%95%8C%E6%96%AD%E7%82%B9&amp;show-results=1" title="全站搜索：边界断点">边界断点</a> · <a class="tag-link" href="?q=%E8%B7%AF%E7%BD%91%E8%B7%9D%E7%A6%BB&amp;show-results=1" title="全站搜索：路网距离">路网距离</a></p>
-<p class="catalog-actions"><a href="../issues/20261030/#tool-rd2dnet-0-1-0">查看本期</a><a href="https://cran.r-project.org/package=rd2dnet" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-5.html">上一页</a><span aria-current="page">第 6 / 18 页 · 共 172 条</span><a rel="next" href="methods-tools-7.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><a href="methods-tools.html">首页</a><a rel="prev" href="methods-tools-5.html">上一页</a><span aria-current="page">第 6 / 18 页 · 共 173 条</span><a rel="next" href="methods-tools-7.html">下一页</a><a href="methods-tools-18.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>

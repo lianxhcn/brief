@@ -8,9 +8,65 @@ title: "新论文"
 
 <p class="catalog-meta">每页最多 10 条 · 按关键词查找请使用顶部搜索</p>
 
-<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 71 页 · 共 704 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-71.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="上方分页"><span aria-current="page">第 1 / 72 页 · 共 711 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-72.html">末页</a></nav>
 
 <div class="catalog-grid">
+<article class="catalog-card">
+<h3>高维聚类，怎样减少对正态分布的依赖？</h3>
+<p class="catalog-citation">Zhang, L. et al. (2026). A latent semiparametric mixture model for robust heterogeneity learning in high dimensions. Journal of the Royal Statistical Society Series B: Statistical Methodology.</p><p class="catalog-meta">发表日期：2026-12-03</p>
+<p class="catalog-meta">期次日期：2026-12-12</p>
+<p>传统模型聚类常依赖具体的分布设定。文章允许观测数据经逐维单调变换后服从高斯混合，并在潜在空间的最优分类规则具有稀疏性时提出 CESME 方法，为高维异质性学习增加分布灵活性。它仍依赖潜在混合结构与稀疏条件，不能理解为无需模型假设的通用聚类。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%AB%98%E7%BB%B4%E8%81%9A%E7%B1%BB&amp;show-results=1" title="全站搜索：高维聚类">高维聚类</a> · <a class="tag-link" href="?q=%E6%BD%9C%E5%9C%A8%E6%B7%B7%E5%90%88%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：潜在混合模型">潜在混合模型</a> · <a class="tag-link" href="?q=%E5%8D%8A%E5%8F%82%E6%95%B0%E6%96%B9%E6%B3%95&amp;show-results=1" title="全站搜索：半参数方法">半参数方法</a></p>
+<p class="catalog-actions"><a href="../issues/20261212/#paper-10-1093-jrsssb-qkag149">查看本期</a><a href="https://api.crossref.org/works/10.1093%2Fjrsssb%2Fqkag149" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>风险越高，预期回报一定越高吗？</h3>
+<p class="catalog-citation">Yang, A. (2026). Understanding negative risk-return trade-offs. Management Science.</p><p class="catalog-meta">发表日期：2026-12-07</p>
+<p class="catalog-meta">期次日期：2026-12-12</p>
+<p>文章区分平常较短暂的波动冲击与危机中持续的波动冲击，将投资者对波动的记忆和学习纳入均衡模型，用来解释短期风险溢价关系为何随状态改变。该解释依赖波动过程与学习设定，不能据此推断任何高波动资产都应当有较低回报。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A3%8E%E9%99%A9%E6%BA%A2%E4%BB%B7&amp;show-results=1" title="全站搜索：风险溢价">风险溢价</a> · <a class="tag-link" href="?q=%E6%B3%A2%E5%8A%A8%E9%A2%84%E6%9C%9F&amp;show-results=1" title="全站搜索：波动预期">波动预期</a> · <a class="tag-link" href="?q=%E8%B5%84%E4%BA%A7%E5%AE%9A%E4%BB%B7&amp;show-results=1" title="全站搜索：资产定价">资产定价</a></p>
+<p class="catalog-actions"><a href="../issues/20261212/#paper-10-1287-mnsc-2025-02917">查看本期</a><a href="https://api.crossref.org/works/10.1287%2Fmnsc.2025.02917" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>风险信息更充分，为何反而可能增加违规？</h3>
+<p class="catalog-citation">Hills, R.; Hribar, P.; Krupa, T. (2026). Can enhanced risk information increase misconduct? Evidence from mandated enterprise risk assessments. TAR.</p><p class="catalog-meta">发表日期：2026-12-03</p>
+<p class="catalog-meta">期次日期：2026-12-12</p>
+<p>文章利用美国保险业风险与偿付能力自我评估要求的分期实施，考察管理层风险信息改善与承保、理赔违规之间的关系，并讨论信息改善可能削弱不确定性约束的机制。结论针对特定监管与保险业情境，不能引申为减少风险披露有利于治理。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%A3%8E%E9%99%A9%E8%AF%84%E4%BC%B0&amp;show-results=1" title="全站搜索：风险评估">风险评估</a> · <a class="tag-link" href="?q=%E4%BF%9D%E9%99%A9%E7%9B%91%E7%AE%A1&amp;show-results=1" title="全站搜索：保险监管">保险监管</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E8%BF%9D%E8%A7%84&amp;show-results=1" title="全站搜索：企业违规">企业违规</a></p>
+<p class="catalog-actions"><a href="../issues/20261212/#paper-10-2308-tar-2026-0082">查看本期</a><a href="https://api.crossref.org/works/10.2308%2Ftar-2026-0082" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>数据安全专家，怎样成为企业的创新资源？</h3>
+<p class="catalog-citation">Fedyk, A. et al. (2026). Data-innovation complementarity and firm growth. Management Science.</p><p class="catalog-meta">发表日期：2026-11-30</p>
+<p class="catalog-meta">期次日期：2026-12-12</p>
+<p>文章以数据安全专家嵌入非安全研发团队的程度刻画数据与创新的互补性，结合美国数据泄露通知法的分期实施，比较不同组织整合程度企业的创新与增长反应。它强调知识重用和组织能力，而不是数据越多就必然增长；专利等度量也不等同于所有创新质量。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%AE%89%E5%85%A8&amp;show-results=1" title="全站搜索：数据安全">数据安全</a> · <a class="tag-link" href="?q=%E7%A0%94%E5%8F%91%E7%BB%84%E7%BB%87&amp;show-results=1" title="全站搜索：研发组织">研发组织</a> · <a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E5%88%9B%E6%96%B0&amp;show-results=1" title="全站搜索：企业创新">企业创新</a></p>
+<p class="catalog-actions"><a href="../issues/20261212/#paper-10-1287-mnsc-2025-05255">查看本期</a><a href="https://api.crossref.org/works/10.1287%2Fmnsc.2025.05255" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>平行趋势近似成立，事件研究如何做推断？</h3>
+<p class="catalog-citation">Harmon, N. A.; Schenk, T.; Sølvsten, M. (2026). Approximately parallel trends. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-09</p>
+<p class="catalog-meta">期次日期：2026-12-12</p>
+<p>当严格平行趋势难以成立时，文章将对照组结果路径视为处理组反事实路径的局部近似，并利用处理前数据把近似误差的不确定性纳入推断。这样做仍需要明确近似结构，不能把事前趋势检验不显著当成已经证明识别，也不能直接沿用忽略近似误差的普通置信区间。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BA%8B%E4%BB%B6%E7%A0%94%E7%A9%B6&amp;show-results=1" title="全站搜索：事件研究">事件研究</a> · <a class="tag-link" href="?q=%E5%B9%B3%E8%A1%8C%E8%B6%8B%E5%8A%BF&amp;show-results=1" title="全站搜索：平行趋势">平行趋势</a> · <a class="tag-link" href="?q=%E7%A8%B3%E5%81%A5%E6%8E%A8%E6%96%AD&amp;show-results=1" title="全站搜索：稳健推断">稳健推断</a></p>
+<p class="catalog-actions"><a href="../issues/20261212/#paper-arxiv-2612-15087">查看本期</a><a href="https://arxiv.org/abs/2612.15087v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>工具变量与潜在结果相关时，还能界定处理效应吗？</h3>
+<p class="catalog-citation">Acerenza, S. et al. (2026). Analytical average treatment effect bounds with outcome-dependent instruments. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-10</p>
+<p class="catalog-meta">期次日期：2026-12-12</p>
+<p>文章研究一类与潜在处理阻力独立、但在相同阻力类型内仍可能与潜在结果相关的工具变量，利用已知方向性限制构造平均处理效应的外界。连续和离散工具变量分别处理，离散情形还需要潜在结果随阻力变化的方向假设；放宽外生性不意味着任意相关工具都能识别效应。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：工具变量">工具变量</a> · <a class="tag-link" href="?q=%E9%83%A8%E5%88%86%E8%AF%86%E5%88%AB&amp;show-results=1" title="全站搜索：部分识别">部分识别</a> · <a class="tag-link" href="?q=%E5%A4%84%E7%90%86%E6%95%88%E5%BA%94%E7%95%8C&amp;show-results=1" title="全站搜索：处理效应界">处理效应界</a></p>
+<p class="catalog-actions"><a href="../issues/20261212/#paper-arxiv-2612-17164">查看本期</a><a href="https://arxiv.org/abs/2612.17164v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
+<article class="catalog-card">
+<h3>局部投影加因子，怎样处理测量误差与外部工具？</h3>
+<p class="catalog-citation">Shi, Z. (2026). Factor-augmented local projections with external instruments. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-12-08</p>
+<p class="catalog-meta">期次日期：2026-12-12</p>
+<p>文章在结果变量、政策变量和控制变量都含测量误差的动态因子模型中研究外部工具变量局部投影，先用主成分估计因子，再进行两阶段最小二乘，并讨论因子增广如何改变识别与推断条件。相关结论依赖因子结构和工具有效性，不能把加入因子当作弱工具问题的通用修补。</p>
+<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%B1%80%E9%83%A8%E6%8A%95%E5%BD%B1&amp;show-results=1" title="全站搜索：局部投影">局部投影</a> · <a class="tag-link" href="?q=%E5%9B%A0%E5%AD%90%E6%A8%A1%E5%9E%8B&amp;show-results=1" title="全站搜索：因子模型">因子模型</a> · <a class="tag-link" href="?q=%E5%A4%96%E9%83%A8%E5%B7%A5%E5%85%B7%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：外部工具变量">外部工具变量</a></p>
+<p class="catalog-actions"><a href="../issues/20261212/#paper-arxiv-2612-13809">查看本期</a><a href="https://arxiv.org/abs/2612.13809v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
+</article>
 <article class="catalog-card">
 <h3>董事会监督与高管股权激励，应当一起设计吗？</h3>
 <p class="catalog-citation">Chen, K. D.; Guay, W. R.; Lambert, R. A. (2026). Multidimensional corporate governance: The joint design of board structure and executive compensation. JAR.</p><p class="catalog-meta">发表日期：2026-12-08</p>
@@ -35,64 +91,8 @@ title: "新论文"
 <p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%AD%BB%E4%BA%A1%E9%80%89%E6%8B%A9&amp;show-results=1" title="全站搜索：死亡选择">死亡选择</a> · <a class="tag-link" href="?q=%E5%81%A5%E5%BA%B7%E6%AF%94%E8%BE%83&amp;show-results=1" title="全站搜索：健康比较">健康比较</a> · <a class="tag-link" href="?q=%E9%80%89%E6%8B%A9%E6%A0%A1%E6%AD%A3&amp;show-results=1" title="全站搜索：选择校正">选择校正</a></p>
 <p class="catalog-actions"><a href="../issues/20261211/#paper-arxiv-2612-12253">查看本期</a><a href="https://arxiv.org/abs/2612.12253v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
 </article>
-<article class="catalog-card">
-<h3>新收入准则怎样改变应计质量的衡量？</h3>
-<p class="catalog-citation">He, H. (2026). The impact of the new revenue standard on accruals quality: An analysis of ASC 606 and ASC 340‐40. JAR.</p><p class="catalog-meta">发表日期：2026-11-30</p>
-<p class="catalog-meta">期次日期：2026-12-11</p>
-<p>收入确认与合同成本规则改变后，如何评价相关应计项目的质量？文章利用企业实际披露的数据构造销售相关应计项目，围绕未来现金流可预测性、收入费用匹配和应计误差展开分析，并区分收入与成本指引。结论针对这些会计度量，不宜直接扩展为企业所有信息质量都同等改善。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%94%B6%E5%85%A5%E5%87%86%E5%88%99&amp;show-results=1" title="全站搜索：收入准则">收入准则</a> · <a class="tag-link" href="?q=%E5%BA%94%E8%AE%A1%E8%B4%A8%E9%87%8F&amp;show-results=1" title="全站搜索：应计质量">应计质量</a> · <a class="tag-link" href="?q=%E7%8E%B0%E9%87%91%E6%B5%81%E9%A2%84%E6%B5%8B&amp;show-results=1" title="全站搜索：现金流预测">现金流预测</a></p>
-<p class="catalog-actions"><a href="../issues/20261211/#paper-10-1111-1475-679x-70094">查看本期</a><a href="https://api.crossref.org/works/10.1111%2F1475-679x.70094" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>审计委员会越独立，解决审计分歧的效果就越好吗？</h3>
-<p class="catalog-citation">Kronenberger, S. K.; Kronenberger, S.; Ye, M. (2026). Audit committee independence and auditor‐manager disputes. JAR.</p><p class="catalog-meta">发表日期：2026-11-30</p>
-<p class="catalog-meta">期次日期：2026-12-11</p>
-<p>管理层和审计师对财务报告有分歧时，审计委员会如何作决定，会反过来影响双方事前的行动。文章通过理论模型研究独立性、审计努力和投资效率之间的相互作用，讨论部分依赖管理层在何种条件下可能改善结果；这不是对降低独立性的一般性政策建议。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%AE%A1%E8%AE%A1%E5%A7%94%E5%91%98%E4%BC%9A&amp;show-results=1" title="全站搜索：审计委员会">审计委员会</a> · <a class="tag-link" href="?q=%E7%8B%AC%E7%AB%8B%E6%80%A7&amp;show-results=1" title="全站搜索：独立性">独立性</a> · <a class="tag-link" href="?q=%E7%AD%96%E7%95%A5%E4%BA%92%E5%8A%A8&amp;show-results=1" title="全站搜索：策略互动">策略互动</a></p>
-<p class="catalog-actions"><a href="../issues/20261211/#paper-10-1111-1475-679x-70100">查看本期</a><a href="https://api.crossref.org/works/10.1111%2F1475-679x.70100" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>分组由数据决定，回归模型检验还能用卡方分布吗？</h3>
-<p class="catalog-citation">Delgado, M. A.; Raiola, A. (2026). Regression model checks using data-dependent partitions. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-26</p>
-<p class="catalog-meta">期次日期：2026-12-11</p>
-<p>文章把回归设定检验写成单元格内观测矩与模型隐含矩的比较，并将其解释为 GMM 过度识别检验。它允许依赖数据的分组，讨论相应渐近分布、局部功效及一般条件矩扩展；使用时仍需满足固定单元格数量及相关正则条件。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%A8%A1%E5%9E%8B%E6%A3%80%E9%AA%8C&amp;show-results=1" title="全站搜索：模型检验">模型检验</a> · <a class="tag-link" href="?q=%E6%9D%A1%E4%BB%B6%E7%9F%A9&amp;show-results=1" title="全站搜索：条件矩">条件矩</a> · <a class="tag-link" href="?q=%E6%95%B0%E6%8D%AE%E5%88%92%E5%88%86&amp;show-results=1" title="全站搜索：数据划分">数据划分</a></p>
-<p class="catalog-actions"><a href="../issues/20261211/#paper-arxiv-2611-36087">查看本期</a><a href="https://arxiv.org/abs/2611.36087v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>企业在冲突中，是促进和平还是放大冲突？</h3>
-<p class="catalog-citation">Uribe-Jaramillo, M. T. et al. (2026). Driving violence or building peace: A dynamic role framework of business in conflict settings. Journal of Management.</p><p class="catalog-meta">发表日期：2026-12-02</p>
-<p class="catalog-meta">期次日期：2026-12-11</p>
-<p>企业在冲突环境中可能支持和平、缓和伤害，也可能适应或利用冲突秩序。文章综合管理学、政治学及发展研究的相关文献，从条件、立场、结果取向和变化基础整理企业角色，讨论不同角色为何共存或随时间改变。它提供分析框架，不能作为某项企业干预已经产生因果效果的证据。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E4%BC%81%E4%B8%9A%E8%A7%92%E8%89%B2&amp;show-results=1" title="全站搜索：企业角色">企业角色</a> · <a class="tag-link" href="?q=%E5%9C%B0%E7%BC%98%E5%86%B2%E7%AA%81&amp;show-results=1" title="全站搜索：地缘冲突">地缘冲突</a> · <a class="tag-link" href="?q=%E6%96%87%E7%8C%AE%E7%BB%BC%E8%BF%B0&amp;show-results=1" title="全站搜索：文献综述">文献综述</a></p>
-<p class="catalog-actions"><a href="../issues/20261211/#paper-10-1177-01492063261503495">查看本期</a><a href="https://api.crossref.org/works/10.1177%2F01492063261503495" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>金融投机怎样影响实体投资？</h3>
-<p class="catalog-citation">Li, T.; Loewenstein, M. (2026). Does speculation in financial markets have real effects? REStud.</p><p class="catalog-meta">发表日期：2026-12-08</p>
-<p class="catalog-meta">期次日期：2026-12-10</p>
-<p>投资者即使对与生产率无关的风险存在分歧，也可能通过金融交易影响实体投资。文章在递归偏好和分段线性凸调整成本的生产经济中研究这种传导，区分投资调整较平滑与较粘滞的均衡阶段。影响方向依赖跨期替代弹性等条件，不能概括成投机必然增加或减少投资。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E5%BC%82%E8%B4%A8%E4%BF%A1%E5%BF%B5&amp;show-results=1" title="全站搜索：异质信念">异质信念</a> · <a class="tag-link" href="?q=%E5%AE%9E%E4%BD%93%E6%8A%95%E8%B5%84&amp;show-results=1" title="全站搜索：实体投资">实体投资</a> · <a class="tag-link" href="?q=%E8%B0%83%E6%95%B4%E6%88%90%E6%9C%AC&amp;show-results=1" title="全站搜索：调整成本">调整成本</a></p>
-<p class="catalog-actions"><a href="../issues/20261210/#paper-10-1093-restud-rdag133">查看本期</a><a href="https://doi.org/10.1093/restud/rdag133" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>跨团队交流工作难题，怎样促进经验学习？</h3>
-<p class="catalog-citation">Sting, F. J. et al. (2026). How experiential variety fuels coactive vicarious learning: An RCT with across-unit practice exchanges among kitchen planning employees. Organization Science.</p><p class="catalog-meta">发表日期：2026-12-08</p>
-<p class="catalog-meta">期次日期：2026-12-10</p>
-<p>不同团队经常遇到的难题并不相同，交流具体处理做法可能带来新的学习机会。文章在一家定制厨房生产企业开展随机实验，组织员工定期与其他单元的同事交流设计问题，并考察工作质量及交流双方经验差异的作用。随机安排支持评估这项交流干预；经验差异的调节关系和对其他组织的适用性仍需分别判断。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E9%9A%8F%E6%9C%BA%E5%AE%9E%E9%AA%8C&amp;show-results=1" title="全站搜索：随机实验">随机实验</a> · <a class="tag-link" href="?q=%E8%B7%A8%E5%9B%A2%E9%98%9F%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：跨团队学习">跨团队学习</a> · <a class="tag-link" href="?q=%E7%BB%8F%E9%AA%8C%E5%B7%AE%E5%BC%82&amp;show-results=1" title="全站搜索：经验差异">经验差异</a></p>
-<p class="catalog-actions"><a href="../issues/20261210/#paper-10-1287-orsc-2024-19962">查看本期</a><a href="https://doi.org/10.1287/orsc.2024.19962" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
-<article class="catalog-card">
-<h3>机器学习生成的条件变量，怎样保留原有识别？</h3>
-<p class="catalog-citation">Yang, T.; Kimoto, R. (2026). Identification preserving estimation with nonparametric/machine learning generated conditioning variables. arXiv (Working paper).</p><p class="catalog-meta">提交/版本日期：2026-11-28</p>
-<p class="catalog-meta">期次日期：2026-12-10</p>
-<p>在一些条件矩模型中，第一阶段生成的变量会同时进入残差和条件集合。文章用核准则与正交得分处理两处第一阶段误差，提出交叉拟合估计、带宽选择和 Hausman 检验。它关注保留条件矩识别这一问题，推断仍须满足核、第一阶段误差和正则条件。</p>
-<p class="catalog-tags"><strong>标签：</strong><a class="tag-link" href="?q=%E6%9D%A1%E4%BB%B6%E7%9F%A9&amp;show-results=1" title="全站搜索：条件矩">条件矩</a> · <a class="tag-link" href="?q=%E7%94%9F%E6%88%90%E5%8F%98%E9%87%8F&amp;show-results=1" title="全站搜索：生成变量">生成变量</a> · <a class="tag-link" href="?q=%E5%8F%8C%E9%87%8D%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0&amp;show-results=1" title="全站搜索：双重机器学习">双重机器学习</a></p>
-<p class="catalog-actions"><a href="../issues/20261210/#paper-arxiv-2611-38545">查看本期</a><a href="https://arxiv.org/abs/2611.38545v1" target="_blank" rel="noopener noreferrer">阅读原文</a></p>
-</article>
 </div>
 
-<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 71 页 · 共 704 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-71.html">末页</a></nav>
+<nav class="catalog-pagination" aria-label="下方分页"><span aria-current="page">第 1 / 72 页 · 共 711 条</span><a rel="next" href="research-frontier-2.html">下一页</a><a href="research-frontier-72.html">末页</a></nav>
 
 <div class="promotion-slot"><div class="course-hub-callout" role="complementary" aria-label="最新课程"><p class="course-hub-callout__title">最新课程</p><ul><li data-course-id="qsm-2026" data-course-start="2026-12-19" data-course-end="2026-12-20" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1962.html" target="_blank" rel="noopener noreferrer">定量空间模型 (QSM) 专题</a><span class="course-dates">12/19、12/20</span></li><li data-course-id="aie-2027" data-course-start="2027-01-02" data-course-end="2027-01-03" data-course-status="confirmed"><a href="https://www.lianxh.cn/details/1977.html" target="_blank" rel="noopener noreferrer">多 Agents 科研系统专题</a><span class="course-dates">01/02、01/03</span></li></ul></div></div>
